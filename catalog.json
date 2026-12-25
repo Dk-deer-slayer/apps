@@ -1,0 +1,10 @@
+{
+  "store": "Levi's Apps",
+  "owner": "Dk-deer-slayer",
+  "apps": [
+    {"id": "apex-pest-solutions", "name": "Apex Pest Solutions", "version": "1.8", "package": "nz.apex.pestsolutions", "category": "Tools", "download": "https://github.com/Dk-deer-slayer/apps/releases/download/apex-pest-solutions-v1.8/ApexPestSolutions.apk"},
+    {"id": "ham-listener-nz", "name": "Ham Listener NZ", "version": "1.3", "package": "nz.dstar.listener", "category": "Radio", "download": "https://github.com/Dk-deer-slayer/apps/releases/download/ham-listener-nz-v1.3/DStarListener.apk"},
+    {"id": "flappy-kiwi", "name": "Flappy Kiwi", "version": "1.0", "package": "nz.flappy.kiwi", "category": "Games", "download": "https://github.com/Dk-deer-slayer/apps/releases/download/flappy-kiwi-v1.0/FlappyKiwi.apk"},
+    {"id": "app-store", "name": "Apex Apps", "version": "1.0", "package": "nz.apex.apps", "category": "Tools", "download": "https://github.com/Dk-deer-slayer/apps/releases/download/app-store-v1.0/ApexApps.apk"}
+  ]
+}
