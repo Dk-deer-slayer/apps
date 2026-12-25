@@ -418,12 +418,12 @@
         "Data stored outside app in Files-visible folder"
       ],
       "featured": true,
-      "versionName": "1.7.4",
-      "versionCode": 18,
-      "size": 14309527,
-      "download": "https://github.com/Dk-deer-slayer/apps/releases/download/blackout-ai-v1.7.4/BlackoutAI.apk",
+      "versionName": "1.7.5",
+      "versionCode": 19,
+      "size": 14313623,
+      "download": "https://github.com/Dk-deer-slayer/apps/releases/download/blackout-ai-v1.7.5/BlackoutAI.apk",
       "iconUrl": "https://raw.githubusercontent.com/Dk-deer-slayer/apps/main/icons/blackout-ai.png",
-      "sha256": "a187c26bdc4780a83e897bfbccc0bdbe5eacff5bd26c2f1bedf22e4ab28d253e",
+      "sha256": "b239c5aa4c887aaa0731eb06db43824cca1ded2641698e71f73e6b90f4c20728",
       "codeOnly": true
     }
   ],
