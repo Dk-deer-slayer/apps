@@ -31,20 +31,20 @@
       "package": "nz.flappy.kiwi",
       "category": "Games",
       "blurb": "Flap the kiwi through the pipes — how far can you get?",
-      "description": "The classic tap-to-flap game, Kiwi style. Guide the kiwi through the pipes, chase medals from bronze to platinum, and watch the sky change from day to dusk as your score climbs. Simple to learn, hard to put down.",
+      "description": "The classic tap-to-flap game, Kiwi style. Guide the kiwi through the pipes, chase medals from bronze to platinum, and watch the sky change from day to dusk as your score climbs. Simple to learn, hard to put down. v1.1 polish: fixed game-over panel and buttons, clean font, tidier menu, dusk stars.",
       "features": [
         "Animated kiwi and parallax scenery",
-        "Day-to-dusk sky as you score",
-        "Medals and saved best score",
+        "Day-to-dusk sky with stars as you score",
+        "Medals, next-medal hint and saved best score",
         "Sound effects with mute"
       ],
       "featured": false,
-      "versionName": "1.0",
-      "versionCode": 1,
-      "size": 42201,
-      "download": "https://github.com/Dk-deer-slayer/apps/releases/download/flappy-kiwi-v1.0/FlappyKiwi.apk",
+      "versionName": "1.1",
+      "versionCode": 2,
+      "size": 558446,
+      "download": "https://github.com/Dk-deer-slayer/apps/releases/download/flappy-kiwi-v1.1/FlappyKiwi.apk",
       "iconUrl": "https://raw.githubusercontent.com/Dk-deer-slayer/apps/main/icons/flappy.png",
-      "sha256": "66f68effe6ae3cb9a5d0e1882946f7a3595d18c9627e5dad49011403efa8c599"
+      "sha256": "b5ee73e2ec7dc6b100fe6733a98ad53aa362631b07a3a10176b1537e1c7b5730"
     },
     {
       "id": "blackout-store",
