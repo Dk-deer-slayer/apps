@@ -404,7 +404,7 @@
    "description": "Access code required — coins can't buy this one. Redeem a code in Profile > Rewards to unlock. Your own AI assistant with its brain running 100% on your phone: no account, no API key, no cost, chats never leave the device. Download the brain once on Wi-Fi (Fast 547 MB or Smart 1.6 GB), then chat offline forever. 8,795-entry knowledge pack built in — coding, NZ, hunting, fishing, ham radio, DayZ, science, history, faith and more. Create images from a prompt, talk to it with your voice, hear spoken replies, name it, set its attitude, teach it facts and exact answers, correct its replies, and export your training data.",
    "features": [
     "Access code required (no coin purchase)",
-    "Clean ChatGPT-style chat, Blackout theme",
+    "ChatGPT-style sidebar + clean built-in font, Blackout theme",
     "On-device brain, works offline, no account or API key",
     "8,795-entry knowledge pack built in",
     "Suggestion chips + pill composer (mic/image/send)",
@@ -419,13 +419,14 @@
     "Data stored outside app in Files-visible folder"
    ],
    "featured": true,
-   "versionName": "1.4",
-   "versionCode": 5,
-   "size": 13588199,
+   "versionName": "1.4.1",
+   "versionCode": 6,
+   "size": 14104511,
    "download": "https://github.com/Dk-deer-slayer/apps/releases/download/blackout-ai-v1.4/BlackoutAI.apk",
    "iconUrl": "https://raw.githubusercontent.com/Dk-deer-slayer/apps/main/icons/blackout-ai.png",
-   "sha256": "eb9727fe5c7ac99446f4ec14fb44fb6a579523b76f4b1f0125c72fa5dc277892",
-   "codeOnly": true
+   "sha256": "fb0ea397e80365ef20cd2ce34d4f84454e51f118914cb64734649da92456c76c",
+   "codeOnly": true,
+   "downloadUrl": "https://github.com/Dk-deer-slayer/apps/releases/download/blackout-ai-v1.4.1/BlackoutAI.apk"
   }
  ],
  "promoCodes": [
