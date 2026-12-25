@@ -64,7 +64,7 @@
       "featured": false,
       "versionName": "1.8",
       "versionCode": 10,
-      "size": 616662,
+      "size": 620758,
       "download": "https://github.com/Dk-deer-slayer/apps/releases/download/app-store-v1.8/DeerSlayersApps.apk",
       "iconUrl": "https://raw.githubusercontent.com/Dk-deer-slayer/apps/main/icons/deer-slayers.png"
     },
@@ -376,6 +376,43 @@
       "download": "https://github.com/Dk-deer-slayer/apps/releases/download/bush-survival-v1.0/BushSurvival.apk",
       "iconUrl": "https://raw.githubusercontent.com/Dk-deer-slayer/apps/main/icons/bush-survival.png",
       "priceCoins": 600
+    }
+  ],
+  "promoCodes": [
+    {
+      "appId": "all",
+      "label": "All premium games",
+      "codeHash": "e0315837f9571069053ae455b21d7c3177cbc3931c5ecef77c8562ae142f5aac"
+    },
+    {
+      "appId": "bush-brawl",
+      "label": "Bush Brawl",
+      "codeHash": "1e57cdc27e12acfd4c98281acedfc7f9964d22fc3408a85adde757363cc95192"
+    },
+    {
+      "appId": "bush-survival",
+      "label": "Bush Survival",
+      "codeHash": "d8738c5a39e0d11fd77c0f2bbc9211c9e936fcd4854c819ad89b98c2a10a3312"
+    },
+    {
+      "appId": "possum-patrol",
+      "label": "Possum Patrol",
+      "codeHash": "0f20d610fb0fc09aabd9f5fc66b329527e9d7ef19e17ce43356fc1fe2adcaceb"
+    },
+    {
+      "appId": "bush-defence",
+      "label": "Bush Defence",
+      "codeHash": "8c5820bfef856c7398069a47bcebef787691521ac421686667e5360dc0063e8c"
+    },
+    {
+      "appId": "trout-fishing",
+      "label": "Trout Fishing",
+      "codeHash": "bca2a354b4819aa1bb22c0f982fc336e0926508c7bffb2dbd9189299c3907510"
+    },
+    {
+      "appId": "deer-range",
+      "label": "Deer Target Range",
+      "codeHash": "111420d12213cb941264d0e174cd198d3e24f2d89828e15cca57497938523f77"
     }
   ]
 }
