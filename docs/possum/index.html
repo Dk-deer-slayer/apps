@@ -37,7 +37,7 @@ document.addEventListener("gesturestart",function(e){e.preventDefault();});
 var MENU=0,PLAYING=1,GAMEOVER=2,state=MENU;
 var T_NONE=0,T_POSSUM=1,T_GOLDEN=2,T_KIWI=3,ROUND=60;
 var holes=[],i;
-for(i=0;i<9;i++)holes.push({type:T_NONE,phase:0,rise:0,timer:0,seed:Math.random()*10});
+for(i=0;i<9;i++)holes.push({type:T_NONE,phase:0,rise:0,timer:0,seed:Math.random()*10,hitDone:false});
 var time=0,timeLeft=0,spawnTimer=0,lastPop=0,score=0,combo=0,maxCombo=0,hits=0,
     goldenHits=0,kiwiHits=0,shake=0,banner="",bannerTimer=0,panelAnim=0,scorePop=0,newBest=false;
 var best=+(localStorage.getItem("possumWhackBest")||0);
@@ -96,9 +96,9 @@ function tone(f0,f1,dur,vol,wave,delay){
 // ---- game logic (identical rules to Android) ----
 function startGame(){
   score=0;combo=0;maxCombo=0;hits=0;goldenHits=0;kiwiHits=0;
-  timeLeft=ROUND;spawnTimer=0.35;shake=0;newBest=false;panelAnim=0;scorePop=0;
+  timeLeft=ROUND;spawnTimer=0.20;shake=0;newBest=false;panelAnim=0;scorePop=0;
   banner="GO!";bannerTimer=0.8;particles=[];floats=[];
-  holes.forEach(function(h){h.type=T_NONE;h.phase=0;h.rise=0;});
+  holes.forEach(function(h){h.type=T_NONE;h.phase=0;h.rise=0;h.hitDone=false;});
   state=PLAYING;tone(660,990,0.14,0.4,0);
 }
 function endGame(){
@@ -115,10 +115,10 @@ function spawnOne(p){
   var h=holes[empty[Math.floor(Math.random()*empty.length)]];
   var roll=Math.random();
   h.type=roll<0.06?T_GOLDEN:(roll<0.17?T_KIWI:T_POSSUM);
-  h.phase=1;h.rise=0;h.seed=Math.random()*10;
-  var up=lerp(1.15,0.60,p);
-  if(h.type===T_GOLDEN)up*=0.72;
-  if(h.type===T_KIWI)up*=1.15;
+  h.phase=1;h.rise=0;h.hitDone=false;h.seed=Math.random()*10;
+  var up=lerp(0.85,0.45,p);
+  if(h.type===T_GOLDEN)up*=0.75;
+  if(h.type===T_KIWI)up*=1.35; // kiwi lingers longer so it can be recognised/avoided
   h.timer=up*(0.9+Math.random()*0.25);
   if(time-lastPop>0.09){
     lastPop=time;
@@ -138,7 +138,7 @@ function spawnParticles(x,y,count,color,star){
 }
 function whack(i){
   var h=holes[i],cx=colX(i),cy=headCY(h,i);
-  h.phase=4;h.timer=0.30;
+  h.phase=4;h.timer=0.22;h.hitDone=true;
   if(h.type===T_KIWI){
     kiwiHits++;combo=0;
     score=Math.max(0,score-30);
@@ -182,9 +182,9 @@ function update(dt){
   });
   floats=floats.filter(function(f){f.life-=dt;f.y-=62*S*dt;return f.life>0;});
   holes.forEach(function(h){
-    if(h.phase===1){h.rise+=dt/0.16;if(h.rise>=1){h.rise=1;h.phase=2;}}
+    if(h.phase===1){h.rise+=dt/0.10;if(h.rise>=1){h.rise=1;h.phase=2;}}
     else if(h.phase===2||h.phase===4){h.timer-=dt;if(h.timer<=0)h.phase=3;}
-    else if(h.phase===3){h.rise-=dt/0.13;if(h.rise<=0){h.rise=0;h.phase=0;h.type=T_NONE;}}
+    else if(h.phase===3){h.rise-=dt/0.08;if(h.rise<=0){h.rise=0;h.phase=0;h.type=T_NONE;}}
   });
   if(state!==PLAYING)return;
   timeLeft-=dt;
@@ -192,9 +192,9 @@ function update(dt){
   var p=progress();
   spawnTimer-=dt;
   if(spawnTimer<=0){
-    spawnTimer=lerp(0.85,0.40,p)*(0.75+Math.random()*0.5);
+    spawnTimer=lerp(0.55,0.28,p)*(0.75+Math.random()*0.5);
     var active=holes.filter(function(h){return h.phase!==0;}).length;
-    if(active<3+Math.floor(p*2.99))spawnOne(p);
+    if(active<4+Math.floor(p*2.99))spawnOne(p); // 4 -> 6 up at once
   }
 }
 
@@ -512,16 +512,16 @@ function drawMenu(){
   drawFerns();
 }
 function medalName(){
-  if(score>=2000)return"PLATINUM";
-  if(score>=1300)return"GOLD";
-  if(score>=800)return"SILVER";
-  if(score>=400)return"BRONZE";
+  if(score>=2400)return"PLATINUM";
+  if(score>=1600)return"GOLD";
+  if(score>=1000)return"SILVER";
+  if(score>=500)return"BRONZE";
   return"";
 }
 function medalColor(){
-  if(score>=2000)return"#b8f1ff";
-  if(score>=1300)return"#ffd94d";
-  if(score>=800)return"#d7dee8";
+  if(score>=2400)return"#b8f1ff";
+  if(score>=1600)return"#ffd94d";
+  if(score>=1000)return"#d7dee8";
   return"#e09a5a";
 }
 function drawGameOver(){
@@ -554,7 +554,7 @@ function drawGameOver(){
     text(medal,VW/2,cy+84*S,30*S,medalColor());
   }else{
     drawPossum(VW/2,cy-6*S,46*S,false,false,1,4);
-    text("No medal yet — 400 for Bronze!",VW/2,cy+84*S,25*S,"#bfc9e8");
+    text("No medal yet — 500 for Bronze!",VW/2,cy+84*S,25*S,"#bfc9e8");
   }
   text(String(score),VW/2,py+310*S,68*S,"#ffffff");
   if(newBest)text("★ NEW BEST! ★",VW/2,py+348*S,30*S*(1+0.08*Math.sin(time*7)),"#ffd94d");
@@ -634,7 +634,7 @@ function tap(clientX,clientY){
   var bestIdx=-1,bestDist=1e9;
   for(var idx=8;idx>=0;idx--){
     var h=holes[idx];
-    if(h.type===T_NONE||h.phase===0||h.phase===4||h.rise<0.32)continue;
+    if(h.type===T_NONE||h.phase===0||h.phase===4||h.hitDone||h.rise<0.32)continue;
     var cx=colX(idx),cy=headCY(h,idx);
     var d=Math.hypot(x-cx,y-cy);
     var inStump=Math.abs(x-cx)<stumpW()*0.58&&y>rowY(idx)-headR()*0.2&&y<rowY(idx)+stumpH()*0.75;

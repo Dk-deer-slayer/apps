@@ -92,17 +92,17 @@
    "blurb": "Whack the possums, spare the kiwi — 60 seconds!",
    "description": "Possums are popping out of tree stumps all over the NZ bush at night. Whack as many as you can in 60 seconds, chain combos for big multipliers, grab the golden possum for bonus points — but whatever you do, don't whack the kiwi!",
    "features": [
-    "60-second rounds, gets faster",
+    "60-second rounds, fast and getting faster",
     "Combo multiplier up to x5",
     "Golden possum bonus",
     "Don't whack the kiwi!",
     "Medals and saved best score"
    ],
    "featured": false,
-   "versionName": "1.0",
-   "versionCode": 1,
+   "versionName": "1.1",
+   "versionCode": 2,
    "size": 214233,
-   "download": "https://github.com/Dk-deer-slayer/apps/releases/download/possum-whack-v1.0/PossumWhack.apk",
+   "download": "https://github.com/Dk-deer-slayer/apps/releases/download/possum-whack-v1.1/PossumWhack.apk",
    "iconUrl": "https://raw.githubusercontent.com/Dk-deer-slayer/apps/main/icons/possum-whack.png"
   },
   {
@@ -114,16 +114,16 @@
    "description": "An endless runner through the NZ bush at dusk. Tap to jump logs, rocks and puddles, double-tap for a double jump, duck under low branches, and collect worms and berries as the speed keeps climbing. How far can your kiwi get?",
    "features": [
     "Jump, double-jump and duck",
-    "Logs, rocks, puddles and branches",
+    "Big, bright logs, rocks, puddles and branches",
     "Worms and berries to collect",
     "Speed ramps up",
     "Medals and saved best distance"
    ],
    "featured": false,
-   "versionName": "1.0",
-   "versionCode": 1,
+   "versionName": "1.1",
+   "versionCode": 2,
    "size": 160989,
-   "download": "https://github.com/Dk-deer-slayer/apps/releases/download/kiwi-runner-v1.0/KiwiRunner.apk",
+   "download": "https://github.com/Dk-deer-slayer/apps/releases/download/kiwi-runner-v1.1/KiwiRunner.apk",
    "iconUrl": "https://raw.githubusercontent.com/Dk-deer-slayer/apps/main/icons/kiwi-runner.png"
   }
  ]
