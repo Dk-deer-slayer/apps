@@ -7,7 +7,7 @@
    "name": "Ham Listener NZ",
    "package": "nz.dstar.listener",
    "category": "Radio",
-   "blurb": "Listen to ham radio \u2014 DMR, D-STAR, P25, analog",
+   "blurb": "Listen to ham radio — DMR, D-STAR, P25, analog",
    "description": "Listen to amateur radio over the internet, no radio or licence needed. Tune into worldwide DMR talkgroups (including NZ) or add your own talkgroup numbers, D-STAR reflectors, a P25/Fusion hub and analog FM systems, plus a directory of 256 NZ and 185 Australian repeaters with per-repeater talkgroup lists. Audio keeps playing with your screen locked.",
    "features": [
     "DMR, D-STAR, P25 and analog tabs",
@@ -29,7 +29,7 @@
    "name": "Flappy Kiwi",
    "package": "nz.flappy.kiwi",
    "category": "Games",
-   "blurb": "Flap the kiwi through the pipes \u2014 how far can you get?",
+   "blurb": "Flap the kiwi through the pipes — how far can you get?",
    "description": "The classic tap-to-flap game, Kiwi style. Guide the kiwi through the pipes, chase medals from bronze to platinum, and watch the sky change from day to dusk as your score climbs. Simple to learn, hard to put down.",
    "features": [
     "Animated kiwi and parallax scenery",
@@ -49,21 +49,22 @@
    "name": "Deer Slayers Apps",
    "package": "nz.apex.apps",
    "category": "Tools",
-   "blurb": "Levi's app store \u2014 get all his apps and updates in one place",
-   "description": "Deer Slayers Apps is Levi's own little app store. Browse his free apps, tap Install, and get updates automatically \u2014 the store checks GitHub for new apps and versions every time it opens, and works offline with the apps built into it.",
+   "blurb": "Levi's app store — get all his apps and updates in one place",
+   "description": "Deer Slayers Apps is Levi's own little app store. Browse his free apps, tap Install, and get updates automatically — the store checks GitHub for new apps and versions every time it opens, and works offline with the apps built into it.",
    "features": [
     "All of Levi's apps in one place, Play Store-style grid",
     "Red, white and black design",
     "Store updates itself from inside the app",
+    "Check for store update button in About",
     "Owner can hide or remove apps",
     "Works offline with built-in apps",
     "Free, no account, no ads"
    ],
    "featured": false,
-   "versionName": "1.4",
-   "versionCode": 5,
+   "versionName": "1.5",
+   "versionCode": 6,
    "size": 579798,
-   "download": "https://github.com/Dk-deer-slayer/apps/releases/download/app-store-v1.4/DeerSlayersApps.apk",
+   "download": "https://github.com/Dk-deer-slayer/apps/releases/download/app-store-v1.5/DeerSlayersApps.apk",
    "iconUrl": "https://raw.githubusercontent.com/Dk-deer-slayer/apps/main/icons/deer-slayers.png"
   },
   {
@@ -71,8 +72,8 @@
    "name": "Possum Whack",
    "package": "nz.possum.whack",
    "category": "Games",
-   "blurb": "Whack the possums, spare the kiwi \u2014 60 seconds!",
-   "description": "Possums are popping out of tree stumps all over the NZ bush at night. Whack as many as you can in 60 seconds, chain combos for big multipliers, grab the golden possum for bonus points \u2014 but whatever you do, don't whack the kiwi!",
+   "blurb": "Whack the possums, spare the kiwi — 60 seconds!",
+   "description": "Possums are popping out of tree stumps all over the NZ bush at night. Whack as many as you can in 60 seconds, chain combos for big multipliers, grab the golden possum for bonus points — but whatever you do, don't whack the kiwi!",
    "features": [
     "60-second rounds, fast and getting faster",
     "Combo multiplier up to x5",
@@ -92,7 +93,7 @@
    "name": "Kiwi Runner",
    "package": "nz.kiwi.runner",
    "category": "Games",
-   "blurb": "Run the kiwi through the bush \u2014 jump, duck, collect worms",
+   "blurb": "Run the kiwi through the bush — jump, duck, collect worms",
    "description": "An endless runner through the NZ bush at dusk. Tap to jump logs, rocks and puddles, double-tap for a double jump, duck under low branches, and collect worms and berries as the speed keeps climbing. How far can your kiwi get?",
    "features": [
     "Jump, double-jump and duck",
