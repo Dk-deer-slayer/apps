@@ -53,7 +53,7 @@
       "package": "nz.apex.apps",
       "category": "Tools",
       "blurb": "Free apps & games with daily rewards, coins and profiles",
-      "description": "Blackout Store is a free app store. Create a profile on this device to earn coins from daily login rewards, a daily spin, installs, ratings and favourites. Spend coins to unlock premium games, avatar frames and profile titles. Share the store with a link or QR code. Browse apps and games, tap Install, and get updates automatically — the store checks for new apps and versions every time it opens, and works offline with the apps built into it.",
+      "description": "Blackout Store is a free app store. Create a profile on this device to earn coins from daily login rewards, a daily spin, installs, ratings and favourites. Spend coins to unlock premium games, avatar frames and profile titles. Share the store with a link or QR code. Browse apps and games, tap Install, and get updates automatically — the store checks for new apps and versions every time it opens; apps download from the online catalog, so installing needs a connection.",
       "features": [
         "Daily login rewards with streaks and a daily spin wheel",
         "Coins for installing, rating and favouriting apps",
@@ -66,12 +66,12 @@
         "Play Protect-friendly installs via Android's installer"
       ],
       "featured": false,
-      "versionName": "1.9.5",
-      "versionCode": 17,
-      "size": 702746,
-      "download": "https://github.com/Dk-deer-slayer/apps/releases/download/blackout-store-v1.9.5/BlackoutStore.apk",
+      "versionName": "1.9.6",
+      "versionCode": 18,
+      "size": 514180,
+      "download": "https://github.com/Dk-deer-slayer/apps/releases/download/blackout-store-v1.9.6/BlackoutStore.apk",
       "iconUrl": "https://raw.githubusercontent.com/Dk-deer-slayer/apps/main/icons/blackout.png",
-      "sha256": "d0f282fbd88cdce679ee59ef622676241a448391849564d2d6ac71c163d44577"
+      "sha256": "eba330672cc9ae2afe15e88816ba1273602b0e0734ca7fb827d1107775993743"
     },
     {
       "id": "possum-whack",
