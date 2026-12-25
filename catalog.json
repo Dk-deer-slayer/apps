@@ -37,10 +37,10 @@
         "Screen-off playback, receive-only"
       ],
       "featured": false,
-      "versionName": "1.4",
-      "versionCode": 5,
+      "versionName": "1.4.1",
+      "versionCode": 6,
       "size": 165336,
-      "download": "https://github.com/Dk-deer-slayer/apps/releases/download/ham-listener-nz-v1.4/DStarListener.apk",
+      "download": "https://github.com/Dk-deer-slayer/apps/releases/download/ham-listener-nz-v1.4.1/DStarListener.apk",
       "iconUrl": "https://raw.githubusercontent.com/Dk-deer-slayer/apps/main/icons/ham.png"
     },
     {
