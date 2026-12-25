@@ -3,26 +3,6 @@
  "owner": "Dk-deer-slayer",
  "apps": [
   {
-   "id": "apex-pest-solutions",
-   "name": "Apex Pest Solutions",
-   "package": "nz.apex.pestsolutions",
-   "category": "Tools",
-   "blurb": "Identify NZ pests from a photo — free and offline",
-   "description": "Take or pick a photo of a pest anywhere in New Zealand and Apex Pest Solutions identifies it and tells you what to do about it. It recognises 69 NZ species — ants, spiders, cockroaches, wasps, rodents and more — with safety warnings for the dangerous ones. Everything runs on your phone: no account, no internet, no cost per photo.",
-   "features": [
-    "69 New Zealand pest species",
-    "Works fully offline — photos never leave your phone",
-    "Danger ratings and what-to-do advice",
-    "Free, no account, no ads"
-   ],
-   "featured": true,
-   "versionName": "1.8",
-   "versionCode": 9,
-   "size": 56756535,
-   "download": "https://github.com/Dk-deer-slayer/apps/releases/download/apex-pest-solutions-v1.8/ApexPestSolutions.apk",
-   "iconUrl": "https://raw.githubusercontent.com/Dk-deer-slayer/apps/main/icons/apex.png"
-  },
-  {
    "id": "ham-listener-nz",
    "name": "Ham Listener NZ",
    "package": "nz.dstar.listener",
