@@ -4,8 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Deer Slayers Apps</title>
-<meta name="description" content="Levi's free apps for iPhone and Android: Ham Listener NZ, Flappy Kiwi, Possum Whack and Kiwi Runner.">
-<meta name="theme-color" content="#12261a">
+<meta name="description" content="Free apps and games for iPhone and Android: Ham Listener NZ, Flappy Kiwi, Possum Whack and Kiwi Runner.">
+<meta name="theme-color" content="#0a0a0c">
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" type="image/png" href="icons/favicon.png">
 <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
@@ -13,86 +13,111 @@
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta name="apple-mobile-web-app-title" content="Deer Slayers">
 <style>
-:root{--bg:#12261a;--card:#f7f1de;--ink:#1d2b1f;--muted:#5c6b5e;--amber:#e8a020;--green:#1e4630;--cream:#f7f1de}
-*{box-sizing:border-box}body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--cream)}
-header{padding:28px 20px 8px;text-align:center}header img{width:168px;height:168px;border-radius:36px}
-h1{margin:10px 0 4px;font-size:30px}header p{margin:0;color:#cfe0cf}
-main{max-width:640px;margin:0 auto;padding:16px 16px 40px}
-.tip{background:#1e4630;border:1px solid #2f6b47;border-radius:14px;padding:14px 16px;margin:14px 0;font-size:15px;line-height:1.45}
-.card{background:var(--card);color:var(--ink);border-radius:18px;padding:16px;margin:14px 0;display:flex;gap:14px}
+:root{--bg:#0a0a0c;--card:#16161a;--ink:#fff;--muted:#9a9aa5;--red:#e81820;--border:#2c2c34}
+*{box-sizing:border-box}body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--ink)}
+header{padding:26px 20px 6px;text-align:center;background:radial-gradient(ellipse at 50% 0%,#2a0a0e 0%,var(--bg) 65%)}
+header img{width:168px;height:168px;border-radius:36px}
+h1{margin:10px 0 4px;font-size:30px;letter-spacing:.5px}header p{margin:0;color:var(--muted)}
+main{max-width:640px;margin:0 auto;padding:14px 16px 40px}
+.search{width:100%;padding:14px 18px;border-radius:999px;border:1.5px solid var(--red);background:var(--card);color:var(--ink);font-size:16px;outline:none;margin:10px 0 4px}
+.search::placeholder{color:var(--muted)}
+.tiles{display:flex;gap:8px;margin:14px 0 4px}
+.tile{flex:1;background:var(--card);border:1px solid var(--border);border-radius:16px;padding:12px 2px;text-align:center;color:#d8d8de;text-decoration:none;font-size:12px;font-weight:600}
+.tile span{display:block;font-size:20px;margin-bottom:4px;color:#fff}
+.tile.hot{border-color:var(--red);box-shadow:0 0 12px rgba(232,24,32,.45);color:#fff}
+.tip{background:#1a0d10;border:1px solid #5a0e14;border-radius:14px;padding:14px 16px;margin:14px 0;font-size:15px;line-height:1.45;color:#e8e8ec}
+h2.sec{margin:24px 2px 4px;font-size:21px}
+.card{background:var(--card);border:1px solid var(--border);border-radius:18px;padding:16px;margin:12px 0;display:flex;gap:14px}
 .card img{width:72px;height:72px;border-radius:16px;flex:none}
 .card h2{margin:2px 0 4px;font-size:20px}.card p{margin:0 0 12px;color:var(--muted);font-size:15px;line-height:1.4}
 .btns{display:flex;gap:8px;flex-wrap:wrap}
 a.btn{display:inline-block;padding:10px 16px;border-radius:999px;text-decoration:none;font-weight:700;font-size:15px}
-a.ios{background:var(--amber);color:#231600}a.and{background:var(--green);color:var(--cream)}
-.note{font-size:13px;color:#9db8a4;text-align:center;margin-top:22px;line-height:1.5}
-.tag{display:inline-block;background:#e8a020;color:#231600;font-size:11px;font-weight:800;border-radius:6px;padding:2px 7px;vertical-align:2px;margin-left:6px}
+a.ios{background:var(--red);color:#fff}a.and{background:#1e1e24;color:#fff;border:1px solid var(--border)}
+.note{font-size:13px;color:var(--muted);text-align:center;margin-top:22px;line-height:1.5}
 </style>
 </head>
 <body>
 <header>
 <img src="icons/deer-slayers.png" alt="Deer Slayers Apps icon">
-<h1>Deer Slayers Apps</h1>
-<p>Levi's free apps — now on iPhone too 🦌</p>
+<h1>DEER SLAYERS APPS</h1>
+<p>Free apps &amp; games — no account, no ads</p>
 </header>
 <main>
-<div class="tip">📱 <strong>iPhone:</strong> tap an amber button to open the web version. To keep it like a real app, tap <strong>Share → Add to Home Screen</strong>.<br>🤖 <strong>Android:</strong> tap a green button to download the app.</div>
+<input class="search" id="q" type="search" placeholder="Search apps &amp; games…" aria-label="Search apps and games">
+<nav class="tiles">
+<a class="tile hot" href="#featured"><span>★</span>Featured</a>
+<a class="tile" href="#featured"><span>⊞</span>Apps</a>
+<a class="tile" href="#games"><span>✦</span>Games</a>
+<a class="tile" href="#store"><span>⬇</span>Store</a>
+</nav>
+<div class="tip"><strong>iPhone:</strong> tap a red button to open the web version. To keep it like a real app, tap <strong>Share → Add to Home Screen</strong>.<br><strong>Android:</strong> tap an Android APK button to download the app.</div>
 
-<section class="card">
+<h2 class="sec" id="featured">Featured Apps</h2>
+<section class="card" data-name="ham listener nz radio dmr d-star p25">
 <img src="icons/ham.png" alt="">
 <div>
 <h2>Ham Listener NZ</h2>
 <p>Listen to ham radio over the internet — DMR, D-STAR, P25 and analog — plus 441 NZ &amp; Aussie repeaters, including Mt Climie. No licence needed to listen.</p>
 <div class="btns">
-<a class="btn ios" href="ham/">🍎 Open on iPhone</a>
+<a class="btn ios" href="ham/">Open on iPhone</a>
 <a class="btn and" href="https://github.com/Dk-deer-slayer/apps/releases/download/ham-listener-nz-v1.4.2/DStarListener.apk">Android APK</a>
 </div></div>
 </section>
 
-<section class="card">
+<h2 class="sec" id="games">Popular Games</h2>
+<section class="card" data-name="flappy kiwi game">
 <img src="icons/flappy.png" alt="">
 <div>
 <h2>Flappy Kiwi</h2>
 <p>Tap to flap the kiwi through the pipes. How far can you get before the sky turns to dusk?</p>
 <div class="btns">
-<a class="btn ios" href="flappy/">🍎 Play on iPhone</a>
+<a class="btn ios" href="flappy/">Play on iPhone</a>
 <a class="btn and" href="https://github.com/Dk-deer-slayer/apps/releases/download/flappy-kiwi-v1.0/FlappyKiwi.apk">Android APK</a>
 </div></div>
 </section>
 
-<section class="card">
+<section class="card" data-name="possum whack game">
 <img src="icons/possum-whack.png" alt="">
 <div>
 <h2>Possum Whack</h2>
 <p>Whack the possums popping out of the stumps, chain combos, grab the golden one — but don't whack the kiwi!</p>
 <div class="btns">
-<a class="btn ios" href="possum/">🍎 Play on iPhone</a>
-<a class="btn and" href="https://github.com/Dk-deer-slayer/apps/releases/download/possum-whack-v1.0/PossumWhack.apk">Android APK</a>
+<a class="btn ios" href="possum/">Play on iPhone</a>
+<a class="btn and" href="https://github.com/Dk-deer-slayer/apps/releases/download/possum-whack-v1.1/PossumWhack.apk">Android APK</a>
 </div></div>
 </section>
 
-<section class="card">
+<section class="card" data-name="kiwi runner game">
 <img src="icons/kiwi-runner.png" alt="">
 <div>
 <h2>Kiwi Runner</h2>
 <p>Run the kiwi through the bush at dusk — jump the logs, duck the branches, collect the worms.</p>
 <div class="btns">
-<a class="btn ios" href="runner/">🍎 Play on iPhone</a>
-<a class="btn and" href="https://github.com/Dk-deer-slayer/apps/releases/download/kiwi-runner-v1.0/KiwiRunner.apk">Android APK</a>
+<a class="btn ios" href="runner/">Play on iPhone</a>
+<a class="btn and" href="https://github.com/Dk-deer-slayer/apps/releases/download/kiwi-runner-v1.1/KiwiRunner.apk">Android APK</a>
 </div></div>
 </section>
 
-<section class="card">
+<h2 class="sec" id="store">Android Store</h2>
+<section class="card" data-name="deer slayers apps store android">
 <img src="icons/deer-slayers.png" alt="">
 <div>
 <h2>Deer Slayers Apps store</h2>
-<p>Android only: Levi's own mini app store — install everything above and get updates automatically.</p>
+<p>Android only: install everything above from one store and get updates automatically.</p>
 <div class="btns">
-<a class="btn and" href="https://github.com/Dk-deer-slayer/apps/releases/download/app-store-v1.1/DeerSlayersApps.apk">Android APK</a>
+<a class="btn and" href="https://github.com/Dk-deer-slayer/apps/releases/download/app-store-v1.6/DeerSlayersApps.apk">Android APK</a>
 </div></div>
 </section>
 
-<p class="note">All apps are free, with no accounts and no ads.<br>Made by Levi in Upper Hutt, NZ.</p>
+<p class="note">All apps are free, with no accounts and no ads.</p>
 </main>
+<script>
+document.getElementById('q').addEventListener('input',function(){
+  var q=this.value.trim().toLowerCase();
+  document.querySelectorAll('.card').forEach(function(c){
+    c.style.display=(!q||c.dataset.name.indexOf(q)>-1)?'':'none';
+  });
+});
+</script>
 </body>
 </html>

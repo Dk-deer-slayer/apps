@@ -1,6 +1,6 @@
 {
- "background_color": "#12261a",
- "description": "Levi's free apps \u2014 ham radio listener, Flappy Kiwi, Possum Whack and Kiwi Runner, on iPhone and Android.",
+ "background_color": "#0a0a0c",
+ "description": "Free apps and games \u2014 ham radio listener, Flappy Kiwi, Possum Whack and Kiwi Runner, on iPhone and Android.",
  "display": "standalone",
  "icons": [
   {
@@ -20,5 +20,5 @@
  "scope": ".",
  "short_name": "Deer Slayers",
  "start_url": ".",
- "theme_color": "#12261a"
+ "theme_color": "#0a0a0c"
 }
