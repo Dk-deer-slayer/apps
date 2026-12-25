@@ -7,7 +7,7 @@
       "name": "Ham Listener NZ",
       "package": "nz.dstar.listener",
       "category": "Radio",
-      "blurb": "Listen to ham radio — DMR, D-STAR, P25, analog",
+      "blurb": "Listen to ham radio \u2014 DMR, D-STAR, P25, analog",
       "description": "Listen to amateur radio over the internet, no radio or licence needed. Tune into worldwide DMR talkgroups (including NZ) or add your own talkgroup numbers, D-STAR reflectors, a P25/Fusion hub and analog FM systems, plus a directory of 256 NZ and 185 Australian repeaters with per-repeater talkgroup lists. Audio keeps playing with your screen locked.",
       "features": [
         "DMR, D-STAR, P25 and analog tabs",
@@ -30,8 +30,8 @@
       "name": "Flappy Kiwi",
       "package": "nz.flappy.kiwi",
       "category": "Games",
-      "blurb": "Flap the kiwi through the pipes — how far can you get?",
-      "description": "The classic tap-to-flap game, Kiwi style. Guide the kiwi through the pipes, chase medals from bronze to platinum, and watch the sky change from day to dusk as your score climbs. v1.2 skins update: 9 kiwi skins to unlock — Thug Life, Golden, Ninja, Pirate, Rainbow, Robo, Santa and Midnight — each with its own trail and pipe theme.",
+      "blurb": "Flap the kiwi through the pipes \u2014 how far can you get?",
+      "description": "The classic tap-to-flap game, Kiwi style. Guide the kiwi through the pipes, chase medals from bronze to platinum, and watch the sky change from day to dusk as your score climbs. v1.2 skins update: 9 kiwi skins to unlock \u2014 Thug Life, Golden, Ninja, Pirate, Rainbow, Robo, Santa and Midnight \u2014 each with its own trail and pipe theme.",
       "features": [
         "9 unlockable kiwi skins (Thug Life shades + gold chain!)",
         "Per-skin trail effects and pipe themes",
@@ -53,7 +53,7 @@
       "package": "nz.apex.apps",
       "category": "Tools",
       "blurb": "Free apps & games with daily rewards, coins and profiles",
-      "description": "Blackout Store is a free app store. Create a profile on this device to earn coins from daily login rewards, a daily spin, installs, ratings and favourites. Spend coins to unlock premium games, avatar frames and profile titles. Share the store with a link or QR code. Browse apps and games, tap Install, and get updates automatically — the store checks for new apps and versions every time it opens; apps download from the online catalog, so installing needs a connection.",
+      "description": "Blackout Store is a free app store. Create a profile on this device to earn coins from daily login rewards, a daily spin, installs, ratings and favourites. Spend coins to unlock premium games, avatar frames and profile titles. Share the store with a link or QR code. Browse apps and games, tap Install, and get updates automatically \u2014 the store checks for new apps and versions every time it opens; apps download from the online catalog, so installing needs a connection.",
       "features": [
         "Daily login rewards with streaks and a daily spin wheel",
         "Coins for installing, rating and favouriting apps",
@@ -67,19 +67,22 @@
       ],
       "featured": false,
       "versionName": "1.9.7",
-      "versionCode": 19,
+      "versionCode": 20,
       "size": 522372,
       "download": "https://github.com/Dk-deer-slayer/apps/releases/download/blackout-store-v1.9.7/BlackoutStore.apk",
       "iconUrl": "https://raw.githubusercontent.com/Dk-deer-slayer/apps/main/icons/blackout.png",
-      "sha256": "77f137a2d4f69cf3ba57aa9a4c97dec2d2773d0906f8dbc5b5abcb91976b67b4"
+      "sha256": "a002b60b0cd9d2572f61d1b52d32648b19d4cc7993568db85eefd68e9d13fe11",
+      "version": "1.9.8",
+      "sizeBytes": 526468,
+      "downloadUrl": "https://github.com/Dk-deer-slayer/apps/releases/download/blackout-store-v1.9.8/BlackoutStore.apk"
     },
     {
       "id": "possum-whack",
       "name": "Possum Whack",
       "package": "nz.possum.whack",
       "category": "Games",
-      "blurb": "Whack the possums, spare the kiwi — 60 seconds!",
-      "description": "Possums are popping out of tree stumps all over the NZ bush at night. Whack as many as you can in 60 seconds, chain combos for big multipliers, grab the golden possum for bonus points — but whatever you do, don't whack the kiwi!",
+      "blurb": "Whack the possums, spare the kiwi \u2014 60 seconds!",
+      "description": "Possums are popping out of tree stumps all over the NZ bush at night. Whack as many as you can in 60 seconds, chain combos for big multipliers, grab the golden possum for bonus points \u2014 but whatever you do, don't whack the kiwi!",
       "features": [
         "60-second rounds, fast and getting faster",
         "Combo multiplier up to x5",
@@ -100,7 +103,7 @@
       "name": "Kiwi Runner",
       "package": "nz.kiwi.runner",
       "category": "Games",
-      "blurb": "Run the kiwi through the bush — jump, duck, collect worms",
+      "blurb": "Run the kiwi through the bush \u2014 jump, duck, collect worms",
       "description": "An endless runner through the NZ bush at dusk. Tap to jump logs, rocks and puddles, double-tap for a double jump, duck under low branches, and collect worms and berries as the speed keeps climbing. How far can your kiwi get?",
       "features": [
         "Jump, double-jump and duck",
@@ -122,7 +125,7 @@
       "name": "Kiwi Snake",
       "package": "nz.kiwi.snake",
       "category": "Games",
-      "blurb": "Snake in the NZ bush — eat worms, chase berries",
+      "blurb": "Snake in the NZ bush \u2014 eat worms, chase berries",
       "description": "The classic snake game, Kiwi style. Steer the kiwi-headed snake through the bush at night, eat wiggling worms to grow, grab timed berries for bonus points, and do not hit the walls or yourself. Speed ramps up the more you eat.",
       "features": [
         "Swipe steering + optional D-pad",
@@ -143,7 +146,7 @@
       "name": "Bush Memory Match",
       "package": "nz.bush.memory",
       "category": "Games",
-      "blurb": "Match pairs of NZ animals — kiwi, tui, kea and more",
+      "blurb": "Match pairs of NZ animals \u2014 kiwi, tui, kea and more",
       "description": "Flip the fern cards and match pairs of NZ animals: kiwi, tui, possum, deer, weta, morepork, kea and takahe. Three levels from a gentle bush walk to deep bush, with star ratings and best times to beat.",
       "features": [
         "3 levels, up to 10 pairs",
@@ -164,7 +167,7 @@
       "name": "Deer Dash",
       "package": "nz.deer.dash",
       "category": "Games",
-      "blurb": "3-lane deer runner — dodge trees, collect apples",
+      "blurb": "3-lane deer runner \u2014 dodge trees, collect apples",
       "description": "Dash down a bush track at dawn in this 3-lane runner. Swipe to change lanes, jump rocks and logs, duck low branches, and collect apples as the speed keeps climbing. How far can the deer get?",
       "features": [
         "3 lanes, jump and duck",
@@ -186,7 +189,7 @@
       "package": "nz.deerslayer.hunting",
       "category": "Tools",
       "blurb": "NZ deer guide, roar calendar, sun/moon, hunt log",
-      "description": "Offline NZ deer hunting companion. Species guide for red, fallow, sika, rusa, sambar and whitetail deer, a roar and rut calendar, sunrise/sunset and moon phase calculator for NZ towns, a wind and scent compass, and a hunt log. General information only — always check DOC permits and firearms rules.",
+      "description": "Offline NZ deer hunting companion. Species guide for red, fallow, sika, rusa, sambar and whitetail deer, a roar and rut calendar, sunrise/sunset and moon phase calculator for NZ towns, a wind and scent compass, and a hunt log. General information only \u2014 always check DOC permits and firearms rules.",
       "features": [
         "6 deer species guide",
         "Roar season calendar",
@@ -208,7 +211,7 @@
       "package": "nz.fishing.tides",
       "category": "Tools",
       "blurb": "Tide estimates, species and knot guides, catch log",
-      "description": "Offline NZ fishing companion. Approximate tide estimates for 10 NZ ports with moon phase and solunar bite times, a fish species guide, knot-tying steps, and a catch log. Tide times are estimates only — check official LINZ/MetService tables before boating or fishing.",
+      "description": "Offline NZ fishing companion. Approximate tide estimates for 10 NZ ports with moon phase and solunar bite times, a fish species guide, knot-tying steps, and a catch log. Tide times are estimates only \u2014 check official LINZ/MetService tables before boating or fishing.",
       "features": [
         "Tide estimates for 10 NZ ports",
         "Moon phase and solunar bite times",
@@ -249,8 +252,8 @@
       "name": "Bush Defence",
       "package": "nz.bush.defence",
       "category": "Games",
-      "blurb": "Tower defence — stop pests reaching the kiwi nest",
-      "description": "Cartoon tower defence in the NZ bush. Rats, stoats and possums follow the track toward the kiwi nest — place traps, spotlights, fences and sprayers, earn coins, upgrade your defences and hold the line wave after wave.",
+      "blurb": "Tower defence \u2014 stop pests reaching the kiwi nest",
+      "description": "Cartoon tower defence in the NZ bush. Rats, stoats and possums follow the track toward the kiwi nest \u2014 place traps, spotlights, fences and sprayers, earn coins, upgrade your defences and hold the line wave after wave.",
       "features": [
         "4 towers: trap, spotlight, fence, spray",
         "Upgrade and sell towers",
@@ -293,7 +296,7 @@
       "name": "Deer Target Range",
       "package": "nz.deer.range",
       "category": "Games",
-      "blurb": "Archery range — steel deer targets, wind and sway",
+      "blurb": "Archery range \u2014 steel deer targets, wind and sway",
       "description": "Archery at the range: steel deer-silhouette targets from 20 to 60 metres, moving targets, per-shot wind and a steady meter. Drag to aim, release to loose, and chase the bullseye across four rounds.",
       "features": [
         "4 rounds, 20-60m, moving targets",
@@ -316,7 +319,7 @@
       "package": "nz.kiwi.bricks",
       "category": "Games",
       "blurb": "Brick breaker with NZ layouts and power-ups",
-      "description": "Brick breaker with NZ-themed layouts — kiwi, silver fern, antlers, Aoraki and koru. Drag the paddle, angle your shots, catch power-ups like wide paddle, multi-ball and lasers, and clear every level.",
+      "description": "Brick breaker with NZ-themed layouts \u2014 kiwi, silver fern, antlers, Aoraki and koru. Drag the paddle, angle your shots, catch power-ups like wide paddle, multi-ball and lasers, and clear every level.",
       "features": [
         "5 NZ brick layouts",
         "Wide, multi-ball, slow, laser power-ups",
@@ -336,7 +339,7 @@
       "name": "Bush Brawl: Fight Night",
       "package": "nz.bush.brawl",
       "category": "Games",
-      "blurb": "REAL 3D arena fighter — joystick, orbit camera, unlockable fighters",
+      "blurb": "REAL 3D arena fighter \u2014 joystick, orbit camera, unlockable fighters",
       "description": "Original REAL 3D arena fighting game (OpenGL). Free-roam the 3D arena with the left joystick, drag to orbit the camera, sidestep to dodge, chain combos, launch and juggle, throw, and unleash special moves. 8 fighters (5 unlockable), 5 stages, Arcade ladder, Versus, Survival waves and Training. Best of three rounds, cartoon action, no gore.",
       "features": [
         "Real 3D arena + 3D fighters (OpenGL)",
@@ -358,8 +361,8 @@
       "name": "Possum Patrol",
       "package": "nz.possum.patrol",
       "category": "Games",
-      "blurb": "Spotlight shooter — pests poof, protect the natives",
-      "description": "Night spotlight shooter in the bush. Possums, stoats and rats dash between cover — drag to aim, fire, reload, chain headshot combos and guard the eggs. Kiwi and tui are protected: shoot one and it costs you.",
+      "blurb": "Spotlight shooter \u2014 pests poof, protect the natives",
+      "description": "Night spotlight shooter in the bush. Possums, stoats and rats dash between cover \u2014 drag to aim, fire, reload, chain headshot combos and guard the eggs. Kiwi and tui are protected: shoot one and it costs you.",
       "features": [
         "Drag aim, FIRE button, reload",
         "Headshot bonus and combo multiplier",
@@ -402,8 +405,8 @@
       "name": "Blackout AI",
       "package": "nz.blackout.ai",
       "category": "Tools",
-      "blurb": "Your own AI — access code required, store-style accounts, owner-locked developer tools",
-      "description": "Access code required — coins can't buy this one. Redeem a code in Profile > Rewards to unlock. Your own AI assistant with its brain running 100% on your phone: no API key, no cost, chats never leave the device. Accounts like Blackout Store: profiles with avatar/colour and optional password, guest mode, each profile keeps its own chats, images, voice setting and stats while the brain and knowledge are shared. Developer tools are attached to the owner account only: training, personality, brain settings, Moltbook and training export unlock only when signed in as owner. Download the brain once on Wi-Fi (Fast 547 MB or Smart 1.6 GB), then chat offline forever. 15,178-entry knowledge pack built in — coding, NZ, hunting, fishing, ham radio, DayZ, science, history, faith and more.",
+      "blurb": "Your own AI \u2014 access code required, store-style accounts, owner-locked developer tools",
+      "description": "Access code required \u2014 coins can't buy this one. Redeem a code in Profile > Rewards to unlock. Your own AI assistant with its brain running 100% on your phone: no API key, no cost, chats never leave the device. Accounts like Blackout Store: profiles with avatar/colour and optional password, guest mode, each profile keeps its own chats, images, voice setting and stats while the brain and knowledge are shared. Developer tools are attached to the owner account only: training, personality, brain settings, Moltbook and training export unlock only when signed in as owner. Download the brain once on Wi-Fi (Fast 547 MB or Smart 1.6 GB), then chat offline forever. 15,178-entry knowledge pack built in \u2014 coding, NZ, hunting, fishing, ham radio, DayZ, science, history, faith and more.",
       "features": [
         "Access code required (no coin purchase)",
         "Accounts like Blackout Store: profiles, avatar/colour, guest mode",
@@ -433,8 +436,8 @@
       "name": "Blackout Messenger",
       "package": "nz.blackout.messenger",
       "category": "Social",
-      "blurb": "Encrypted messaging, stories, photos + call ringing — free server, friend codes",
-      "description": "Blackout-style messenger with a real free server behind it. Add friends by friend code (username + public key) and chats, photos, stories and call ringing are end-to-end encrypted (ECDH + AES-GCM) — the public server only sees scrambled ciphertext, no signup and no passwords stored. Accounts/profiles, friends, stories row + viewer, photo sharing + gallery, calls tab with recent calls, search, notifications and settings. Demo contacts included so you can try the layout; real friends need each other's codes. Call audio/video via WebRTC is coming in an update — ringing/accept/decline is real now.",
+      "blurb": "Encrypted messaging, stories, photos + call ringing \u2014 free server, friend codes",
+      "description": "Blackout-style messenger with a real free server behind it. Add friends by friend code (username + public key) and chats, photos, stories and call ringing are end-to-end encrypted (ECDH + AES-GCM) \u2014 the public server only sees scrambled ciphertext, no signup and no passwords stored. Accounts/profiles, friends, stories row + viewer, photo sharing + gallery, calls tab with recent calls, search, notifications and settings. Demo contacts included so you can try the layout; real friends need each other's codes. Call audio/video via WebRTC is coming in an update \u2014 ringing/accept/decline is real now.",
       "features": [
         "Real cross-phone messaging via free public server",
         "End-to-end encrypted chats/photos/stories (ECDH + AES-GCM)",
