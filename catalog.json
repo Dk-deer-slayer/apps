@@ -1,5 +1,5 @@
 {
-  "store": "Deer Slayers Apps",
+  "store": "Blackout Store",
   "owner": "Dk-deer-slayer",
   "apps": [
     {
@@ -45,12 +45,12 @@
       "iconUrl": "https://raw.githubusercontent.com/Dk-deer-slayer/apps/main/icons/flappy.png"
     },
     {
-      "id": "deer-slayers-apps",
-      "name": "Deer Slayers Apps",
+      "id": "blackout-store",
+      "name": "Blackout Store",
       "package": "nz.apex.apps",
       "category": "Tools",
       "blurb": "Free apps & games with daily rewards, coins and profiles",
-      "description": "Deer Slayers Apps is a free app store. Create a profile on this device to earn coins from daily login rewards, a daily spin, installs, ratings and favourites. Spend coins to unlock premium games, avatar frames and profile titles. Share the store with a link or QR code. Browse apps and games, tap Install, and get updates automatically — the store checks for new apps and versions every time it opens, and works offline with the apps built into it.",
+      "description": "Blackout Store is a free app store. Create a profile on this device to earn coins from daily login rewards, a daily spin, installs, ratings and favourites. Spend coins to unlock premium games, avatar frames and profile titles. Share the store with a link or QR code. Browse apps and games, tap Install, and get updates automatically — the store checks for new apps and versions every time it opens, and works offline with the apps built into it.",
       "features": [
         "Daily login rewards with streaks and a daily spin wheel",
         "Coins for installing, rating and favouriting apps",
@@ -62,11 +62,11 @@
         "Free, no ads"
       ],
       "featured": false,
-      "versionName": "1.8.1",
-      "versionCode": 11,
-      "size": 620758,
-      "download": "https://github.com/Dk-deer-slayer/apps/releases/download/app-store-v1.8.1/DeerSlayersApps.apk",
-      "iconUrl": "https://raw.githubusercontent.com/Dk-deer-slayer/apps/main/icons/deer-slayers.png"
+      "versionName": "1.9",
+      "versionCode": 12,
+      "size": 694490,
+      "download": "https://github.com/Dk-deer-slayer/apps/releases/download/blackout-store-v1.9/BlackoutStore.apk",
+      "iconUrl": "https://raw.githubusercontent.com/Dk-deer-slayer/apps/main/icons/blackout.png"
     },
     {
       "id": "possum-whack",

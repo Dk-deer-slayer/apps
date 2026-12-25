@@ -12,13 +12,13 @@
   {
    "purpose": "any",
    "sizes": "512x512",
-   "src": "icons/deer-slayers.png",
+   "src": "icons/blackout.png",
    "type": "image/png"
   }
  ],
- "name": "Deer Slayers Apps",
+ "name": "Blackout Store",
  "scope": ".",
- "short_name": "Deer Slayers",
+ "short_name": "Blackout",
  "start_url": ".",
  "theme_color": "#0a0a0c"
 }
