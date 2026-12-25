@@ -31,16 +31,17 @@
       "description": "Listen to amateur radio over the internet, no radio or licence needed. Tune into worldwide DMR talkgroups (including NZ) or add your own talkgroup numbers, D-STAR reflectors, a P25/Fusion hub and analog FM systems, plus a directory of 256 NZ and 185 Australian repeaters with per-repeater talkgroup lists. Audio keeps playing with your screen locked.",
       "features": [
         "DMR, D-STAR, P25 and analog tabs",
+        "Mt Climie + NZ D-STAR repeaters on the D-STAR tab",
         "Add your own DMR talkgroups",
         "441 NZ + AU repeaters with search and filters",
         "Per-repeater talkgroups you can edit",
         "Screen-off playback, receive-only"
       ],
       "featured": false,
-      "versionName": "1.4.1",
-      "versionCode": 6,
+      "versionName": "1.4.2",
+      "versionCode": 7,
       "size": 165336,
-      "download": "https://github.com/Dk-deer-slayer/apps/releases/download/ham-listener-nz-v1.4.1/DStarListener.apk",
+      "download": "https://github.com/Dk-deer-slayer/apps/releases/download/ham-listener-nz-v1.4.2/DStarListener.apk",
       "iconUrl": "https://raw.githubusercontent.com/Dk-deer-slayer/apps/main/icons/ham.png"
     },
     {
