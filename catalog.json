@@ -1,500 +1,500 @@
 {
- "store": "Blackout Store",
- "owner": "Dk-deer-slayer",
- "apps": [
-  {
-   "id": "ham-listener-nz",
-   "name": "Ham Listener NZ",
-   "package": "nz.dstar.listener",
-   "category": "Radio",
-   "blurb": "Listen to ham radio \u2014 DMR, D-STAR, P25, analog",
-   "description": "Listen to amateur radio over the internet, no radio or licence needed. Tune into worldwide DMR talkgroups (including NZ) or add your own talkgroup numbers, D-STAR reflectors, a P25/Fusion hub and analog FM systems, plus a directory of 256 NZ and 185 Australian repeaters with per-repeater talkgroup lists. Audio keeps playing with your screen locked.",
-   "features": [
-    "DMR, D-STAR, P25 and analog tabs",
-    "Mt Climie + NZ D-STAR repeaters on the D-STAR tab",
-    "Add your own DMR talkgroups",
-    "441 NZ + AU repeaters with search and filters",
-    "Per-repeater talkgroups you can edit",
-    "Screen-off playback, receive-only"
-   ],
-   "featured": false,
-   "versionName": "1.4.2",
-   "versionCode": 7,
-   "size": 165336,
-   "download": "https://github.com/Dk-deer-slayer/apps/releases/download/ham-listener-nz-v1.4.2/DStarListener.apk",
-   "iconUrl": "https://raw.githubusercontent.com/Dk-deer-slayer/apps/main/icons/ham.png",
-   "sha256": "2c3a579b7d8115b6e4dc33deaad789a1e91d9f643cf45cfad53ef66502db5a74"
-  },
-  {
-   "id": "flappy-kiwi",
-   "name": "Flappy Kiwi",
-   "package": "nz.flappy.kiwi",
-   "category": "Games",
-   "blurb": "Flap the kiwi through the pipes \u2014 how far can you get?",
-   "description": "The classic tap-to-flap game, Kiwi style. Guide the kiwi through the pipes, chase medals from bronze to platinum, and watch the sky change from day to dusk as your score climbs. v1.2 skins update: 9 kiwi skins to unlock \u2014 Thug Life, Golden, Ninja, Pirate, Rainbow, Robo, Santa and Midnight \u2014 each with its own trail and pipe theme.",
-   "features": [
-    "9 unlockable kiwi skins (Thug Life shades + gold chain!)",
-    "Per-skin trail effects and pipe themes",
-    "Day-to-dusk sky with stars as you score",
-    "Medals, next-medal hint and saved best score",
-    "Sound effects with mute"
-   ],
-   "featured": false,
-   "versionName": "1.2",
-   "versionCode": 5,
-   "size": 570799,
-   "download": "https://github.com/Dk-deer-slayer/apps/releases/download/flappy-kiwi-v1.2/FlappyKiwi.apk",
-   "iconUrl": "https://raw.githubusercontent.com/Dk-deer-slayer/apps/main/icons/flappy.png",
-   "sha256": "b5a8d0678f0659e704c84ea3f4ea50e2174b30509c75bf5ced49577b37a297f2"
-  },
-  {
-   "id": "blackout-store",
-   "name": "Blackout Store",
-   "package": "nz.apex.apps",
-   "category": "Tools",
-   "blurb": "Free apps & games with daily rewards, coins and profiles",
-   "description": "Blackout Store is a free app store. Create a profile on this device to earn coins from daily login rewards, a daily spin, installs, ratings and favourites. Spend coins to unlock premium games, avatar frames and profile titles. Share the store with a link or QR code. Browse apps and games, tap Install, and get updates automatically \u2014 the store checks for new apps and versions every time it opens; apps download from the online catalog, so installing needs a connection.",
-   "features": [
-    "Daily login rewards with streaks and a daily spin wheel",
-    "Coins for installing, rating and favouriting apps",
-    "Coin-priced premium games, avatar frames and titles",
-    "Owner account with free-access grants and coin gifts",
-    "Share store/app links and a scannable QR code",
-    "Login profiles, favourites, wishlist and ratings on this device",
-    "Store updates itself from inside the app",
-    "Free, no ads",
-    "Play Protect-friendly installs via Android's installer"
-   ],
-   "featured": false,
-   "versionName": "1.9.6",
-   "versionCode": 18,
-   "size": 514180,
-   "download": "https://github.com/Dk-deer-slayer/apps/releases/download/blackout-store-v1.9.6/BlackoutStore.apk",
-   "iconUrl": "https://raw.githubusercontent.com/Dk-deer-slayer/apps/main/icons/blackout.png",
-   "sha256": "eba330672cc9ae2afe15e88816ba1273602b0e0734ca7fb827d1107775993743"
-  },
-  {
-   "id": "possum-whack",
-   "name": "Possum Whack",
-   "package": "nz.possum.whack",
-   "category": "Games",
-   "blurb": "Whack the possums, spare the kiwi \u2014 60 seconds!",
-   "description": "Possums are popping out of tree stumps all over the NZ bush at night. Whack as many as you can in 60 seconds, chain combos for big multipliers, grab the golden possum for bonus points \u2014 but whatever you do, don't whack the kiwi!",
-   "features": [
-    "60-second rounds, fast and getting faster",
-    "Combo multiplier up to x5",
-    "Golden possum bonus",
-    "Don't whack the kiwi!",
-    "Medals and saved best score"
-   ],
-   "featured": false,
-   "versionName": "1.1",
-   "versionCode": 2,
-   "size": 214233,
-   "download": "https://github.com/Dk-deer-slayer/apps/releases/download/possum-whack-v1.1/PossumWhack.apk",
-   "iconUrl": "https://raw.githubusercontent.com/Dk-deer-slayer/apps/main/icons/possum-whack.png",
-   "sha256": "77cebeea3e44e7bca863cbe9ce736e0468722f4d52dfe008e4d8495fa1285f95"
-  },
-  {
-   "id": "kiwi-runner",
-   "name": "Kiwi Runner",
-   "package": "nz.kiwi.runner",
-   "category": "Games",
-   "blurb": "Run the kiwi through the bush \u2014 jump, duck, collect worms",
-   "description": "An endless runner through the NZ bush at dusk. Tap to jump logs, rocks and puddles, double-tap for a double jump, duck under low branches, and collect worms and berries as the speed keeps climbing. How far can your kiwi get?",
-   "features": [
-    "Jump, double-jump and duck",
-    "Big, bright logs, rocks, puddles and branches",
-    "Worms and berries to collect",
-    "Speed ramps up",
-    "Medals and saved best distance"
-   ],
-   "featured": false,
-   "versionName": "1.1",
-   "versionCode": 2,
-   "size": 160989,
-   "download": "https://github.com/Dk-deer-slayer/apps/releases/download/kiwi-runner-v1.1/KiwiRunner.apk",
-   "iconUrl": "https://raw.githubusercontent.com/Dk-deer-slayer/apps/main/icons/kiwi-runner.png",
-   "sha256": "5fbe2b4fc6feff6dd9dd7e6c6468197d0a9b8661a8d49672c6328a7bbd6d1847"
-  },
-  {
-   "id": "kiwi-snake",
-   "name": "Kiwi Snake",
-   "package": "nz.kiwi.snake",
-   "category": "Games",
-   "blurb": "Snake in the NZ bush \u2014 eat worms, chase berries",
-   "description": "The classic snake game, Kiwi style. Steer the kiwi-headed snake through the bush at night, eat wiggling worms to grow, grab timed berries for bonus points, and do not hit the walls or yourself. Speed ramps up the more you eat.",
-   "features": [
-    "Swipe steering + optional D-pad",
-    "Worms and timed berry bonuses",
-    "Speed ramp, medals, saved best score",
-    "Sounds with mute, vibration"
-   ],
-   "featured": false,
-   "versionName": "1.0",
-   "versionCode": 1,
-   "size": 173271,
-   "download": "https://github.com/Dk-deer-slayer/apps/releases/download/kiwi-snake-v1.0/KiwiSnake.apk",
-   "iconUrl": "https://raw.githubusercontent.com/Dk-deer-slayer/apps/main/icons/kiwi-snake.png",
-   "sha256": "f8624f979398c768f2543a53c1baa91f161e2f366f54281c2d9ce9ac1b12319e"
-  },
-  {
-   "id": "bush-memory",
-   "name": "Bush Memory Match",
-   "package": "nz.bush.memory",
-   "category": "Games",
-   "blurb": "Match pairs of NZ animals \u2014 kiwi, tui, kea and more",
-   "description": "Flip the fern cards and match pairs of NZ animals: kiwi, tui, possum, deer, weta, morepork, kea and takahe. Three levels from a gentle bush walk to deep bush, with star ratings and best times to beat.",
-   "features": [
-    "3 levels, up to 10 pairs",
-    "8+ NZ animals with name labels",
-    "Timer, moves and star ratings",
-    "Best time/moves saved per level"
-   ],
-   "featured": false,
-   "versionName": "1.0",
-   "versionCode": 1,
-   "size": 165085,
-   "download": "https://github.com/Dk-deer-slayer/apps/releases/download/bush-memory-v1.0/BushMemory.apk",
-   "iconUrl": "https://raw.githubusercontent.com/Dk-deer-slayer/apps/main/icons/bush-memory.png",
-   "sha256": "e27460b6755ab99e2e35395ac406610dc5bfa5ec9db87ac1b2943ea4765f5c30"
-  },
-  {
-   "id": "deer-dash",
-   "name": "Deer Dash",
-   "package": "nz.deer.dash",
-   "category": "Games",
-   "blurb": "3-lane deer runner \u2014 dodge trees, collect apples",
-   "description": "Dash down a bush track at dawn in this 3-lane runner. Swipe to change lanes, jump rocks and logs, duck low branches, and collect apples as the speed keeps climbing. How far can the deer get?",
-   "features": [
-    "3 lanes, jump and duck",
-    "Trees, rocks, logs and branches to dodge",
-    "Apples, milestones and medals",
-    "Saved best distance, sounds with mute"
-   ],
-   "featured": false,
-   "versionName": "1.0",
-   "versionCode": 1,
-   "size": 160989,
-   "download": "https://github.com/Dk-deer-slayer/apps/releases/download/deer-dash-v1.0/DeerDash.apk",
-   "iconUrl": "https://raw.githubusercontent.com/Dk-deer-slayer/apps/main/icons/deer-dash.png",
-   "sha256": "df264a4f75ab9cb118b3516a3e0532da257d0326fbfe6e6a482db29400638a2a"
-  },
-  {
-   "id": "deer-hunting",
-   "name": "Deer Slayer Hunting",
-   "package": "nz.deerslayer.hunting",
-   "category": "Tools",
-   "blurb": "NZ deer guide, roar calendar, sun/moon, hunt log",
-   "description": "Offline NZ deer hunting companion. Species guide for red, fallow, sika, rusa, sambar and whitetail deer, a roar and rut calendar, sunrise/sunset and moon phase calculator for NZ towns, a wind and scent compass, and a hunt log. General information only \u2014 always check DOC permits and firearms rules.",
-   "features": [
-    "6 deer species guide",
-    "Roar season calendar",
-    "Sunrise/sunset + moon phase, offline",
-    "Wind compass and hunt log",
-    "No internet, no permissions"
-   ],
-   "featured": true,
-   "versionName": "1.0",
-   "versionCode": 1,
-   "size": 177630,
-   "download": "https://github.com/Dk-deer-slayer/apps/releases/download/deer-hunting-v1.0/DeerSlayerHunting.apk",
-   "iconUrl": "https://raw.githubusercontent.com/Dk-deer-slayer/apps/main/icons/deer-hunting.png",
-   "sha256": "4a04295a5ecf7d8cd3c71b30d5e005576b694ad53e12e4cbcaf22e3125ba9614"
-  },
-  {
-   "id": "nz-fishing",
-   "name": "NZ Fishing",
-   "package": "nz.fishing.tides",
-   "category": "Tools",
-   "blurb": "Tide estimates, species and knot guides, catch log",
-   "description": "Offline NZ fishing companion. Approximate tide estimates for 10 NZ ports with moon phase and solunar bite times, a fish species guide, knot-tying steps, and a catch log. Tide times are estimates only \u2014 check official LINZ/MetService tables before boating or fishing.",
-   "features": [
-    "Tide estimates for 10 NZ ports",
-    "Moon phase and solunar bite times",
-    "10 species guide, knot guide",
-    "Catch log, fully offline"
-   ],
-   "featured": false,
-   "versionName": "1.0",
-   "versionCode": 1,
-   "size": 181724,
-   "download": "https://github.com/Dk-deer-slayer/apps/releases/download/nz-fishing-v1.0/NZFishing.apk",
-   "iconUrl": "https://raw.githubusercontent.com/Dk-deer-slayer/apps/main/icons/nz-fishing.png",
-   "sha256": "6a9fd275d83bda9225ce4444eae3050fd80a80416ea06d079a39850f6dc0e147"
-  },
-  {
-   "id": "toolbox-nz",
-   "name": "Toolbox NZ",
-   "package": "nz.toolbox.nz",
-   "category": "Tools",
-   "blurb": "Torch, Morse, converter, compass, level, timer",
-   "description": "Five offline tools in one app: screen and camera torch with strobe and SOS, Morse code translator, flasher and practice quiz, unit converter with deer weight estimates, compass and bubble level, plus stopwatch and countdown timer.",
-   "features": [
-    "Torch with strobe and SOS",
-    "Morse translator, flasher and quiz",
-    "Unit converter + deer weight estimate",
-    "Compass, bubble level, stopwatch/timer"
-   ],
-   "featured": false,
-   "versionName": "1.0",
-   "versionCode": 1,
-   "size": 112092,
-   "download": "https://github.com/Dk-deer-slayer/apps/releases/download/toolbox-nz-v1.0/ToolboxNZ.apk",
-   "iconUrl": "https://raw.githubusercontent.com/Dk-deer-slayer/apps/main/icons/toolbox-nz.png",
-   "sha256": "45fbc6a69d4be9d26dc7796125ddd9e815f6aa28e2ab67b79a9a360fe86b4b6c"
-  },
-  {
-   "id": "bush-defence",
-   "name": "Bush Defence",
-   "package": "nz.bush.defence",
-   "category": "Games",
-   "blurb": "Tower defence \u2014 stop pests reaching the kiwi nest",
-   "description": "Cartoon tower defence in the NZ bush. Rats, stoats and possums follow the track toward the kiwi nest \u2014 place traps, spotlights, fences and sprayers, earn coins, upgrade your defences and hold the line wave after wave.",
-   "features": [
-    "4 towers: trap, spotlight, fence, spray",
-    "Upgrade and sell towers",
-    "Escalating pest waves",
-    "Speed-up, pause, best wave saved"
-   ],
-   "featured": false,
-   "versionName": "1.0",
-   "versionCode": 1,
-   "size": 152797,
-   "download": "https://github.com/Dk-deer-slayer/apps/releases/download/bush-defence-v1.0/BushDefence.apk",
-   "iconUrl": "https://raw.githubusercontent.com/Dk-deer-slayer/apps/main/icons/bush-defence.png",
-   "priceCoins": 500,
-   "sha256": "9df4f691638c84bb6782631dd0dd0c594adad7f6ac9410ae2a00a8d75ee05b32"
-  },
-  {
-   "id": "trout-fishing",
-   "name": "Trout Fishing",
-   "package": "nz.trout.fishing",
-   "category": "Games",
-   "blurb": "Cast, strike and reel in NZ trout",
-   "description": "A cast-and-reel skill game on a clear NZ river. Drag back and release to cast into the deep hole, strike when the fish takes, then play the tension meter to land rainbow and brown trout, salmon and the odd longfin eel.",
-   "features": [
-    "Drag-back casting with trajectory preview",
-    "Strike timing and tension-meter fights",
-    "4 species with size and weight",
-    "Best score and biggest catch saved"
-   ],
-   "featured": false,
-   "versionName": "1.0",
-   "versionCode": 1,
-   "size": 160983,
-   "download": "https://github.com/Dk-deer-slayer/apps/releases/download/trout-fishing-v1.0/TroutFishing.apk",
-   "iconUrl": "https://raw.githubusercontent.com/Dk-deer-slayer/apps/main/icons/trout-fishing.png",
-   "priceCoins": 300,
-   "sha256": "369af1d3091cbc988ddab883f2a3007de5d802cbddf24647b2711388115d0697"
-  },
-  {
-   "id": "deer-range",
-   "name": "Deer Target Range",
-   "package": "nz.deer.range",
-   "category": "Games",
-   "blurb": "Archery range \u2014 steel deer targets, wind and sway",
-   "description": "Archery at the range: steel deer-silhouette targets from 20 to 60 metres, moving targets, per-shot wind and a steady meter. Drag to aim, release to loose, and chase the bullseye across four rounds.",
-   "features": [
-    "4 rounds, 20-60m, moving targets",
-    "Wind drift and arm-sway steady meter",
-    "Scoring rings up to 100",
-    "Best score and accuracy saved"
-   ],
-   "featured": false,
-   "versionName": "1.0",
-   "versionCode": 1,
-   "size": 193757,
-   "download": "https://github.com/Dk-deer-slayer/apps/releases/download/deer-range-v1.0/DeerTargetRange.apk",
-   "iconUrl": "https://raw.githubusercontent.com/Dk-deer-slayer/apps/main/icons/deer-range.png",
-   "priceCoins": 300,
-   "sha256": "411f58c1479f72fac6b69b710c7cab46003776dedcbb7cbe058ca6d92885b9de"
-  },
-  {
-   "id": "kiwi-bricks",
-   "name": "Kiwi Brick Breaker",
-   "package": "nz.kiwi.bricks",
-   "category": "Games",
-   "blurb": "Brick breaker with NZ layouts and power-ups",
-   "description": "Brick breaker with NZ-themed layouts \u2014 kiwi, silver fern, antlers, Aoraki and koru. Drag the paddle, angle your shots, catch power-ups like wide paddle, multi-ball and lasers, and clear every level.",
-   "features": [
-    "5 NZ brick layouts",
-    "Wide, multi-ball, slow, laser power-ups",
-    "Multi-hit and steel bricks",
-    "Lives, combos, best score saved"
-   ],
-   "featured": false,
-   "versionName": "1.0",
-   "versionCode": 1,
-   "size": 144601,
-   "download": "https://github.com/Dk-deer-slayer/apps/releases/download/kiwi-bricks-v1.0/KiwiBrickBreaker.apk",
-   "iconUrl": "https://raw.githubusercontent.com/Dk-deer-slayer/apps/main/icons/kiwi-bricks.png",
-   "sha256": "083d3b593b5f14764739d3b0ccd39c973d6b3e2c59b0cfe56aef7047f8fcb95b"
-  },
-  {
-   "id": "bush-brawl",
-   "name": "Bush Brawl: Fight Night",
-   "package": "nz.bush.brawl",
-   "category": "Games",
-   "blurb": "REAL 3D arena fighter \u2014 joystick, orbit camera, unlockable fighters",
-   "description": "Original REAL 3D arena fighting game (OpenGL). Free-roam the 3D arena with the left joystick, drag to orbit the camera, sidestep to dodge, chain combos, launch and juggle, throw, and unleash special moves. 8 fighters (5 unlockable), 5 stages, Arcade ladder, Versus, Survival waves and Training. Best of three rounds, cartoon action, no gore.",
-   "features": [
-    "Real 3D arena + 3D fighters (OpenGL)",
-    "Joystick movement + drag camera orbit",
-    "8 fighters, 5 unlockable, 5 stages",
-    "Arcade, Versus, Survival and Training modes"
-   ],
-   "featured": false,
-   "versionName": "1.2",
-   "versionCode": 4,
-   "size": 689583,
-   "download": "https://github.com/Dk-deer-slayer/apps/releases/download/bush-brawl-v1.2/BushBrawl.apk",
-   "iconUrl": "https://raw.githubusercontent.com/Dk-deer-slayer/apps/main/icons/bush-brawl.png",
-   "priceCoins": 800,
-   "sha256": "0fbcc29ec4b2cecfdca107893ad4188a95906f75067574f4eee8f9b7327b4695"
-  },
-  {
-   "id": "possum-patrol",
-   "name": "Possum Patrol",
-   "package": "nz.possum.patrol",
-   "category": "Games",
-   "blurb": "Spotlight shooter \u2014 pests poof, protect the natives",
-   "description": "Night spotlight shooter in the bush. Possums, stoats and rats dash between cover \u2014 drag to aim, fire, reload, chain headshot combos and guard the eggs. Kiwi and tui are protected: shoot one and it costs you.",
-   "features": [
-    "Drag aim, FIRE button, reload",
-    "Headshot bonus and combo multiplier",
-    "Protected kiwi and tui penalties",
-    "Waves, eggs to defend, best score"
-   ],
-   "featured": false,
-   "versionName": "1.0",
-   "versionCode": 1,
-   "size": 238809,
-   "download": "https://github.com/Dk-deer-slayer/apps/releases/download/possum-patrol-v1.0/PossumPatrol.apk",
-   "iconUrl": "https://raw.githubusercontent.com/Dk-deer-slayer/apps/main/icons/possum-patrol.png",
-   "priceCoins": 500,
-   "sha256": "4850045587f56813b9a0d8a1dea95d6bd3e49ba8b3536399d3d7cfa5150b1afe"
-  },
-  {
-   "id": "bush-survival",
-   "name": "Bush Survival",
-   "package": "nz.bush.survival",
-   "category": "Games",
-   "blurb": "REAL 3D bush survival revamp - garden, bees, watchtower, difficulty",
-   "description": "Real 3D (OpenGL) NZ bush survival revamp: gradient sky, rainbow, fireflies, birds, detailed terrain/water, shadows and night glow. Difficulty select, garden plot, bee box, watchtower, bandage, 20 quests, pinch zoom and camera smoothing. Hunt, fish, cook, build campfire/shelter/cabin, crafting tiers up to rifle, pistol and shotgun. Wild pigs and stoats telegraph then attack. Rain, storms, fog, wind and a full sun/day cycle.",
-   "features": [
-    "Real 3D revamp: sky/rainbow/fireflies/terrain detail",
-    "Difficulty + garden/bee box/watchtower/bandage",
-    "20 quests, pinch zoom, tool row",
-    "Hunting, fishing, guns, weather, outfits"
-   ],
-   "featured": false,
-   "versionName": "1.3",
-   "versionCode": 4,
-   "size": 738674,
-   "download": "https://github.com/Dk-deer-slayer/apps/releases/download/bush-survival-v1.3/BushSurvival.apk",
-   "iconUrl": "https://raw.githubusercontent.com/Dk-deer-slayer/apps/main/icons/bush-survival.png",
-   "priceCoins": 600,
-   "sha256": "eefd72d57333f642e426a5695dc243fafdc2fc0106144adea9d98fd294a3ee8a"
-  },
-  {
-   "id": "blackout-ai",
-   "name": "Blackout AI",
-   "package": "nz.blackout.ai",
-   "category": "Tools",
-   "blurb": "Your own AI \u2014 access code required, store-style accounts, owner-locked developer tools",
-   "description": "Access code required \u2014 coins can't buy this one. Redeem a code in Profile > Rewards to unlock. Your own AI assistant with its brain running 100% on your phone: no API key, no cost, chats never leave the device. Accounts like Blackout Store: profiles with avatar/colour and optional password, guest mode, each profile keeps its own chats, images, voice setting and stats while the brain and knowledge are shared. Developer tools are attached to the owner account only: training, personality, brain settings, Moltbook and training export unlock only when signed in as owner. Download the brain once on Wi-Fi (Fast 547 MB or Smart 1.6 GB), then chat offline forever. 15,178-entry knowledge pack built in \u2014 coding, NZ, hunting, fishing, ham radio, DayZ, science, history, faith and more.",
-   "features": [
-    "Access code required (no coin purchase)",
-    "Accounts like Blackout Store: profiles, avatar/colour, guest mode",
-    "Per-profile chats, images, voice and stats; shared brain + knowledge",
-    "Owner account: Train/Brain/Moltbook locked to the owner",
-    "Calculator brain: exact arithmetic with working steps",
-    "ChatGPT-style sidebar + profile header, Blackout theme",
-    "On-device brain, works offline, no API key",
-    "15,178-entry knowledge pack built in",
-    "Image creation (styles + sizes, save/share/history)",
-    "Voice input (mic) + spoken replies toggle",
-    "Copy/share/regenerate replies, search knowledge + chats",
-    "Fast (547 MB) or Smart (1.6 GB) brain download",
-    "Data stored outside app in Files-visible folder"
-   ],
-   "featured": true,
-   "versionName": "1.7.7",
-   "versionCode": 21,
-   "size": 14313623,
-   "download": "https://github.com/Dk-deer-slayer/apps/releases/download/blackout-ai-v1.7.7/BlackoutAI.apk",
-   "iconUrl": "https://raw.githubusercontent.com/Dk-deer-slayer/apps/main/icons/blackout-ai.png",
-   "sha256": "383e5eda84035c864c93393bb8063ea9c750cff877c5c9960996825b9639ab18",
-   "codeOnly": true
-  },
-  {
-   "id": "blackout-messenger",
-   "name": "Blackout Messenger",
-   "package": "nz.blackout.messenger",
-   "category": "Social",
-   "blurb": "Encrypted messaging, stories, photos + call ringing \u2014 free server, friend codes",
-   "description": "Blackout-style messenger with a real free server behind it. Add friends by friend code (username + public key) and chats, photos, stories and call ringing are end-to-end encrypted (ECDH + AES-GCM) \u2014 the public server only sees scrambled ciphertext, no signup and no passwords stored. Accounts/profiles, friends, stories row + viewer, photo sharing + gallery, calls tab with recent calls, search, notifications and settings. Demo contacts included so you can try the layout; real friends need each other's codes. Call audio/video via WebRTC is coming in an update \u2014 ringing/accept/decline is real now.",
-   "features": [
-    "Real cross-phone messaging via free public server",
-    "End-to-end encrypted chats/photos/stories (ECDH + AES-GCM)",
-    "Friend codes with public key + safety code in chat",
-    "Accounts/profiles, switch accounts",
-    "Stories: post photo/text, viewer with progress",
-    "Photos in chat + shared gallery",
-    "Calls: real ring/accept/decline, recent calls (audio coming)",
-    "Presence (online/offline), search, notifications",
-    "Black/red Blackout theme"
-   ],
-   "featured": true,
-   "versionName": "1.0",
-   "versionCode": 1,
-   "size": 574834,
-   "download": "https://github.com/Dk-deer-slayer/apps/releases/download/blackout-messenger-v1.0/BlackoutMessenger.apk",
-   "iconUrl": "https://raw.githubusercontent.com/Dk-deer-slayer/apps/main/icons/blackout-messenger.png",
-   "sha256": "69aa38c1c3fed242859d8dbdd8db332c6503c9335056340d74b217b4f4a06106"
-  }
- ],
- "promoCodes": [
-  {
-   "appId": "all",
-   "label": "All premium games",
-   "codeHash": "e0315837f9571069053ae455b21d7c3177cbc3931c5ecef77c8562ae142f5aac"
-  },
-  {
-   "appId": "bush-brawl",
-   "label": "Bush Brawl",
-   "codeHash": "1e57cdc27e12acfd4c98281acedfc7f9964d22fc3408a85adde757363cc95192"
-  },
-  {
-   "appId": "bush-survival",
-   "label": "Bush Survival",
-   "codeHash": "d8738c5a39e0d11fd77c0f2bbc9211c9e936fcd4854c819ad89b98c2a10a3312"
-  },
-  {
-   "appId": "possum-patrol",
-   "label": "Possum Patrol",
-   "codeHash": "0f20d610fb0fc09aabd9f5fc66b329527e9d7ef19e17ce43356fc1fe2adcaceb"
-  },
-  {
-   "appId": "bush-defence",
-   "label": "Bush Defence",
-   "codeHash": "8c5820bfef856c7398069a47bcebef787691521ac421686667e5360dc0063e8c"
-  },
-  {
-   "appId": "trout-fishing",
-   "label": "Trout Fishing",
-   "codeHash": "bca2a354b4819aa1bb22c0f982fc336e0926508c7bffb2dbd9189299c3907510"
-  },
-  {
-   "appId": "deer-range",
-   "label": "Deer Target Range",
-   "codeHash": "111420d12213cb941264d0e174cd198d3e24f2d89828e15cca57497938523f77"
-  },
-  {
-   "appId": "blackout-ai",
-   "label": "Blackout AI",
-   "codeHash": "16e24008200f9a9d5b5a07c17b43861382bb2c212ce68c1da0ce49c8d691bb7b"
-  }
- ]
+  "store": "Blackout Store",
+  "owner": "Dk-deer-slayer",
+  "apps": [
+    {
+      "id": "ham-listener-nz",
+      "name": "Ham Listener NZ",
+      "package": "nz.dstar.listener",
+      "category": "Radio",
+      "blurb": "Listen to ham radio — DMR, D-STAR, P25, analog",
+      "description": "Listen to amateur radio over the internet, no radio or licence needed. Tune into worldwide DMR talkgroups (including NZ) or add your own talkgroup numbers, D-STAR reflectors, a P25/Fusion hub and analog FM systems, plus a directory of 256 NZ and 185 Australian repeaters with per-repeater talkgroup lists. Audio keeps playing with your screen locked.",
+      "features": [
+        "DMR, D-STAR, P25 and analog tabs",
+        "Mt Climie + NZ D-STAR repeaters on the D-STAR tab",
+        "Add your own DMR talkgroups",
+        "441 NZ + AU repeaters with search and filters",
+        "Per-repeater talkgroups you can edit",
+        "Screen-off playback, receive-only"
+      ],
+      "featured": false,
+      "versionName": "1.4.2",
+      "versionCode": 7,
+      "size": 165336,
+      "download": "https://github.com/Dk-deer-slayer/apps/releases/download/ham-listener-nz-v1.4.2/DStarListener.apk",
+      "iconUrl": "https://raw.githubusercontent.com/Dk-deer-slayer/apps/main/icons/ham.png",
+      "sha256": "2c3a579b7d8115b6e4dc33deaad789a1e91d9f643cf45cfad53ef66502db5a74"
+    },
+    {
+      "id": "flappy-kiwi",
+      "name": "Flappy Kiwi",
+      "package": "nz.flappy.kiwi",
+      "category": "Games",
+      "blurb": "Flap the kiwi through the pipes — how far can you get?",
+      "description": "The classic tap-to-flap game, Kiwi style. Guide the kiwi through the pipes, chase medals from bronze to platinum, and watch the sky change from day to dusk as your score climbs. v1.2 skins update: 9 kiwi skins to unlock — Thug Life, Golden, Ninja, Pirate, Rainbow, Robo, Santa and Midnight — each with its own trail and pipe theme.",
+      "features": [
+        "9 unlockable kiwi skins (Thug Life shades + gold chain!)",
+        "Per-skin trail effects and pipe themes",
+        "Day-to-dusk sky with stars as you score",
+        "Medals, next-medal hint and saved best score",
+        "Sound effects with mute"
+      ],
+      "featured": false,
+      "versionName": "1.2",
+      "versionCode": 5,
+      "size": 570799,
+      "download": "https://github.com/Dk-deer-slayer/apps/releases/download/flappy-kiwi-v1.2/FlappyKiwi.apk",
+      "iconUrl": "https://raw.githubusercontent.com/Dk-deer-slayer/apps/main/icons/flappy.png",
+      "sha256": "b5a8d0678f0659e704c84ea3f4ea50e2174b30509c75bf5ced49577b37a297f2"
+    },
+    {
+      "id": "blackout-store",
+      "name": "Blackout Store",
+      "package": "nz.apex.apps",
+      "category": "Tools",
+      "blurb": "Free apps & games with daily rewards, coins and profiles",
+      "description": "Blackout Store is a free app store. Create a profile on this device to earn coins from daily login rewards, a daily spin, installs, ratings and favourites. Spend coins to unlock premium games, avatar frames and profile titles. Share the store with a link or QR code. Browse apps and games, tap Install, and get updates automatically — the store checks for new apps and versions every time it opens; apps download from the online catalog, so installing needs a connection.",
+      "features": [
+        "Daily login rewards with streaks and a daily spin wheel",
+        "Coins for installing, rating and favouriting apps",
+        "Coin-priced premium games, avatar frames and titles",
+        "Owner account with free-access grants and coin gifts",
+        "Share store/app links and a scannable QR code",
+        "Login profiles, favourites, wishlist and ratings on this device",
+        "Store updates itself from inside the app",
+        "Free, no ads",
+        "Play Protect-friendly installs via Android's installer"
+      ],
+      "featured": false,
+      "versionName": "1.9.7",
+      "versionCode": 19,
+      "size": 522372,
+      "download": "https://github.com/Dk-deer-slayer/apps/releases/download/blackout-store-v1.9.7/BlackoutStore.apk",
+      "iconUrl": "https://raw.githubusercontent.com/Dk-deer-slayer/apps/main/icons/blackout.png",
+      "sha256": "77f137a2d4f69cf3ba57aa9a4c97dec2d2773d0906f8dbc5b5abcb91976b67b4"
+    },
+    {
+      "id": "possum-whack",
+      "name": "Possum Whack",
+      "package": "nz.possum.whack",
+      "category": "Games",
+      "blurb": "Whack the possums, spare the kiwi — 60 seconds!",
+      "description": "Possums are popping out of tree stumps all over the NZ bush at night. Whack as many as you can in 60 seconds, chain combos for big multipliers, grab the golden possum for bonus points — but whatever you do, don't whack the kiwi!",
+      "features": [
+        "60-second rounds, fast and getting faster",
+        "Combo multiplier up to x5",
+        "Golden possum bonus",
+        "Don't whack the kiwi!",
+        "Medals and saved best score"
+      ],
+      "featured": false,
+      "versionName": "1.1",
+      "versionCode": 2,
+      "size": 214233,
+      "download": "https://github.com/Dk-deer-slayer/apps/releases/download/possum-whack-v1.1/PossumWhack.apk",
+      "iconUrl": "https://raw.githubusercontent.com/Dk-deer-slayer/apps/main/icons/possum-whack.png",
+      "sha256": "77cebeea3e44e7bca863cbe9ce736e0468722f4d52dfe008e4d8495fa1285f95"
+    },
+    {
+      "id": "kiwi-runner",
+      "name": "Kiwi Runner",
+      "package": "nz.kiwi.runner",
+      "category": "Games",
+      "blurb": "Run the kiwi through the bush — jump, duck, collect worms",
+      "description": "An endless runner through the NZ bush at dusk. Tap to jump logs, rocks and puddles, double-tap for a double jump, duck under low branches, and collect worms and berries as the speed keeps climbing. How far can your kiwi get?",
+      "features": [
+        "Jump, double-jump and duck",
+        "Big, bright logs, rocks, puddles and branches",
+        "Worms and berries to collect",
+        "Speed ramps up",
+        "Medals and saved best distance"
+      ],
+      "featured": false,
+      "versionName": "1.1",
+      "versionCode": 2,
+      "size": 160989,
+      "download": "https://github.com/Dk-deer-slayer/apps/releases/download/kiwi-runner-v1.1/KiwiRunner.apk",
+      "iconUrl": "https://raw.githubusercontent.com/Dk-deer-slayer/apps/main/icons/kiwi-runner.png",
+      "sha256": "5fbe2b4fc6feff6dd9dd7e6c6468197d0a9b8661a8d49672c6328a7bbd6d1847"
+    },
+    {
+      "id": "kiwi-snake",
+      "name": "Kiwi Snake",
+      "package": "nz.kiwi.snake",
+      "category": "Games",
+      "blurb": "Snake in the NZ bush — eat worms, chase berries",
+      "description": "The classic snake game, Kiwi style. Steer the kiwi-headed snake through the bush at night, eat wiggling worms to grow, grab timed berries for bonus points, and do not hit the walls or yourself. Speed ramps up the more you eat.",
+      "features": [
+        "Swipe steering + optional D-pad",
+        "Worms and timed berry bonuses",
+        "Speed ramp, medals, saved best score",
+        "Sounds with mute, vibration"
+      ],
+      "featured": false,
+      "versionName": "1.0",
+      "versionCode": 1,
+      "size": 173271,
+      "download": "https://github.com/Dk-deer-slayer/apps/releases/download/kiwi-snake-v1.0/KiwiSnake.apk",
+      "iconUrl": "https://raw.githubusercontent.com/Dk-deer-slayer/apps/main/icons/kiwi-snake.png",
+      "sha256": "f8624f979398c768f2543a53c1baa91f161e2f366f54281c2d9ce9ac1b12319e"
+    },
+    {
+      "id": "bush-memory",
+      "name": "Bush Memory Match",
+      "package": "nz.bush.memory",
+      "category": "Games",
+      "blurb": "Match pairs of NZ animals — kiwi, tui, kea and more",
+      "description": "Flip the fern cards and match pairs of NZ animals: kiwi, tui, possum, deer, weta, morepork, kea and takahe. Three levels from a gentle bush walk to deep bush, with star ratings and best times to beat.",
+      "features": [
+        "3 levels, up to 10 pairs",
+        "8+ NZ animals with name labels",
+        "Timer, moves and star ratings",
+        "Best time/moves saved per level"
+      ],
+      "featured": false,
+      "versionName": "1.0",
+      "versionCode": 1,
+      "size": 165085,
+      "download": "https://github.com/Dk-deer-slayer/apps/releases/download/bush-memory-v1.0/BushMemory.apk",
+      "iconUrl": "https://raw.githubusercontent.com/Dk-deer-slayer/apps/main/icons/bush-memory.png",
+      "sha256": "e27460b6755ab99e2e35395ac406610dc5bfa5ec9db87ac1b2943ea4765f5c30"
+    },
+    {
+      "id": "deer-dash",
+      "name": "Deer Dash",
+      "package": "nz.deer.dash",
+      "category": "Games",
+      "blurb": "3-lane deer runner — dodge trees, collect apples",
+      "description": "Dash down a bush track at dawn in this 3-lane runner. Swipe to change lanes, jump rocks and logs, duck low branches, and collect apples as the speed keeps climbing. How far can the deer get?",
+      "features": [
+        "3 lanes, jump and duck",
+        "Trees, rocks, logs and branches to dodge",
+        "Apples, milestones and medals",
+        "Saved best distance, sounds with mute"
+      ],
+      "featured": false,
+      "versionName": "1.0",
+      "versionCode": 1,
+      "size": 160989,
+      "download": "https://github.com/Dk-deer-slayer/apps/releases/download/deer-dash-v1.0/DeerDash.apk",
+      "iconUrl": "https://raw.githubusercontent.com/Dk-deer-slayer/apps/main/icons/deer-dash.png",
+      "sha256": "df264a4f75ab9cb118b3516a3e0532da257d0326fbfe6e6a482db29400638a2a"
+    },
+    {
+      "id": "deer-hunting",
+      "name": "Deer Slayer Hunting",
+      "package": "nz.deerslayer.hunting",
+      "category": "Tools",
+      "blurb": "NZ deer guide, roar calendar, sun/moon, hunt log",
+      "description": "Offline NZ deer hunting companion. Species guide for red, fallow, sika, rusa, sambar and whitetail deer, a roar and rut calendar, sunrise/sunset and moon phase calculator for NZ towns, a wind and scent compass, and a hunt log. General information only — always check DOC permits and firearms rules.",
+      "features": [
+        "6 deer species guide",
+        "Roar season calendar",
+        "Sunrise/sunset + moon phase, offline",
+        "Wind compass and hunt log",
+        "No internet, no permissions"
+      ],
+      "featured": true,
+      "versionName": "1.0",
+      "versionCode": 1,
+      "size": 177630,
+      "download": "https://github.com/Dk-deer-slayer/apps/releases/download/deer-hunting-v1.0/DeerSlayerHunting.apk",
+      "iconUrl": "https://raw.githubusercontent.com/Dk-deer-slayer/apps/main/icons/deer-hunting.png",
+      "sha256": "4a04295a5ecf7d8cd3c71b30d5e005576b694ad53e12e4cbcaf22e3125ba9614"
+    },
+    {
+      "id": "nz-fishing",
+      "name": "NZ Fishing",
+      "package": "nz.fishing.tides",
+      "category": "Tools",
+      "blurb": "Tide estimates, species and knot guides, catch log",
+      "description": "Offline NZ fishing companion. Approximate tide estimates for 10 NZ ports with moon phase and solunar bite times, a fish species guide, knot-tying steps, and a catch log. Tide times are estimates only — check official LINZ/MetService tables before boating or fishing.",
+      "features": [
+        "Tide estimates for 10 NZ ports",
+        "Moon phase and solunar bite times",
+        "10 species guide, knot guide",
+        "Catch log, fully offline"
+      ],
+      "featured": false,
+      "versionName": "1.0",
+      "versionCode": 1,
+      "size": 181724,
+      "download": "https://github.com/Dk-deer-slayer/apps/releases/download/nz-fishing-v1.0/NZFishing.apk",
+      "iconUrl": "https://raw.githubusercontent.com/Dk-deer-slayer/apps/main/icons/nz-fishing.png",
+      "sha256": "6a9fd275d83bda9225ce4444eae3050fd80a80416ea06d079a39850f6dc0e147"
+    },
+    {
+      "id": "toolbox-nz",
+      "name": "Toolbox NZ",
+      "package": "nz.toolbox.nz",
+      "category": "Tools",
+      "blurb": "Torch, Morse, converter, compass, level, timer",
+      "description": "Five offline tools in one app: screen and camera torch with strobe and SOS, Morse code translator, flasher and practice quiz, unit converter with deer weight estimates, compass and bubble level, plus stopwatch and countdown timer.",
+      "features": [
+        "Torch with strobe and SOS",
+        "Morse translator, flasher and quiz",
+        "Unit converter + deer weight estimate",
+        "Compass, bubble level, stopwatch/timer"
+      ],
+      "featured": false,
+      "versionName": "1.0",
+      "versionCode": 1,
+      "size": 112092,
+      "download": "https://github.com/Dk-deer-slayer/apps/releases/download/toolbox-nz-v1.0/ToolboxNZ.apk",
+      "iconUrl": "https://raw.githubusercontent.com/Dk-deer-slayer/apps/main/icons/toolbox-nz.png",
+      "sha256": "45fbc6a69d4be9d26dc7796125ddd9e815f6aa28e2ab67b79a9a360fe86b4b6c"
+    },
+    {
+      "id": "bush-defence",
+      "name": "Bush Defence",
+      "package": "nz.bush.defence",
+      "category": "Games",
+      "blurb": "Tower defence — stop pests reaching the kiwi nest",
+      "description": "Cartoon tower defence in the NZ bush. Rats, stoats and possums follow the track toward the kiwi nest — place traps, spotlights, fences and sprayers, earn coins, upgrade your defences and hold the line wave after wave.",
+      "features": [
+        "4 towers: trap, spotlight, fence, spray",
+        "Upgrade and sell towers",
+        "Escalating pest waves",
+        "Speed-up, pause, best wave saved"
+      ],
+      "featured": false,
+      "versionName": "1.0",
+      "versionCode": 1,
+      "size": 152797,
+      "download": "https://github.com/Dk-deer-slayer/apps/releases/download/bush-defence-v1.0/BushDefence.apk",
+      "iconUrl": "https://raw.githubusercontent.com/Dk-deer-slayer/apps/main/icons/bush-defence.png",
+      "priceCoins": 500,
+      "sha256": "9df4f691638c84bb6782631dd0dd0c594adad7f6ac9410ae2a00a8d75ee05b32"
+    },
+    {
+      "id": "trout-fishing",
+      "name": "Trout Fishing",
+      "package": "nz.trout.fishing",
+      "category": "Games",
+      "blurb": "Cast, strike and reel in NZ trout",
+      "description": "A cast-and-reel skill game on a clear NZ river. Drag back and release to cast into the deep hole, strike when the fish takes, then play the tension meter to land rainbow and brown trout, salmon and the odd longfin eel.",
+      "features": [
+        "Drag-back casting with trajectory preview",
+        "Strike timing and tension-meter fights",
+        "4 species with size and weight",
+        "Best score and biggest catch saved"
+      ],
+      "featured": false,
+      "versionName": "1.0",
+      "versionCode": 1,
+      "size": 160983,
+      "download": "https://github.com/Dk-deer-slayer/apps/releases/download/trout-fishing-v1.0/TroutFishing.apk",
+      "iconUrl": "https://raw.githubusercontent.com/Dk-deer-slayer/apps/main/icons/trout-fishing.png",
+      "priceCoins": 300,
+      "sha256": "369af1d3091cbc988ddab883f2a3007de5d802cbddf24647b2711388115d0697"
+    },
+    {
+      "id": "deer-range",
+      "name": "Deer Target Range",
+      "package": "nz.deer.range",
+      "category": "Games",
+      "blurb": "Archery range — steel deer targets, wind and sway",
+      "description": "Archery at the range: steel deer-silhouette targets from 20 to 60 metres, moving targets, per-shot wind and a steady meter. Drag to aim, release to loose, and chase the bullseye across four rounds.",
+      "features": [
+        "4 rounds, 20-60m, moving targets",
+        "Wind drift and arm-sway steady meter",
+        "Scoring rings up to 100",
+        "Best score and accuracy saved"
+      ],
+      "featured": false,
+      "versionName": "1.0",
+      "versionCode": 1,
+      "size": 193757,
+      "download": "https://github.com/Dk-deer-slayer/apps/releases/download/deer-range-v1.0/DeerTargetRange.apk",
+      "iconUrl": "https://raw.githubusercontent.com/Dk-deer-slayer/apps/main/icons/deer-range.png",
+      "priceCoins": 300,
+      "sha256": "411f58c1479f72fac6b69b710c7cab46003776dedcbb7cbe058ca6d92885b9de"
+    },
+    {
+      "id": "kiwi-bricks",
+      "name": "Kiwi Brick Breaker",
+      "package": "nz.kiwi.bricks",
+      "category": "Games",
+      "blurb": "Brick breaker with NZ layouts and power-ups",
+      "description": "Brick breaker with NZ-themed layouts — kiwi, silver fern, antlers, Aoraki and koru. Drag the paddle, angle your shots, catch power-ups like wide paddle, multi-ball and lasers, and clear every level.",
+      "features": [
+        "5 NZ brick layouts",
+        "Wide, multi-ball, slow, laser power-ups",
+        "Multi-hit and steel bricks",
+        "Lives, combos, best score saved"
+      ],
+      "featured": false,
+      "versionName": "1.0",
+      "versionCode": 1,
+      "size": 144601,
+      "download": "https://github.com/Dk-deer-slayer/apps/releases/download/kiwi-bricks-v1.0/KiwiBrickBreaker.apk",
+      "iconUrl": "https://raw.githubusercontent.com/Dk-deer-slayer/apps/main/icons/kiwi-bricks.png",
+      "sha256": "083d3b593b5f14764739d3b0ccd39c973d6b3e2c59b0cfe56aef7047f8fcb95b"
+    },
+    {
+      "id": "bush-brawl",
+      "name": "Bush Brawl: Fight Night",
+      "package": "nz.bush.brawl",
+      "category": "Games",
+      "blurb": "REAL 3D arena fighter — joystick, orbit camera, unlockable fighters",
+      "description": "Original REAL 3D arena fighting game (OpenGL). Free-roam the 3D arena with the left joystick, drag to orbit the camera, sidestep to dodge, chain combos, launch and juggle, throw, and unleash special moves. 8 fighters (5 unlockable), 5 stages, Arcade ladder, Versus, Survival waves and Training. Best of three rounds, cartoon action, no gore.",
+      "features": [
+        "Real 3D arena + 3D fighters (OpenGL)",
+        "Joystick movement + drag camera orbit",
+        "8 fighters, 5 unlockable, 5 stages",
+        "Arcade, Versus, Survival and Training modes"
+      ],
+      "featured": false,
+      "versionName": "1.2",
+      "versionCode": 4,
+      "size": 689583,
+      "download": "https://github.com/Dk-deer-slayer/apps/releases/download/bush-brawl-v1.2/BushBrawl.apk",
+      "iconUrl": "https://raw.githubusercontent.com/Dk-deer-slayer/apps/main/icons/bush-brawl.png",
+      "priceCoins": 800,
+      "sha256": "0fbcc29ec4b2cecfdca107893ad4188a95906f75067574f4eee8f9b7327b4695"
+    },
+    {
+      "id": "possum-patrol",
+      "name": "Possum Patrol",
+      "package": "nz.possum.patrol",
+      "category": "Games",
+      "blurb": "Spotlight shooter — pests poof, protect the natives",
+      "description": "Night spotlight shooter in the bush. Possums, stoats and rats dash between cover — drag to aim, fire, reload, chain headshot combos and guard the eggs. Kiwi and tui are protected: shoot one and it costs you.",
+      "features": [
+        "Drag aim, FIRE button, reload",
+        "Headshot bonus and combo multiplier",
+        "Protected kiwi and tui penalties",
+        "Waves, eggs to defend, best score"
+      ],
+      "featured": false,
+      "versionName": "1.0",
+      "versionCode": 1,
+      "size": 238809,
+      "download": "https://github.com/Dk-deer-slayer/apps/releases/download/possum-patrol-v1.0/PossumPatrol.apk",
+      "iconUrl": "https://raw.githubusercontent.com/Dk-deer-slayer/apps/main/icons/possum-patrol.png",
+      "priceCoins": 500,
+      "sha256": "4850045587f56813b9a0d8a1dea95d6bd3e49ba8b3536399d3d7cfa5150b1afe"
+    },
+    {
+      "id": "bush-survival",
+      "name": "Bush Survival",
+      "package": "nz.bush.survival",
+      "category": "Games",
+      "blurb": "REAL 3D bush survival revamp - garden, bees, watchtower, difficulty",
+      "description": "Real 3D (OpenGL) NZ bush survival revamp: gradient sky, rainbow, fireflies, birds, detailed terrain/water, shadows and night glow. Difficulty select, garden plot, bee box, watchtower, bandage, 20 quests, pinch zoom and camera smoothing. Hunt, fish, cook, build campfire/shelter/cabin, crafting tiers up to rifle, pistol and shotgun. Wild pigs and stoats telegraph then attack. Rain, storms, fog, wind and a full sun/day cycle.",
+      "features": [
+        "Real 3D revamp: sky/rainbow/fireflies/terrain detail",
+        "Difficulty + garden/bee box/watchtower/bandage",
+        "20 quests, pinch zoom, tool row",
+        "Hunting, fishing, guns, weather, outfits"
+      ],
+      "featured": false,
+      "versionName": "1.3",
+      "versionCode": 4,
+      "size": 738674,
+      "download": "https://github.com/Dk-deer-slayer/apps/releases/download/bush-survival-v1.3/BushSurvival.apk",
+      "iconUrl": "https://raw.githubusercontent.com/Dk-deer-slayer/apps/main/icons/bush-survival.png",
+      "priceCoins": 600,
+      "sha256": "eefd72d57333f642e426a5695dc243fafdc2fc0106144adea9d98fd294a3ee8a"
+    },
+    {
+      "id": "blackout-ai",
+      "name": "Blackout AI",
+      "package": "nz.blackout.ai",
+      "category": "Tools",
+      "blurb": "Your own AI — access code required, store-style accounts, owner-locked developer tools",
+      "description": "Access code required — coins can't buy this one. Redeem a code in Profile > Rewards to unlock. Your own AI assistant with its brain running 100% on your phone: no API key, no cost, chats never leave the device. Accounts like Blackout Store: profiles with avatar/colour and optional password, guest mode, each profile keeps its own chats, images, voice setting and stats while the brain and knowledge are shared. Developer tools are attached to the owner account only: training, personality, brain settings, Moltbook and training export unlock only when signed in as owner. Download the brain once on Wi-Fi (Fast 547 MB or Smart 1.6 GB), then chat offline forever. 15,178-entry knowledge pack built in — coding, NZ, hunting, fishing, ham radio, DayZ, science, history, faith and more.",
+      "features": [
+        "Access code required (no coin purchase)",
+        "Accounts like Blackout Store: profiles, avatar/colour, guest mode",
+        "Per-profile chats, images, voice and stats; shared brain + knowledge",
+        "Owner account: Train/Brain/Moltbook locked to the owner",
+        "Calculator brain: exact arithmetic with working steps",
+        "ChatGPT-style sidebar + profile header, Blackout theme",
+        "On-device brain, works offline, no API key",
+        "15,178-entry knowledge pack built in",
+        "Image creation (styles + sizes, save/share/history)",
+        "Voice input (mic) + spoken replies toggle",
+        "Copy/share/regenerate replies, search knowledge + chats",
+        "Fast (547 MB) or Smart (1.6 GB) brain download",
+        "Data stored outside app in Files-visible folder"
+      ],
+      "featured": true,
+      "versionName": "1.7.7",
+      "versionCode": 21,
+      "size": 14313623,
+      "download": "https://github.com/Dk-deer-slayer/apps/releases/download/blackout-ai-v1.7.7/BlackoutAI.apk",
+      "iconUrl": "https://raw.githubusercontent.com/Dk-deer-slayer/apps/main/icons/blackout-ai.png",
+      "sha256": "383e5eda84035c864c93393bb8063ea9c750cff877c5c9960996825b9639ab18",
+      "codeOnly": true
+    },
+    {
+      "id": "blackout-messenger",
+      "name": "Blackout Messenger",
+      "package": "nz.blackout.messenger",
+      "category": "Social",
+      "blurb": "Encrypted messaging, stories, photos + call ringing — free server, friend codes",
+      "description": "Blackout-style messenger with a real free server behind it. Add friends by friend code (username + public key) and chats, photos, stories and call ringing are end-to-end encrypted (ECDH + AES-GCM) — the public server only sees scrambled ciphertext, no signup and no passwords stored. Accounts/profiles, friends, stories row + viewer, photo sharing + gallery, calls tab with recent calls, search, notifications and settings. Demo contacts included so you can try the layout; real friends need each other's codes. Call audio/video via WebRTC is coming in an update — ringing/accept/decline is real now.",
+      "features": [
+        "Real cross-phone messaging via free public server",
+        "End-to-end encrypted chats/photos/stories (ECDH + AES-GCM)",
+        "Friend codes with public key + safety code in chat",
+        "Accounts/profiles, switch accounts",
+        "Stories: post photo/text, viewer with progress",
+        "Photos in chat + shared gallery",
+        "Calls: real ring/accept/decline, recent calls (audio coming)",
+        "Presence (online/offline), search, notifications",
+        "Black/red Blackout theme"
+      ],
+      "featured": true,
+      "versionName": "1.0",
+      "versionCode": 1,
+      "size": 574834,
+      "download": "https://github.com/Dk-deer-slayer/apps/releases/download/blackout-messenger-v1.0/BlackoutMessenger.apk",
+      "iconUrl": "https://raw.githubusercontent.com/Dk-deer-slayer/apps/main/icons/blackout-messenger.png",
+      "sha256": "69aa38c1c3fed242859d8dbdd8db332c6503c9335056340d74b217b4f4a06106"
+    }
+  ],
+  "promoCodes": [
+    {
+      "appId": "all",
+      "label": "All premium games",
+      "codeHash": "e0315837f9571069053ae455b21d7c3177cbc3931c5ecef77c8562ae142f5aac"
+    },
+    {
+      "appId": "bush-brawl",
+      "label": "Bush Brawl",
+      "codeHash": "1e57cdc27e12acfd4c98281acedfc7f9964d22fc3408a85adde757363cc95192"
+    },
+    {
+      "appId": "bush-survival",
+      "label": "Bush Survival",
+      "codeHash": "d8738c5a39e0d11fd77c0f2bbc9211c9e936fcd4854c819ad89b98c2a10a3312"
+    },
+    {
+      "appId": "possum-patrol",
+      "label": "Possum Patrol",
+      "codeHash": "0f20d610fb0fc09aabd9f5fc66b329527e9d7ef19e17ce43356fc1fe2adcaceb"
+    },
+    {
+      "appId": "bush-defence",
+      "label": "Bush Defence",
+      "codeHash": "8c5820bfef856c7398069a47bcebef787691521ac421686667e5360dc0063e8c"
+    },
+    {
+      "appId": "trout-fishing",
+      "label": "Trout Fishing",
+      "codeHash": "bca2a354b4819aa1bb22c0f982fc336e0926508c7bffb2dbd9189299c3907510"
+    },
+    {
+      "appId": "deer-range",
+      "label": "Deer Target Range",
+      "codeHash": "111420d12213cb941264d0e174cd198d3e24f2d89828e15cca57497938523f77"
+    },
+    {
+      "appId": "blackout-ai",
+      "label": "Blackout AI",
+      "codeHash": "16e24008200f9a9d5b5a07c17b43861382bb2c212ce68c1da0ce49c8d691bb7b"
+    }
+  ]
 }
