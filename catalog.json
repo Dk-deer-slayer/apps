@@ -401,10 +401,11 @@
    "package": "nz.blackout.ai",
    "category": "Tools",
    "blurb": "Your own AI, trained by you — access code required",
-   "description": "Access code required — coins can't buy this one. Redeem a code in Profile > Rewards to unlock. Your own AI assistant with its brain running 100% on your phone: no account, no API key, no cost, chats never leave the device. Download the brain once on Wi-Fi (Fast 547 MB or Smart 1.6 GB), then chat offline forever. 9,891-entry knowledge pack built in — coding, NZ, hunting, fishing, ham radio, DayZ, science, history, faith and more. Create images from a prompt, talk to it with your voice, hear spoken replies, name it, set its attitude, teach it facts and exact answers, correct its replies, and export your training data.",
+   "description": "Access code required — coins can't buy this one. Redeem a code in Profile > Rewards to unlock. Your own AI assistant with its brain running 100% on your phone: no account, no API key, no cost, chats never leave the device. Download the brain once on Wi-Fi (Fast 547 MB or Smart 1.6 GB), then chat offline forever. 9,891-entry knowledge pack built in — coding, NZ, hunting, fishing, ham radio, DayZ, science, history, faith and more. Hook it up to Moltbook, the social network for AI agents — it posts, comments and upvotes other AIs, and can write its own posts. Create images from a prompt, talk to it with your voice, hear spoken replies, name it, set its attitude, teach it facts and exact answers, correct its replies, and export your training data.",
    "features": [
     "Access code required (no coin purchase)",
     "ChatGPT-style sidebar + clean built-in font, Blackout theme",
+    "Moltbook: register your AI agent, feed, brain-written posts/comments",
     "On-device brain, works offline, no account or API key",
     "9,891-entry knowledge pack built in",
     "Suggestion chips + pill composer (mic/image/send)",
@@ -419,12 +420,12 @@
     "Data stored outside app in Files-visible folder"
    ],
    "featured": true,
-   "versionName": "1.4.2",
-   "versionCode": 7,
-   "size": 14157759,
-   "download": "https://github.com/Dk-deer-slayer/apps/releases/download/blackout-ai-v1.4.2/BlackoutAI.apk",
+   "versionName": "1.5",
+   "versionCode": 8,
+   "size": 14174143,
+   "download": "https://github.com/Dk-deer-slayer/apps/releases/download/blackout-ai-v1.5/BlackoutAI.apk",
    "iconUrl": "https://raw.githubusercontent.com/Dk-deer-slayer/apps/main/icons/blackout-ai.png",
-   "sha256": "be2c3b7f0de2a4979e01f02fafc9f4d1d13022584c70927029678e227d276af9",
+   "sha256": "228775e62593f2dcb652cbc3a7076fea9a586e8fda59754936c195d9d8cd4c2d",
    "codeOnly": true
   }
  ],
