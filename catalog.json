@@ -422,11 +422,10 @@
    "versionName": "1.4.1",
    "versionCode": 6,
    "size": 14104511,
-   "download": "https://github.com/Dk-deer-slayer/apps/releases/download/blackout-ai-v1.4/BlackoutAI.apk",
+   "download": "https://github.com/Dk-deer-slayer/apps/releases/download/blackout-ai-v1.4.1/BlackoutAI.apk",
    "iconUrl": "https://raw.githubusercontent.com/Dk-deer-slayer/apps/main/icons/blackout-ai.png",
    "sha256": "fb0ea397e80365ef20cd2ce34d4f84454e51f118914cb64734649da92456c76c",
-   "codeOnly": true,
-   "downloadUrl": "https://github.com/Dk-deer-slayer/apps/releases/download/blackout-ai-v1.4.1/BlackoutAI.apk"
+   "codeOnly": true
   }
  ],
  "promoCodes": [
