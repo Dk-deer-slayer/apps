@@ -404,8 +404,10 @@
    "description": "Access code required — coins can't buy this one. Redeem a code in Profile > Rewards to unlock. Your own AI assistant with its brain running 100% on your phone: no account, no API key, no cost, chats never leave the device. Download the brain once on Wi-Fi (Fast 547 MB or Smart 1.6 GB), then chat offline forever. 8,795-entry knowledge pack built in — coding, NZ, hunting, fishing, ham radio, DayZ, science, history, faith and more. Create images from a prompt, talk to it with your voice, hear spoken replies, name it, set its attitude, teach it facts and exact answers, correct its replies, and export your training data.",
    "features": [
     "Access code required (no coin purchase)",
+    "Clean ChatGPT-style chat, Blackout theme",
     "On-device brain, works offline, no account or API key",
     "8,795-entry knowledge pack built in",
+    "Suggestion chips + pill composer (mic/image/send)",
     "Image creation tab (styles + sizes, save/share/history)",
     "Voice input (mic) + spoken replies toggle",
     "Copy/share/regenerate replies, search knowledge + chats",
@@ -414,16 +416,15 @@
     "Fast (547 MB) or Smart (1.6 GB) brain download",
     "Export/import training data as JSONL",
     "Multiple saved chats, streaming replies",
-    "Data stored outside app in Files-visible folder",
-    "Stats + storage breakdown"
+    "Data stored outside app in Files-visible folder"
    ],
    "featured": true,
-   "versionName": "1.3",
-   "versionCode": 4,
-   "size": 13584103,
-   "download": "https://github.com/Dk-deer-slayer/apps/releases/download/blackout-ai-v1.3/BlackoutAI.apk",
+   "versionName": "1.4",
+   "versionCode": 5,
+   "size": 13588199,
+   "download": "https://github.com/Dk-deer-slayer/apps/releases/download/blackout-ai-v1.4/BlackoutAI.apk",
    "iconUrl": "https://raw.githubusercontent.com/Dk-deer-slayer/apps/main/icons/blackout-ai.png",
-   "sha256": "d42dea5f1271e84c6d6b05230dab4d2bc0885d2af1d995e89bbd9b69c26c421e",
+   "sha256": "eb9727fe5c7ac99446f4ec14fb44fb6a579523b76f4b1f0125c72fa5dc277892",
    "codeOnly": true
   }
  ],
