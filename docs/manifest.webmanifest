@@ -1,1 +1,24 @@
-{"background_color":"#12261a","description":"Levi's free apps — pest ID, ham radio listener and Flappy Kiwi, on iPhone and Android.","display":"standalone","icons":[{"purpose":"any","sizes":"512x512","src":"icons/deer-slayers.png","type":"image/png"}],"name":"Deer Slayers Apps","scope":".","short_name":"Deer Slayers","start_url":".","theme_color":"#12261a"}
+{
+ "background_color": "#12261a",
+ "description": "Levi's free apps \u2014 ham radio listener, Flappy Kiwi, Possum Whack and Kiwi Runner, on iPhone and Android.",
+ "display": "standalone",
+ "icons": [
+  {
+   "purpose": "any",
+   "sizes": "192x192",
+   "src": "icons/icon-192.png",
+   "type": "image/png"
+  },
+  {
+   "purpose": "any",
+   "sizes": "512x512",
+   "src": "icons/deer-slayers.png",
+   "type": "image/png"
+  }
+ ],
+ "name": "Deer Slayers Apps",
+ "scope": ".",
+ "short_name": "Deer Slayers",
+ "start_url": ".",
+ "theme_color": "#12261a"
+}
