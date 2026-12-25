@@ -28,6 +28,14 @@ from inside it — or download any app directly from the
 | NZ Fishing | Tide estimates, species/knot guides, catch log. | [APK](https://github.com/Dk-deer-slayer/apps/releases/download/nz-fishing-v1.0/NZFishing.apk) |
 | Toolbox NZ | Torch, Morse, converter, compass, level, timer. | [APK](https://github.com/Dk-deer-slayer/apps/releases/download/toolbox-nz-v1.0/ToolboxNZ.apk) |
 
+| Bush Defence | Tower defence — stop pests reaching the kiwi nest. | [APK](https://github.com/Dk-deer-slayer/apps/releases/download/bush-defence-v1.0/BushDefence.apk) |
+| Trout Fishing | Cast, strike and reel in NZ trout. | [APK](https://github.com/Dk-deer-slayer/apps/releases/download/trout-fishing-v1.0/TroutFishing.apk) |
+| Deer Target Range | Archery range — steel deer targets, wind and sway. | [APK](https://github.com/Dk-deer-slayer/apps/releases/download/deer-range-v1.0/DeerTargetRange.apk) |
+| Kiwi Brick Breaker | Brick breaker with NZ layouts and power-ups. | [APK](https://github.com/Dk-deer-slayer/apps/releases/download/kiwi-bricks-v1.0/KiwiBrickBreaker.apk) |
+| Bush Brawl: Fight Night | Arcade fighter — combos, launchers, special moves. | [APK](https://github.com/Dk-deer-slayer/apps/releases/download/bush-brawl-v1.0/BushBrawl.apk) |
+| Possum Patrol | Spotlight shooter — pests poof, protect the natives. | [APK](https://github.com/Dk-deer-slayer/apps/releases/download/possum-patrol-v1.0/PossumPatrol.apk) |
+| Bush Survival | Survive the NZ bush — gather, build, last the night. | [APK](https://github.com/Dk-deer-slayer/apps/releases/download/bush-survival-v1.0/BushSurvival.apk) |
+
 All apps are free, with no accounts and no ads.
 
 `catalog.json` is the store's online catalog: the Deer Slayers Apps

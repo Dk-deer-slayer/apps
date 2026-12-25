@@ -229,6 +229,146 @@
    "size": 112092,
    "download": "https://github.com/Dk-deer-slayer/apps/releases/download/toolbox-nz-v1.0/ToolboxNZ.apk",
    "iconUrl": "https://raw.githubusercontent.com/Dk-deer-slayer/apps/main/icons/toolbox-nz.png"
+  },
+  {
+   "id": "bush-defence",
+   "name": "Bush Defence",
+   "package": "nz.bush.defence",
+   "category": "Games",
+   "blurb": "Tower defence — stop pests reaching the kiwi nest",
+   "description": "Cartoon tower defence in the NZ bush. Rats, stoats and possums follow the track toward the kiwi nest — place traps, spotlights, fences and sprayers, earn coins, upgrade your defences and hold the line wave after wave.",
+   "features": [
+    "4 towers: trap, spotlight, fence, spray",
+    "Upgrade and sell towers",
+    "Escalating pest waves",
+    "Speed-up, pause, best wave saved"
+   ],
+   "featured": false,
+   "versionName": "1.0",
+   "versionCode": 1,
+   "size": 152797,
+   "download": "https://github.com/Dk-deer-slayer/apps/releases/download/bush-defence-v1.0/BushDefence.apk",
+   "iconUrl": "https://raw.githubusercontent.com/Dk-deer-slayer/apps/main/icons/bush-defence.png"
+  },
+  {
+   "id": "trout-fishing",
+   "name": "Trout Fishing",
+   "package": "nz.trout.fishing",
+   "category": "Games",
+   "blurb": "Cast, strike and reel in NZ trout",
+   "description": "A cast-and-reel skill game on a clear NZ river. Drag back and release to cast into the deep hole, strike when the fish takes, then play the tension meter to land rainbow and brown trout, salmon and the odd longfin eel.",
+   "features": [
+    "Drag-back casting with trajectory preview",
+    "Strike timing and tension-meter fights",
+    "4 species with size and weight",
+    "Best score and biggest catch saved"
+   ],
+   "featured": false,
+   "versionName": "1.0",
+   "versionCode": 1,
+   "size": 160983,
+   "download": "https://github.com/Dk-deer-slayer/apps/releases/download/trout-fishing-v1.0/TroutFishing.apk",
+   "iconUrl": "https://raw.githubusercontent.com/Dk-deer-slayer/apps/main/icons/trout-fishing.png"
+  },
+  {
+   "id": "deer-range",
+   "name": "Deer Target Range",
+   "package": "nz.deer.range",
+   "category": "Games",
+   "blurb": "Archery range — steel deer targets, wind and sway",
+   "description": "Archery at the range: steel deer-silhouette targets from 20 to 60 metres, moving targets, per-shot wind and a steady meter. Drag to aim, release to loose, and chase the bullseye across four rounds.",
+   "features": [
+    "4 rounds, 20-60m, moving targets",
+    "Wind drift and arm-sway steady meter",
+    "Scoring rings up to 100",
+    "Best score and accuracy saved"
+   ],
+   "featured": false,
+   "versionName": "1.0",
+   "versionCode": 1,
+   "size": 193757,
+   "download": "https://github.com/Dk-deer-slayer/apps/releases/download/deer-range-v1.0/DeerTargetRange.apk",
+   "iconUrl": "https://raw.githubusercontent.com/Dk-deer-slayer/apps/main/icons/deer-range.png"
+  },
+  {
+   "id": "kiwi-bricks",
+   "name": "Kiwi Brick Breaker",
+   "package": "nz.kiwi.bricks",
+   "category": "Games",
+   "blurb": "Brick breaker with NZ layouts and power-ups",
+   "description": "Brick breaker with NZ-themed layouts — kiwi, silver fern, antlers, Aoraki and koru. Drag the paddle, angle your shots, catch power-ups like wide paddle, multi-ball and lasers, and clear every level.",
+   "features": [
+    "5 NZ brick layouts",
+    "Wide, multi-ball, slow, laser power-ups",
+    "Multi-hit and steel bricks",
+    "Lives, combos, best score saved"
+   ],
+   "featured": false,
+   "versionName": "1.0",
+   "versionCode": 1,
+   "size": 144601,
+   "download": "https://github.com/Dk-deer-slayer/apps/releases/download/kiwi-bricks-v1.0/KiwiBrickBreaker.apk",
+   "iconUrl": "https://raw.githubusercontent.com/Dk-deer-slayer/apps/main/icons/kiwi-bricks.png"
+  },
+  {
+   "id": "bush-brawl",
+   "name": "Bush Brawl: Fight Night",
+   "package": "nz.bush.brawl",
+   "category": "Games",
+   "blurb": "Arcade fighter — combos, launchers, special moves",
+   "description": "Original arcade fighting game. Pick Rina, Tama or Bruno, climb a five-fighter ladder to the champion, chain punch-kick combos, launch and juggle, block, dash and unleash special moves. Best of three rounds, cartoon action, no gore.",
+   "features": [
+    "3 selectable fighters, 5-rung AI ladder",
+    "Launcher juggles and combo counter",
+    "Special meter and energy-wave moves",
+    "Best win streak saved"
+   ],
+   "featured": false,
+   "versionName": "1.0",
+   "versionCode": 1,
+   "size": 156887,
+   "download": "https://github.com/Dk-deer-slayer/apps/releases/download/bush-brawl-v1.0/BushBrawl.apk",
+   "iconUrl": "https://raw.githubusercontent.com/Dk-deer-slayer/apps/main/icons/bush-brawl.png"
+  },
+  {
+   "id": "possum-patrol",
+   "name": "Possum Patrol",
+   "package": "nz.possum.patrol",
+   "category": "Games",
+   "blurb": "Spotlight shooter — pests poof, protect the natives",
+   "description": "Night spotlight shooter in the bush. Possums, stoats and rats dash between cover — drag to aim, fire, reload, chain headshot combos and guard the eggs. Kiwi and tui are protected: shoot one and it costs you.",
+   "features": [
+    "Drag aim, FIRE button, reload",
+    "Headshot bonus and combo multiplier",
+    "Protected kiwi and tui penalties",
+    "Waves, eggs to defend, best score"
+   ],
+   "featured": false,
+   "versionName": "1.0",
+   "versionCode": 1,
+   "size": 238809,
+   "download": "https://github.com/Dk-deer-slayer/apps/releases/download/possum-patrol-v1.0/PossumPatrol.apk",
+   "iconUrl": "https://raw.githubusercontent.com/Dk-deer-slayer/apps/main/icons/possum-patrol.png"
+  },
+  {
+   "id": "bush-survival",
+   "name": "Bush Survival",
+   "package": "nz.bush.survival",
+   "category": "Games",
+   "blurb": "Survive the NZ bush — gather, build, last the night",
+   "description": "Human survivor in the NZ bush. Gather wood, stone, berries and water, build a campfire and shelter, craft a torch and stone axe, and manage hunger, thirst and warmth through day, night and rain. How many days can you last?",
+   "features": [
+    "Gather, chop, craft and build",
+    "Day/night cycle and rain events",
+    "Hunger, thirst, warmth meters",
+    "Best days survived saved"
+   ],
+   "featured": false,
+   "versionName": "1.0",
+   "versionCode": 1,
+   "size": 193757,
+   "download": "https://github.com/Dk-deer-slayer/apps/releases/download/bush-survival-v1.0/BushSurvival.apk",
+   "iconUrl": "https://raw.githubusercontent.com/Dk-deer-slayer/apps/main/icons/bush-survival.png"
   }
  ]
 }
