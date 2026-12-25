@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="en-NZ">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>NZ Fishing</title>
+<meta name="description" content="NZ tide estimates, species and knot guides, and a catch log. Works offline in your browser.">
+<meta name="theme-color" content="#062a3e">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="NZ Fishing">
+<style>
+:root{--bg:#062a3e;--card:#f4fafb;--ink:#12303e;--muted:#4e6b76;--teal:#0e7c86;--coral:#ff7a59;--chip:#0b4258;--warn:#fff3d6;--warnink:#6b4a00}
+*{box-sizing:border-box}body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:#f4fafb;padding-bottom:92px}
+header{padding:18px 16px 4px;max-width:680px;margin:0 auto}
+header a{color:var(--coral);text-decoration:none;font-weight:700;font-size:14px}
+h1{margin:8px 0 2px;font-size:28px}header p{margin:0;color:#b9d6de;font-size:15px}
+nav{position:fixed;left:0;right:0;bottom:0;z-index:5;background:#083a54;padding:8px 8px calc(10px + env(safe-area-inset-bottom));display:flex;gap:6px;max-width:680px;margin:0 auto}
+nav button{flex:1;border:0;background:var(--chip);color:#b9d6de;font-weight:600;font-size:15px;padding:13px 4px;border-radius:14px;cursor:pointer}
+nav button.on{background:var(--coral);color:#fff;font-weight:700}
+main{max-width:680px;margin:0 auto;padding:8px 16px 20px}
+section.page{display:none}section.page.on{display:block}
+.card{background:var(--card);color:var(--ink);border-radius:16px;padding:14px 16px;margin:12px 0}
+.card h2{margin:0 0 6px;font-size:19px}.card h3{margin:0 0 4px;font-size:17px}
+.card p{margin:4px 0;color:var(--muted);font-size:14.5px;line-height:1.5}
+.card p.ink{color:var(--ink)}
+.warn{background:var(--warn);color:var(--warnink);font-weight:700;border-radius:12px;padding:12px 14px;margin:12px 0;font-size:14.5px;line-height:1.5}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0 2px}
+.chips button{border:0;background:var(--chip);color:#fff;font-size:14px;padding:10px 14px;border-radius:999px;cursor:pointer}
+.chips button.on{background:var(--teal);font-weight:700}
+.tiderow{display:flex;justify-content:space-between;padding:5px 0;font-size:16.5px}
+.tiderow b.hi{color:var(--teal)} .tiderow span{color:var(--muted)}
+details.card summary{cursor:pointer;font-size:17.5px;font-weight:700;color:var(--ink);list-style:none}
+details.card summary::-webkit-details-marker{display:none}
+details.card summary:after{content:" ▾";color:var(--teal)}
+.knot svg{width:100%;height:140px;display:block}
+.steps{white-space:pre-line;color:var(--ink);font-size:15px;line-height:1.55;margin-top:8px}
+input,textarea{width:100%;border:0;border-radius:12px;padding:12px 14px;font-size:16px;margin:5px 0;background:var(--card);color:var(--ink);font-family:inherit}
+.card input{background:#e6f1f4}
+button.add{width:100%;border:0;background:var(--coral);color:#fff;font-size:16px;font-weight:700;padding:14px;border-radius:14px;cursor:pointer;margin-top:8px}
+.catch .top{display:flex;justify-content:space-between;align-items:center;gap:10px}
+.catch button{border:0;background:#f1d9d2;color:#9a3b22;border-radius:10px;padding:8px 12px;font-size:13px;cursor:pointer;flex:none}
+.muted{color:#b9d6de;font-size:14.5px;line-height:1.5}
+</style>
+</head>
+<body>
+<header>
+<a href="../">← All apps</a>
+<h1>NZ Fishing 🎣</h1>
+<p>Tide estimates, species &amp; knots, catch log</p>
+</header>
+<main>
+<section class="page on" id="page-tides">
+<div class="warn">⚠ Estimate only — check official tide tables (LINZ / MetService) before boating or fishing. These times come from a simple moon-based model and can be out by an hour or more; weather changes real tides too.</div>
+<div class="chips" id="ports"></div>
+<div id="tidebox"></div>
+</section>
+<section class="page" id="page-species">
+<div class="warn">⚠ Sizes and bag limits change and vary by area. The notes below are general guidance only — always check the current MPI fishing rules (NZ Fishing Rules app / mpi.govt.nz) before keeping a fish.</div>
+<input id="search" type="search" placeholder="Search species…" aria-label="Search species">
+<div id="speciesbox"></div>
+</section>
+<section class="page" id="page-knots">
+<p class="muted">Tap a knot for step-by-step instructions. Diagrams are simple schematics, not to scale — practise at home and pull-test every knot.</p>
+<div id="knotbox"></div>
+</section>
+<section class="page" id="page-log">
+<div class="card">
+<h2>Add a catch</h2>
+<input id="f-date" type="date" aria-label="Date">
+<input id="f-species" placeholder="Species (e.g. Snapper)" aria-label="Species">
+<input id="f-size" placeholder="Size (e.g. 42 cm / 2.1 kg)" aria-label="Size">
+<input id="f-where" placeholder="Location (e.g. off the wharf)" aria-label="Location">
+<input id="f-notes" placeholder="Notes (bait, tide, weather…)" aria-label="Notes">
+<button class="add" id="addcatch">Add to log</button>
+</div>
+<div id="logbox"></div>
+</section>
+</main>
+<nav id="tabs">
+<button data-page="tides" class="on">Tides</button>
+<button data-page="species">Species</button>
+<button data-page="knots">Knots</button>
+<button data-page="log">Log</button>
+</nav>
+<script>
+"use strict";
+const DATA = {"species": [["Snapper (tāmure)", "Pink-bronze body, blue spots on the upper sides (especially young fish), steep forehead on big males, forked tail. The classic NZ table fish.", "Reefs, foul ground, channels and harbour edges, 5–60 m. Dawn/dusk and change of light fish best; berley helps a lot. Straylining and softbaits are the go-to methods.", "Pilchard, squid, mullet, kahawai strips; softbaits and slow jigs in natural colours.", "Commonly 30 cm minimum in most North Island areas (some areas differ). Part of the combined daily finfish limit in most areas — check current MPI rules for your area."], ["Kahawai", "Streamlined silver fish with dark blue-green back, small scales and a deeply forked tail. Often seen busting up on the surface under birds.", "Surface schools, surf beaches, river mouths, wharves. Fast and acrobatic on light gear; great sport and excellent bait/smoked.", "Small metal lures, flies, sabikis; strips of pilchard or squid under a float.", "Generally no minimum size. Counts toward the combined daily finfish limit in most areas — check current MPI rules."], ["Kingfish (haku)", "Long powerful body, yellow-green back, pale belly and a distinctive yellow tail. The hardest-fighting fish most NZ anglers will meet.", "Reef edges, channel markers, wharves and around bait schools, mostly warmer months. Livebaiting and topwater/stickbaits; use heavy gear and release big breeders if you can.", "Live kahawai, jack mackerel or piper; stickbaits, poppers and large softbaits.", "Commonly 75 cm minimum, with a small daily bag (often 3) — check current MPI rules for your area before keeping one."], ["Blue cod (rāwaru)", "Mottled blue-green to brown, big mouth with a protruding lower jaw, rounded tail. A southern favourite, superb eating.", "Rocky reef and kelp edges, mostly South Island and lower North Island, 10–60 m. Bottom fishing; they hammer baits quickly, so keep the line tight.", "Squid, paua gut where legal, mussel, fish strips; small jigs and softbaits.", "Commonly 33 cm minimum and area bag limits vary a lot (some sounds/areas are much stricter) — check current MPI rules for your exact area."], ["Tarakihi", "Silvery fish with a dark band behind the head, steep profile and small mouth. Schooling bottom fish, great eating.", "Sand and broken ground off the coast, 20–100 m. Small hooks and ledger rigs; often caught with gurnard and snapper on the same drift.", "Squid, mussel, tuatua, small pieces of pilchard; sabiki-style flasher rigs.", "Commonly 25 cm minimum. Part of the combined daily finfish limit in most areas — check current MPI rules."], ["Gurnard (kumukumu)", "Red-brown fish with a big armoured head, wing-like pectoral fins (bright blue/green edging) and 'walking' feelers. Distinctive grunt when caught.", "Sand and mud flats, harbour channels, 5–60 m. Dragging baits slowly along the bottom or softbaits hopped on the sand.", "Squid, pilchard, mussel; small softbaits and inchiku-style jigs.", "Commonly 25 cm minimum. Part of the combined daily finfish limit in most areas — check current MPI rules."], ["Trevally", "Deep, compressed silver body, steep forehead, small mouth, forked tail; dark blotch near the gill cover. Pulls hard for its size.", "Reefs, wharves, harbour entrances and bait schools. Berley brings them in; light line and small hooks, as they can be shy.", "Mussel, tuatua, squid, pilchard pieces; small softbaits and flies.", "Commonly 25 cm minimum. Part of the combined daily finfish limit in most areas — check current MPI rules."], ["Hapuku / groper", "Large, heavy-bodied deepwater fish, grey-brown with paler blotches, big mouth and a projecting lower jaw. A prized deepwater catch.", "Deep reefs, trenches and drop-offs, 100–400 m. Heavy ledger rigs or big jigs from a boat; electric reels are common. Watch the weather — it is a long way out.", "Whole squid, barracouta or kahawai strips, octopus; large glow jigs.", "Generally no minimum size, but a small combined daily bag with bass (often 5) applies — check current MPI rules. Release is hard from depth, so only fish what you will keep."], ["Butterfish (mararī)", "Long, slender, bright green-blue fish with a small beak-like mouth for grazing seaweed. A vegetarian — famous for ignoring normal baits.", "Shallow kelp beds and rocky coast, often seen while snorkelling. Caught on tiny hooks with weed/sea-lettuce bait and berley of mashed weed, or speared (check local rules).", "Sea lettuce and other green weed on a small hook; pea-sized baits, very light line.", "Generally no minimum size. Counts toward the combined daily finfish limit in most areas — check current MPI rules and any local reserves."], ["Rig / lemonfish (mango)", "Smooth grey-brown shark with a blunt snout, no sharp teeth (crushing plates for shellfish), pale belly. The fish in much 'lemonfish' fish-and-chips.", "Sand flats, surf beaches and estuaries, especially at night and over summer. Bottom rigs on the sand; great eating and no bones to speak of.", "Crab, crayfish tail where legal, squid, mussel, tuatua.", "Generally no minimum size. Counts toward the combined daily finfish limit in most areas — check current MPI rules."]], "knots": [["Uni knot (Duncan loop)", "The all-rounder: hooks, swivels, lures — and it can be left as a loop for lures that need to swing. Works in mono and braid (double the wraps in braid).", "1. Pass the line through the hook eye and lay it back alongside the main line, forming a loop.\n2. Hold the loop and tag end together; bring the tag end around the doubled line and through the loop.\n3. Wrap the tag end around the doubled line and through the loop 4–6 times (6–8 in braid).\n4. Wet the knot, pull the tag end to snug the wraps, then slide the knot down to the eye by pulling the main line.\n5. Trim the tag end close. Leave the knot a few mm off the eye if you want a loop for a lure."], ["Improved clinch knot", "Quick, classic knot for mono to hooks and swivels. Less reliable in braid — use a uni knot there instead.", "1. Pass the line through the eye, leaving about 15 cm of tag end.\n2. Wrap the tag end around the main line 5–7 times.\n3. Pass the tag end through the small loop just above the eye.\n4. Then pass it through the big loop you just formed (that is the 'improved' part).\n5. Wet it, pull the main line slowly so the wraps stack neatly, then trim the tag end."], ["Dropper loop", "Makes a loop standing out from the main line for a hook or sinker — the basis of ledger/flasher rigs for tarakihi, gurnard and blue cod.", "1. Form a loop in the line where you want the dropper, holding the crossing point.\n2. Wrap the loop around the main line 4–6 times, keeping the end of the loop sticking out.\n3. Pass the end of the loop through the gap at the crossing point.\n4. Wet it and pull the loop and both ends of the main line apart evenly so the knot seats.\n5. Attach the hook by passing the loop through the eye and over the hook (loop-to-loop), or cut one side of the loop and tie the hook on with a uni knot."], ["FG knot (braid to leader) — overview", "The slim, strong braid-to-fluorocarbon/mono leader knot that flies through rod guides. It takes practice — tie it at home first, not on a rocking boat. (Slim beauty is a quicker, slightly bulkier alternative.)", "1. Tension the braid (hold it in your teeth or around a cleat) and lay the leader across it.\n2. Weave the braid around the leader in alternating half-hitches: over-under from one side, then the other, keeping tension. Aim for 16–24 crossings.\n3. Lock it with 2 half-hitches of braid around the leader only, then trim the leader tag close.\n4. Finish with 3–4 half-hitches (or a Rizzuto finish) around both lines to form a ramp.\n5. Pull-test hard before fishing. If the wraps look loose or uneven, cut it off and redo it — a good FG bites into the leader and will not slip."]]};
+/* ---- Approximate astronomy + tide model (same as the Android app).
+   High water = fixed lunitidal interval after moon transit (upper and
+   lower); heights from mean range scaled for spring/neap. Estimate only. */
+const SEMI = 12.4206;
+const PORTS = [
+ ["Whangarei",-35.72,174.32,7.0,2.0,1.5],["Auckland",-36.84,174.76,7.3,2.9,1.9],
+ ["Tauranga",-37.64,176.18,7.8,1.6,1.1],["Napier",-39.48,176.92,5.6,1.4,0.9],
+ ["New Plymouth",-39.05,174.05,9.8,2.6,1.6],["Wellington",-41.28,174.78,4.8,1.0,0.8],
+ ["Nelson",-41.26,173.28,9.6,3.8,2.1],["Christchurch (Lyttelton)",-43.60,172.72,4.3,1.9,1.2],
+ ["Dunedin",-45.87,170.50,4.0,1.7,1.0],["Invercargill (Bluff)",-46.60,168.35,5.0,2.2,1.4]
+].map(a=>({name:a[0],lat:a[1],lon:a[2],intervalH:a[3],rangeM:a[4],mslM:a[5]}));
+const norm360=d=>((d%360)+360)%360, norm180=d=>{d=norm360(d);return d>180?d-360:d;};
+const rad=d=>d*Math.PI/180, jd=ms=>ms/86400000+2440587.5;
+function moonRaDeg(ms){
+  const t=(jd(ms)-2451545)/36525;
+  const lp=norm360(218.3165+481267.8813*t), d=norm360(297.8502+445267.1115*t),
+        m=norm360(357.5291+35999.0503*t), mp=norm360(134.9634+477198.8676*t),
+        f=norm360(93.2721+483202.0175*t);
+  const lambda=lp+6.289*Math.sin(rad(mp))+1.274*Math.sin(rad(2*d-mp))+0.658*Math.sin(rad(2*d))
+        +0.214*Math.sin(rad(2*mp))-0.186*Math.sin(rad(m))-0.114*Math.sin(rad(2*f));
+  const beta=5.128*Math.sin(rad(f))+0.281*Math.sin(rad(mp+f))+0.278*Math.sin(rad(mp-f))
+        +0.173*Math.sin(rad(2*d-f));
+  const eps=23.4393-0.0000004*(jd(ms)-2451545);
+  const x=Math.cos(rad(lambda))*Math.cos(rad(beta));
+  const y=Math.sin(rad(lambda))*Math.cos(rad(eps))*Math.cos(rad(beta))-Math.sin(rad(beta))*Math.sin(rad(eps));
+  return norm360(Math.atan2(y,x)*180/Math.PI);
+}
+function gmstDeg(ms){
+  const j=jd(ms), t=(j-2451545)/36525;
+  return norm360(280.46061837+360.98564736629*(j-2451545)+0.000387933*t*t);
+}
+function moonTransitNear(guessMs,lon){
+  let t=guessMs;
+  for(let i=0;i<6;i++){
+    const h=norm180(norm360(gmstDeg(t)+lon)-moonRaDeg(t));
+    t-=(h/14.492)*3600000;
+  }
+  return t;
+}
+function moonAgeDays(ms){
+  const syn=29.53058867;
+  let age=((ms-947182440000)/86400000)%syn;
+  return age<0?age+syn:age;
+}
+function moonPhaseName(age){
+  if(age<1.8||age>27.7)return "New moon"; if(age<5.5)return "Waxing crescent";
+  if(age<9.2)return "First quarter"; if(age<12.9)return "Waxing gibbous";
+  if(age<16.6)return "Full moon"; if(age<20.3)return "Waning gibbous";
+  if(age<24)return "Last quarter"; return "Waning crescent";
+}
+const springFactor=ms=>0.85+0.30*Math.cos(4*Math.PI*moonAgeDays(ms)/29.53058867);
+function tides(p,from,to){
+  const out=[]; let guess=from-36*3600000; const end=to+36*3600000;
+  while(guess<end){
+    const transit=moonTransitNear(guess,p.lon);
+    for(let k=0;k<2;k++){
+      const hw=transit+(p.intervalH+k*SEMI)*3600000;
+      const amp=p.rangeM/2*springFactor(hw), half=SEMI/2*3600000;
+      [[hw,true,p.mslM+amp],[hw-half,false,Math.max(0.05,p.mslM-amp)],[hw+half,false,Math.max(0.05,p.mslM-amp)]]
+        .forEach(t=>{ if(t[0]>=from&&t[0]<to) out.push({time:t[0],high:t[1],heightM:t[2]}); });
+    }
+    guess=transit+24.8412*3600000;
+  }
+  out.sort((a,b)=>a.time-b.time);
+  return out.filter((t,i)=>i===0||!(out[i-1].high===t.high&&Math.abs(out[i-1].time-t.time)<3*3600000));
+}
+function heightAt(p,ms){
+  const transit=moonTransitNear(ms,p.lon);
+  let hw=transit+p.intervalH*3600000;
+  hw+=Math.round((ms-hw)/(SEMI*3600000))*SEMI*3600000;
+  const amp=p.rangeM/2*springFactor(ms);
+  return Math.max(0,p.mslM+amp*Math.cos(2*Math.PI*(ms-hw)/(SEMI*3600000)));
+}
+function sunTimes(p,dayMs){
+  const j=jd(nzDayStart(dayMs,0)+12*3600000);
+  const n=Math.ceil(j-2451545+0.0008), jStar=n+0.0009-p.lon/360;
+  const m=norm360(357.5291+0.98560028*jStar);
+  const centre=1.9148*Math.sin(rad(m))+0.02*Math.sin(rad(2*m))+0.0003*Math.sin(rad(3*m));
+  const lambda=norm360(m+centre+180+102.9372);
+  const jTransit=2451545+jStar+0.0053*Math.sin(rad(m))-0.0069*Math.sin(rad(2*lambda));
+  const sinDec=Math.sin(rad(lambda))*Math.sin(rad(23.4393));
+  const cosDec=Math.cos(Math.asin(sinDec));
+  let cosH=(Math.sin(rad(-0.833))-Math.sin(rad(p.lat))*sinDec)/(Math.cos(rad(p.lat))*cosDec);
+  cosH=Math.max(-1,Math.min(1,cosH));
+  const hDeg=Math.acos(cosH)*180/Math.PI;
+  const toMs=j=>(j-2440587.5)*86400000;
+  return [toMs(jTransit-hDeg/360), toMs(jTransit+hDeg/360)];
+}
+/* NZ-time helpers */
+const nzFmt=new Intl.DateTimeFormat("en-NZ",{timeZone:"Pacific/Auckland",hour:"numeric",minute:"2-digit",hour12:true});
+const nzDayFmt=new Intl.DateTimeFormat("en-NZ",{timeZone:"Pacific/Auckland",weekday:"long",day:"numeric",month:"short"});
+const nzPartsFmt=new Intl.DateTimeFormat("en-CA",{timeZone:"Pacific/Auckland",year:"numeric",month:"2-digit",day:"2-digit",hour:"2-digit",minute:"2-digit",second:"2-digit",hourCycle:"h23"});
+function nzOffset(ms){
+  const parts={}; nzPartsFmt.formatToParts(new Date(ms)).forEach(x=>parts[x.type]=x.value);
+  const asUTC=Date.UTC(+parts.year,+parts.month-1,+parts.day,+parts.hour,+parts.minute,+parts.second);
+  return asUTC-Math.floor(ms/1000)*1000;
+}
+function nzDayStart(ms,offsetDays){
+  const parts={}; nzPartsFmt.formatToParts(new Date(ms)).forEach(x=>parts[x.type]=x.value);
+  const target=Date.UTC(+parts.year,+parts.month-1,+parts.day+offsetDays);
+  return target-nzOffset(target);
+}
+const fmtTime=ms=>nzFmt.format(new Date(ms)).toLowerCase();
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+
+/* ---- Tides page ---- */
+let portIdx=parseInt(localStorage.getItem("nzfishing-port")||"1",10);
+if(!(portIdx>=0&&portIdx<PORTS.length))portIdx=1;
+const portsEl=document.getElementById("ports");
+PORTS.forEach((p,i)=>{
+  const b=document.createElement("button");
+  b.textContent=p.name.replace(" (Lyttelton)","").replace(" (Bluff)","");
+  if(i===portIdx)b.className="on";
+  b.onclick=()=>{portIdx=i;localStorage.setItem("nzfishing-port",String(i));
+    portsEl.querySelectorAll("button").forEach((x,j)=>x.className=j===i?"on":"");renderTides();};
+  portsEl.appendChild(b);
+});
+function windowsText(list){
+  return list.length?list.map(w=>fmtTime(w[0]-w[1]*60000)+"–"+fmtTime(w[0]+w[1]*60000)).join(" · "):"—";
+}
+function renderTides(){
+  const p=PORTS[portIdx], now=Date.now();
+  const sun=sunTimes(p,now), age=moonAgeDays(now);
+  const illum=Math.round(100*(1-Math.cos(2*Math.PI*age/29.53058867))/2);
+  const rising=heightAt(p,now+1800000)>heightAt(p,now);
+  let html='<div class="card"><h2>'+esc(p.name)+'</h2>'
+    +'<p>Right now ≈ '+heightAt(p,now).toFixed(1)+' m and '+(rising?"rising ▲":"falling ▼")+' (approx. height above chart datum)</p>'
+    +'<p class="ink">Sunrise ≈ '+fmtTime(sun[0])+' · Sunset ≈ '+fmtTime(sun[1])+' (NZ time)</p>'
+    +'<p class="ink">Moon: '+moonPhaseName(age)+' · '+illum+'% lit · age '+age.toFixed(1)+' days</p></div>';
+  for(let d=0;d<2;d++){
+    const start=nzDayStart(now,d), end=nzDayStart(now,d+1);
+    html+='<div class="card"><h2>'+(d===0?"Today — ":"Tomorrow — ")+nzDayFmt.format(new Date(start+12*3600000))+'</h2>';
+    const list=tides(p,start,end);
+    if(!list.length)html+='<p>No tide turning points estimated.</p>';
+    list.forEach(t=>{
+      html+='<div class="tiderow"><b class="'+(t.high?"hi":"")+'">'+(t.high?"▲ High":"▼ Low")+' ≈ '+fmtTime(t.time)+'</b><span>≈ '+t.heightM.toFixed(1)+' m</span></div>';
+    });
+    const s=sunTimes(p,start+12*3600000);
+    html+='<p>Sunrise ≈ '+fmtTime(s[0])+' · Sunset ≈ '+fmtTime(s[1])+'</p></div>';
+  }
+  const dayStart=nzDayStart(now,0), dayEnd=nzDayStart(now,1), majors=[], minors=[];
+  const addWin=(list,centre,half)=>{ if(centre<dayStart-half*60000||centre>=dayEnd+half*60000)return;
+    if(list.some(w=>Math.abs(w[0]-centre)<3*3600000))return; list.push([centre,half]); };
+  let guess=dayStart-24*3600000;
+  while(guess<dayEnd+24*3600000){
+    const tr=moonTransitNear(guess,p.lon);
+    addWin(majors,tr,60); addWin(majors,tr+SEMI*3600000,60);
+    addWin(minors,tr-SEMI/2*3600000,30); addWin(minors,tr+SEMI/2*3600000,30);
+    guess=tr+24.8412*3600000;
+  }
+  html+='<div class="card"><h2>Solunar bite-time estimate (today)</h2>'
+    +'<p>A rough guide only — fish activity is said to peak when the moon is overhead or underfoot (major) and at moonrise/moonset (minor). Dawn/dusk plus a moving tide usually matters more.</p>'
+    +'<p class="ink"><b>Major ≈ '+windowsText(majors)+'</b></p>'
+    +'<p class="ink">Minor ≈ '+windowsText(minors)+'</p></div>';
+  html+='<div class="card"><h3>How this estimate works</h3><p>High water is estimated as a fixed interval after the moon crosses the sky at '+esc(p.name)+', low water half a tide cycle either side, with heights scaled for spring/neap tides. It ignores the sun\u2019s pull, lunar distance, shallow-water effects and weather, so treat it as a planning hint — always confirm with LINZ tide tables or MetService before heading out, crossing a bar, or relying on water depth.</p></div>';
+  document.getElementById("tidebox").innerHTML=html;
+}
+renderTides();
+
+/* ---- Species ---- */
+const speciesBox=document.getElementById("speciesbox"), searchEl=document.getElementById("search");
+function renderSpecies(){
+  const q=searchEl.value.trim().toLowerCase();
+  const rows=DATA.species.filter(s=>!q||s[0].toLowerCase().includes(q));
+  speciesBox.innerHTML=rows.length?rows.map(s=>
+    '<details class="card"><summary>'+esc(s[0])+'</summary>'
+    +'<p class="ink"><b>ID:</b> '+esc(s[1])+'</p>'
+    +'<p class="ink"><b>Where &amp; how:</b> '+esc(s[2])+'</p>'
+    +'<p class="ink"><b>Baits &amp; lures:</b> '+esc(s[3])+'</p>'
+    +'<p class="ink"><b>Size &amp; bag (check MPI):</b> '+esc(s[4])+'</p></details>').join("")
+    :'<p class="muted">No species match that search.</p>';
+}
+searchEl.addEventListener("input",renderSpecies);
+renderSpecies();
+
+/* ---- Knots (simple SVG schematics) ---- */
+const KNOT_SVG=[
+ '<svg viewBox="0 0 320 140"><path d="M8 44 H198" stroke="#0e7c86" stroke-width="5" fill="none" stroke-linecap="round"/><circle cx="134" cy="78" r="30" stroke="#ff7a59" stroke-width="5" fill="none"/><path d="M112 48 q6 30 0 52 M130 48 q6 30 0 52 M148 48 q6 30 0 52" stroke="#ff7a59" stroke-width="5" fill="none"/><path d="M198 44 L250 58" stroke="#0e7c86" stroke-width="5" stroke-linecap="round"/><circle cx="262" cy="34" r="8" stroke="#5a6b72" stroke-width="5" fill="none"/><path d="M262 42 V96 a24 24 0 1 1 -34 -20" stroke="#5a6b72" stroke-width="6" fill="none" stroke-linecap="round"/></svg>',
+ '<svg viewBox="0 0 320 140"><path d="M8 70 H212" stroke="#0e7c86" stroke-width="5" stroke-linecap="round"/><path d="M122 44 L142 96 M142 44 L162 96 M162 44 L182 96 M182 44 L202 96" stroke="#ff7a59" stroke-width="5" stroke-linecap="round"/><path d="M122 96 L96 122" stroke="#ff7a59" stroke-width="5" stroke-linecap="round"/><circle cx="230" cy="70" r="14" stroke="#5a6b72" stroke-width="5" fill="none"/><path d="M262 40 V96 a24 24 0 1 1 -34 -20" stroke="#5a6b72" stroke-width="6" fill="none" stroke-linecap="round"/></svg>',
+ '<svg viewBox="0 0 320 140"><path d="M96 6 V134" stroke="#0e7c86" stroke-width="5" stroke-linecap="round"/><path d="M96 36 C220 10 250 100 96 104" stroke="#ff7a59" stroke-width="5" fill="none" stroke-linecap="round"/><path d="M72 50 L120 62 M72 70 L120 82 M72 90 L120 102" stroke="#ff7a59" stroke-width="5" stroke-linecap="round"/><path d="M268 44 V98 a24 24 0 1 1 -34 -20" stroke="#5a6b72" stroke-width="6" fill="none" stroke-linecap="round"/></svg>',
+ '<svg viewBox="0 0 320 140"><path d="M8 100 H312" stroke="#ff7a59" stroke-width="5" stroke-linecap="round"/><path d="M8 34 H96 M232 34 H312" stroke="#0e7c86" stroke-width="5" stroke-linecap="round"/><path d="M96 34 L112 106 L128 34 L144 106 L160 34 L176 106 L192 34 L208 106 L224 34" stroke="#0e7c86" stroke-width="5" fill="none" stroke-linejoin="round"/><path d="M244 78 V106 M260 78 V106 M276 78 V106" stroke="#0e7c86" stroke-width="5" stroke-linecap="round"/></svg>'
+];
+document.getElementById("knotbox").innerHTML=DATA.knots.map((k,i)=>
+  '<details class="card knot"'+(i===0?" open":"")+'><summary>'+esc(k[0])+'</summary>'
+  +'<p>'+esc(k[1])+'</p>'+KNOT_SVG[i]
+  +'<div class="steps">'+esc(k[2])+'</div></details>').join("");
+
+/* ---- Catch log (localStorage) ---- */
+const LOG_KEY="nzfishing-catches";
+const loadLog=()=>{ try{return JSON.parse(localStorage.getItem(LOG_KEY)||"[]");}catch(e){return[];} };
+const saveLog=rows=>localStorage.setItem(LOG_KEY,JSON.stringify(rows));
+function renderLog(){
+  const rows=loadLog();
+  let html='<p class="muted"><b>My catches ('+rows.length+')</b> — saved in this browser only</p>';
+  if(!rows.length)html+='<div class="card"><p>Nothing logged yet. Your first entry will appear here.</p></div>';
+  html+=rows.map((r,i)=>'<div class="card catch"><div class="top"><h3>'+esc(r.species)+(r.size?" · "+esc(r.size):"")
+    +'</h3><button data-del="'+i+'">Delete</button></div>'
+    +'<p>'+esc(r.date)+(r.where?" · "+esc(r.where):"")+'</p>'
+    +(r.notes?'<p class="ink">'+esc(r.notes)+'</p>':"")+'</div>').join("");
+  const box=document.getElementById("logbox"); box.innerHTML=html;
+  box.querySelectorAll("[data-del]").forEach(b=>b.onclick=()=>{
+    const rows2=loadLog(), r=rows2[+b.dataset.del];
+    if(r&&confirm("Delete this catch? "+r.species+" — "+r.date)){rows2.splice(+b.dataset.del,1);saveLog(rows2);renderLog();}
+  });
+}
+const todayNZ=new Intl.DateTimeFormat("en-CA",{timeZone:"Pacific/Auckland",year:"numeric",month:"2-digit",day:"2-digit"}).format(new Date());
+document.getElementById("f-date").value=todayNZ;
+document.getElementById("addcatch").onclick=()=>{
+  const species=document.getElementById("f-species").value.trim();
+  if(!species){alert("Enter a species first");return;}
+  const rows=loadLog();
+  rows.unshift({date:document.getElementById("f-date").value,species:species,
+    size:document.getElementById("f-size").value.trim(),
+    where:document.getElementById("f-where").value.trim(),
+    notes:document.getElementById("f-notes").value.trim()});
+  saveLog(rows);
+  ["f-species","f-size","f-where","f-notes"].forEach(id=>document.getElementById(id).value="");
+  renderLog();
+};
+renderLog();
+
+/* ---- Tabs ---- */
+document.getElementById("tabs").querySelectorAll("button").forEach(b=>{
+  b.onclick=()=>{
+    document.querySelectorAll("nav button").forEach(x=>x.className=x===b?"on":"");
+    document.querySelectorAll("section.page").forEach(s=>s.className="page"+(s.id==="page-"+b.dataset.page?" on":""));
+    if(b.dataset.page==="tides")renderTides();
+    window.scrollTo(0,0);
+  };
+});
+</script>
+</body>
+</html>

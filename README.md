@@ -21,6 +21,13 @@ from inside it — or download any app directly from the
 | Possum Whack | Whack-a-mole in the NZ bush — don't whack the kiwi. | [APK](https://github.com/Dk-deer-slayer/apps/releases/download/possum-whack-v1.1/PossumWhack.apk) |
 | Kiwi Runner | Endless runner through the bush at dusk. | [APK](https://github.com/Dk-deer-slayer/apps/releases/download/kiwi-runner-v1.1/KiwiRunner.apk) |
 
+| Kiwi Snake | Snake in the NZ bush — eat worms, chase berries. | [APK](https://github.com/Dk-deer-slayer/apps/releases/download/kiwi-snake-v1.0/KiwiSnake.apk) |
+| Bush Memory Match | Match pairs of NZ animals across three levels. | [APK](https://github.com/Dk-deer-slayer/apps/releases/download/bush-memory-v1.0/BushMemory.apk) |
+| Deer Dash | 3-lane deer runner — dodge trees, collect apples. | [APK](https://github.com/Dk-deer-slayer/apps/releases/download/deer-dash-v1.0/DeerDash.apk) |
+| Deer Slayer Hunting | NZ deer guide, roar calendar, sun/moon, wind compass, hunt log. | [APK](https://github.com/Dk-deer-slayer/apps/releases/download/deer-hunting-v1.0/DeerSlayerHunting.apk) |
+| NZ Fishing | Tide estimates, species/knot guides, catch log. | [APK](https://github.com/Dk-deer-slayer/apps/releases/download/nz-fishing-v1.0/NZFishing.apk) |
+| Toolbox NZ | Torch, Morse, converter, compass, level, timer. | [APK](https://github.com/Dk-deer-slayer/apps/releases/download/toolbox-nz-v1.0/ToolboxNZ.apk) |
+
 All apps are free, with no accounts and no ads.
 
 `catalog.json` is the store's online catalog: the Deer Slayers Apps

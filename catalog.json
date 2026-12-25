@@ -108,6 +108,127 @@
    "size": 160989,
    "download": "https://github.com/Dk-deer-slayer/apps/releases/download/kiwi-runner-v1.1/KiwiRunner.apk",
    "iconUrl": "https://raw.githubusercontent.com/Dk-deer-slayer/apps/main/icons/kiwi-runner.png"
+  },
+  {
+   "id": "kiwi-snake",
+   "name": "Kiwi Snake",
+   "package": "nz.kiwi.snake",
+   "category": "Games",
+   "blurb": "Snake in the NZ bush — eat worms, chase berries",
+   "description": "The classic snake game, Kiwi style. Steer the kiwi-headed snake through the bush at night, eat wiggling worms to grow, grab timed berries for bonus points, and do not hit the walls or yourself. Speed ramps up the more you eat.",
+   "features": [
+    "Swipe steering + optional D-pad",
+    "Worms and timed berry bonuses",
+    "Speed ramp, medals, saved best score",
+    "Sounds with mute, vibration"
+   ],
+   "featured": false,
+   "versionName": "1.0",
+   "versionCode": 1,
+   "size": 173271,
+   "download": "https://github.com/Dk-deer-slayer/apps/releases/download/kiwi-snake-v1.0/KiwiSnake.apk",
+   "iconUrl": "https://raw.githubusercontent.com/Dk-deer-slayer/apps/main/icons/kiwi-snake.png"
+  },
+  {
+   "id": "bush-memory",
+   "name": "Bush Memory Match",
+   "package": "nz.bush.memory",
+   "category": "Games",
+   "blurb": "Match pairs of NZ animals — kiwi, tui, kea and more",
+   "description": "Flip the fern cards and match pairs of NZ animals: kiwi, tui, possum, deer, weta, morepork, kea and takahe. Three levels from a gentle bush walk to deep bush, with star ratings and best times to beat.",
+   "features": [
+    "3 levels, up to 10 pairs",
+    "8+ NZ animals with name labels",
+    "Timer, moves and star ratings",
+    "Best time/moves saved per level"
+   ],
+   "featured": false,
+   "versionName": "1.0",
+   "versionCode": 1,
+   "size": 165085,
+   "download": "https://github.com/Dk-deer-slayer/apps/releases/download/bush-memory-v1.0/BushMemory.apk",
+   "iconUrl": "https://raw.githubusercontent.com/Dk-deer-slayer/apps/main/icons/bush-memory.png"
+  },
+  {
+   "id": "deer-dash",
+   "name": "Deer Dash",
+   "package": "nz.deer.dash",
+   "category": "Games",
+   "blurb": "3-lane deer runner — dodge trees, collect apples",
+   "description": "Dash down a bush track at dawn in this 3-lane runner. Swipe to change lanes, jump rocks and logs, duck low branches, and collect apples as the speed keeps climbing. How far can the deer get?",
+   "features": [
+    "3 lanes, jump and duck",
+    "Trees, rocks, logs and branches to dodge",
+    "Apples, milestones and medals",
+    "Saved best distance, sounds with mute"
+   ],
+   "featured": false,
+   "versionName": "1.0",
+   "versionCode": 1,
+   "size": 160989,
+   "download": "https://github.com/Dk-deer-slayer/apps/releases/download/deer-dash-v1.0/DeerDash.apk",
+   "iconUrl": "https://raw.githubusercontent.com/Dk-deer-slayer/apps/main/icons/deer-dash.png"
+  },
+  {
+   "id": "deer-hunting",
+   "name": "Deer Slayer Hunting",
+   "package": "nz.deerslayer.hunting",
+   "category": "Tools",
+   "blurb": "NZ deer guide, roar calendar, sun/moon, hunt log",
+   "description": "Offline NZ deer hunting companion. Species guide for red, fallow, sika, rusa, sambar and whitetail deer, a roar and rut calendar, sunrise/sunset and moon phase calculator for NZ towns, a wind and scent compass, and a hunt log. General information only — always check DOC permits and firearms rules.",
+   "features": [
+    "6 deer species guide",
+    "Roar season calendar",
+    "Sunrise/sunset + moon phase, offline",
+    "Wind compass and hunt log",
+    "No internet, no permissions"
+   ],
+   "featured": true,
+   "versionName": "1.0",
+   "versionCode": 1,
+   "size": 177630,
+   "download": "https://github.com/Dk-deer-slayer/apps/releases/download/deer-hunting-v1.0/DeerSlayerHunting.apk",
+   "iconUrl": "https://raw.githubusercontent.com/Dk-deer-slayer/apps/main/icons/deer-hunting.png"
+  },
+  {
+   "id": "nz-fishing",
+   "name": "NZ Fishing",
+   "package": "nz.fishing.tides",
+   "category": "Tools",
+   "blurb": "Tide estimates, species and knot guides, catch log",
+   "description": "Offline NZ fishing companion. Approximate tide estimates for 10 NZ ports with moon phase and solunar bite times, a fish species guide, knot-tying steps, and a catch log. Tide times are estimates only — check official LINZ/MetService tables before boating or fishing.",
+   "features": [
+    "Tide estimates for 10 NZ ports",
+    "Moon phase and solunar bite times",
+    "10 species guide, knot guide",
+    "Catch log, fully offline"
+   ],
+   "featured": false,
+   "versionName": "1.0",
+   "versionCode": 1,
+   "size": 181724,
+   "download": "https://github.com/Dk-deer-slayer/apps/releases/download/nz-fishing-v1.0/NZFishing.apk",
+   "iconUrl": "https://raw.githubusercontent.com/Dk-deer-slayer/apps/main/icons/nz-fishing.png"
+  },
+  {
+   "id": "toolbox-nz",
+   "name": "Toolbox NZ",
+   "package": "nz.toolbox.nz",
+   "category": "Tools",
+   "blurb": "Torch, Morse, converter, compass, level, timer",
+   "description": "Five offline tools in one app: screen and camera torch with strobe and SOS, Morse code translator, flasher and practice quiz, unit converter with deer weight estimates, compass and bubble level, plus stopwatch and countdown timer.",
+   "features": [
+    "Torch with strobe and SOS",
+    "Morse translator, flasher and quiz",
+    "Unit converter + deer weight estimate",
+    "Compass, bubble level, stopwatch/timer"
+   ],
+   "featured": false,
+   "versionName": "1.0",
+   "versionCode": 1,
+   "size": 112092,
+   "download": "https://github.com/Dk-deer-slayer/apps/releases/download/toolbox-nz-v1.0/ToolboxNZ.apk",
+   "iconUrl": "https://raw.githubusercontent.com/Dk-deer-slayer/apps/main/icons/toolbox-nz.png"
   }
  ]
 }

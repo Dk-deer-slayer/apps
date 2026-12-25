@@ -1,0 +1,402 @@
+<!DOCTYPE html>
+<html lang="en-NZ">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Deer Slayer Hunting</title>
+<meta name="description" content="NZ deer species guide, roar calendar, sun and moon calculator, wind compass and hunt log.">
+<meta name="theme-color" content="#101410">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Deer Hunting">
+<style>
+:root{--bg:#101410;--card:#1c241c;--card2:#232e22;--ink:#f4f1e8;--muted:#c9c4b4;--red:#d7263d;--tan:#d9a441;--green:#7fb069;--line:#37432f}
+*{box-sizing:border-box}body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--ink);padding-bottom:40px}
+header{padding:18px 16px 4px;max-width:680px;margin:0 auto}
+header a{color:var(--tan);text-decoration:none;font-weight:700;font-size:14px}
+h1{margin:8px 0 2px;font-size:28px}header p{margin:0;color:var(--muted);font-size:15px}
+nav{position:sticky;top:0;z-index:5;background:var(--bg);padding:12px;display:flex;gap:6px;overflow-x:auto;max-width:680px;margin:0 auto}
+nav button{flex:1;white-space:nowrap;border:1px solid var(--line);background:var(--card2);color:var(--muted);font-weight:700;font-size:14px;padding:10px 8px;border-radius:999px;cursor:pointer}
+nav button.on{background:var(--red);color:#fff;border-color:var(--red)}
+main{max-width:680px;margin:0 auto;padding:4px 14px}
+section{display:none}section.on{display:block}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px;margin-bottom:12px}
+.card h3{margin:0 0 4px;font-size:19px}.latin{color:var(--tan);font-style:italic;font-size:14px}
+.card p{margin:6px 0;line-height:1.45}.muted{color:var(--muted)}
+.head{display:flex;gap:12px;align-items:center;cursor:pointer}
+.deer{font-size:44px;line-height:1}
+.body{display:none;margin-top:8px}.body.open{display:block}
+.body b{color:var(--tan)}
+.badge{display:inline-block;background:#3e5c35;color:#fff;border-radius:8px;padding:2px 8px;font-size:12px;font-weight:700}
+.badge.peak{background:var(--red)}
+.month{display:flex;justify-content:space-between;align-items:center;gap:8px}
+.thismonth{outline:2px solid var(--tan)}
+label{display:block;color:var(--tan);font-weight:700;font-size:14px;margin:10px 0 4px}
+input,select,textarea{width:100%;background:var(--card2);color:var(--ink);border:1px solid var(--line);border-radius:10px;padding:11px;font-size:16px;font-family:inherit}
+button.act{width:100%;background:var(--red);color:#fff;border:0;border-radius:10px;padding:13px;font-size:16px;font-weight:700;cursor:pointer;margin-top:12px}
+button.del{background:#5a2027;color:#fff;border:0;border-radius:8px;padding:7px 12px;font-weight:700;cursor:pointer}
+.out{white-space:pre-wrap;line-height:1.55;font-size:15px}
+#compass{display:block;margin:10px auto;max-width:340px;width:100%;cursor:pointer;touch-action:manipulation}
+#moon{display:block;margin:10px auto}
+.loghead{display:flex;justify-content:space-between;align-items:center;gap:8px}
+footer{max-width:680px;margin:0 auto;padding:0 16px;color:var(--muted);font-size:13px;line-height:1.5}
+</style>
+</head>
+<body>
+<header>
+<a href="../">← Deer Slayers Apps</a>
+<h1>🦌 Deer Slayer Hunting</h1>
+<p>NZ deer guide • roar calendar • sun, moon &amp; wind</p>
+</header>
+<nav id="tabs">
+<button data-t="species" class="on">Species</button>
+<button data-t="roar">Roar</button>
+<button data-t="sunmoon">Sun &amp; Moon</button>
+<button data-t="wind">Wind</button>
+<button data-t="log">Log</button>
+</nav>
+<main>
+<section id="species" class="on"></section>
+<section id="roar"></section>
+<section id="sunmoon">
+<div class="card">
+<label for="loc">Location</label>
+<select id="loc"></select>
+<label for="date">Date</label>
+<input id="date" type="date">
+<button class="act" id="calc">Calculate</button>
+<canvas id="moon" width="120" height="120"></canvas>
+<div class="out" id="sunmoonOut"></div>
+</div>
+<div class="card"><h3 style="color:var(--tan)">How to use it</h3>
+<p class="muted">Times are approximate (within a few minutes) and computed in your browser for the chosen town — hills and valleys will shift first/last light. Plan to be set up well before sunrise, and allow time to walk out before dark. A bright full moon can mean deer feed more at night and are warier at dawn; dark new-moon mornings often see more movement at first light.</p></div>
+</section>
+<section id="wind">
+<div class="card">
+<p class="muted">Tap the compass where the wind is coming <b>FROM</b> (e.g. tap NW for a nor'wester). The shaded wedge shows where your scent will carry.</p>
+<svg id="compass" viewBox="0 0 340 340" role="img" aria-label="Wind compass"></svg>
+<div class="out" id="windOut"></div>
+</div>
+<div class="card"><h3 style="color:var(--tan)">Thermals &amp; scent basics</h3>
+<p>• Hunt INTO the wind: approach so the wind blows from the deer toward you, carrying your scent away behind you.</p>
+<p>• Morning thermals: as slopes warm after sunrise, air rises uphill — scent carries up.</p>
+<p>• Evening thermals: as air cools it sinks downhill into gullies — scent pools and drifts down. Be careful stalking down into a basin at last light.</p>
+<p>• Swirling wind in gullies and bush edges will bust you. If the wind is wrong, back out and come in another way.</p>
+<p>• Check the wind often with grass seed, dust or a puffer.</p></div>
+</section>
+<section id="log">
+<div class="card">
+<label for="logDate">Date</label><input id="logDate" type="date">
+<label for="logSpecies">Species</label>
+<select id="logSpecies"><option>Red Deer</option><option>Fallow Deer</option><option>Sika Deer</option><option>Rusa Deer</option><option>Sambar Deer</option><option>Whitetail Deer</option><option>Other / none seen</option></select>
+<label for="logLoc">Location</label><input id="logLoc" placeholder="e.g. Tararua foothills, bush edge">
+<label for="logNotes">Notes</label><textarea id="logNotes" rows="2" placeholder="Wind, sign seen, roars heard, result…"></textarea>
+<button class="act" id="addLog">Add to log</button>
+</div>
+<h3 style="color:var(--tan)">Entries</h3>
+<div id="logList"></div>
+</section>
+</main>
+<footer id="disclaimer"></footer>
+<script>
+"use strict";
+const DISCLAIMER = "General information only — not a substitute for official sources. Before hunting, check DOC permits and hunting-area rules, landowner permission, seasons and restrictions, and make sure your firearms licence is current. Follow the seven firearms safety rules, identify your target beyond all doubt, and tell someone where you are going.";
+document.getElementById("disclaimer").textContent = "⚠️ " + DISCLAIMER;
+
+// Tabs
+document.querySelectorAll("#tabs button").forEach(b => b.addEventListener("click", () => {
+  document.querySelectorAll("#tabs button").forEach(x => x.classList.toggle("on", x === b));
+  document.querySelectorAll("main section").forEach(s => s.classList.toggle("on", s.id === b.dataset.t));
+}));
+
+// Species
+const SPECIES = [
+["Red Deer","Cervus elaphus","NZ's big deer. Stags roughly 100–200 kg, shoulder about 1.1–1.3 m; hinds smaller.","Reddish-brown summer coat, greyer in winter. Creamy rump patch with a short tail. Stag antlers are long and multi-pointed, often with crown-like tops on mature animals.","Native bush, bush edge, tussock tops and alpine basins. Feeds on clearings and slips at dawn and dusk, beds in cover by day.","Widespread through both islands wherever there is hill country and bush — the deer most NZ hunters meet.","The roar: late March into April, usually peaking early to mid-April. Stags roar to hold hinds and challenge rivals.","Listen for roaring on still dawns and evenings, then stalk in with the wind in your face. Wallows, rubs and well-used game trails mark a stag's patch."],
+["Fallow Deer","Dama dama","Medium deer. Bucks roughly 40–90 kg, shoulder about 0.85–1.0 m.","Spotted coat in summer (also black, white and pale 'menil' colour forms). Long tail with a black stripe. Bucks carry broad, flattened palmate antlers.","Parkland, farmland, pine blocks and bush edge. Often in herds, grazing open ground at first and last light.","Scattered pockets in both islands — including parts of Waikato, Whanganui-Manawatū, Wairarapa and the Blue Mountains in Otago.","The croak: bucks groan/croak through the rut in April–May, holding small stands where does come to them.","Colour variation causes ID mistakes — check the tail and antler shape. Fallow are wary in open country; use cover and the wind."],
+["Sika Deer","Cervus nippon","Small deer. Stags roughly 50–90 kg, shoulder about 0.8–1.0 m.","Spotted reddish coat in summer, darker in winter. White rump patch edged in black, short tail, pale patches on the hocks. Antlers upright and compact.","Beech and podocarp bush, bush edge and tussock. Loves sunny faces and clearings in cold weather.","Centred on the central North Island — Kaimanawa, Kaweka, Ruahine and surrounding ranges, spreading beyond.","Rut through April–May, often peaking late April. Stags give a high, eerie whistle rather than a deep roar.","Sika are famously cunning and will stare a hunter down. Move slowly and glass shaded edges."],
+["Rusa Deer","Rusa timorensis","Large deer. Stags roughly 100–160 kg, shoulder about 1.0–1.2 m.","Coarse dark-brown coat, long ears, three-point antlers sweeping up like a lyre. No spots as adults.","Warm lowland bush, scrub and farmland edge; often near water. Mostly nocturnal where hunted hard.","A limited North Island range, best known around the Bay of Plenty / Galatea area.","Rut in winter — roughly July to September, often peaking around August. Stags roar/bellow during the rut.","A winter-rutting deer, so the red roar calendar does not apply. Expect sign on bush-edge feeding areas and wallows."],
+["Sambar Deer","Rusa unicolor","NZ's largest deer. Stags can reach 180–270 kg, shoulder up to about 1.4 m.","Dark brown to near-black coarse coat, thick neck with a shaggy mane on stags, big ears, heavy three-point antlers.","Lowland forest, swampy gullies, scrub and farmland edge. Solitary or in small groups; feeds mostly at night.","Pockets in the North Island, including Manawatū/Horowhenua and parts of the Bay of Plenty.","Breeding can occur much of the year, with rutting activity often strongest in winter. Stags bellow and rub trees.","Huge, shy and mostly nocturnal — sign is often easier to find than the animal. Glass edges at last light."],
+["Whitetail Deer","Odocoileus virginianus","Small deer. Bucks roughly 40–80 kg, shoulder about 0.8–1.0 m.","Reddish-brown summer coat, grey-brown in winter. Long tail, brown on top and bright white underneath, raised like a flag when alarmed. Antler beam curves forward with points rising off it.","Coastal scrub, bush edge and clearings. On Stewart Island they feed along beaches and clearings at dawn and dusk.","Stewart Island / Rakiura and the Queenstown–Wakatipu (Glenorchy) area of the South Island.","Rut in May–June, often peaking late May. Bucks chase does and make scrapes and rubs rather than roaring.","That white flag means they have seen or winded you. Hunt slowly into the wind and watch clearing edges at first light."]
+];
+const LABELS = ["Size","Identification","Habitat","Distribution","Roar / rut","Field notes"];
+const spEl = document.getElementById("species");
+spEl.innerHTML = '<div class="card"><p class="muted">Six deer species are established in New Zealand. Tap a card to expand its field guide. Sizes are typical ranges — animals vary by area and feed.</p></div>';
+SPECIES.forEach(s => {
+  const card = document.createElement("div"); card.className = "card";
+  const head = document.createElement("div"); head.className = "head";
+  head.innerHTML = '<div class="deer">🦌</div><div><h3></h3><div class="latin"></div><div class="muted" style="font-size:13px">Tap to expand ▾</div></div>';
+  head.querySelector("h3").textContent = s[0];
+  head.querySelector(".latin").textContent = s[1];
+  const body = document.createElement("div"); body.className = "body";
+  LABELS.forEach((lab, i) => {
+    const p = document.createElement("p");
+    const b = document.createElement("b"); b.textContent = lab + ":  ";
+    p.appendChild(b); p.appendChild(document.createTextNode(s[2 + i]));
+    body.appendChild(p);
+  });
+  head.addEventListener("click", () => body.classList.toggle("open"));
+  card.appendChild(head); card.appendChild(body); spEl.appendChild(card);
+});
+
+// Roar calendar
+const MONTHS = [
+["January","Quiet. Stags in velvet, building condition. Summer feeding on tops and clearings.",""],
+["February","Antlers harden and velvet is stripped late in the month. Red stags start to get restless.",""],
+["March","Red roar begins late March, especially after cold snaps. Sika and fallow start moving.","Red roar starts"],
+["April","PEAK: red deer roar (early–mid April). Sika whistling builds; fallow croaking begins.","★ Peak roar"],
+["May","Sika and fallow rut continues into May. Whitetail rut peaks late May. Red stags quieten.","Sika / fallow / whitetail"],
+["June","Whitetail rut tails off. Winter hunting: deer on sunny faces and lower country.",""],
+["July","Rusa rut begins; sambar activity builds. Cold, still dawns are best for listening.","Rusa / sambar"],
+["August","Rusa rut often peaks. Sambar bellowing in winter pockets.","★ Rusa peak"],
+["September","Rusa rut winds down. Spring feed starts; deer in poor condition after winter.",""],
+["October","Quiet. Hinds calve/fawn from around now into early summer — take care identifying targets.",""],
+["November","Quiet. Velvet antlers growing. Deer feeding hard on spring growth.",""],
+["December","Quiet summer pattern: dawn and dusk feeding, shade and water by day.",""]];
+const roarEl = document.getElementById("roar");
+roarEl.innerHTML = '<div class="card"><p class="muted">Timing shifts with weather, altitude and local conditions — a general guide. Peak weeks are highlighted.</p></div>';
+const thisMonth = new Date().getMonth();
+MONTHS.forEach((m, i) => {
+  const card = document.createElement("div");
+  card.className = "card" + (i === thisMonth ? " thismonth" : "");
+  const row = document.createElement("div"); row.className = "month";
+  const h = document.createElement("h3");
+  h.textContent = m[0] + (i === thisMonth ? "  •  this month" : "");
+  row.appendChild(h);
+  if (m[2]) {
+    const badge = document.createElement("span");
+    badge.className = "badge" + (m[2].startsWith("★") ? " peak" : "");
+    badge.textContent = m[2]; row.appendChild(badge);
+  }
+  const p = document.createElement("p"); p.className = "muted"; p.textContent = m[1];
+  card.appendChild(row); card.appendChild(p); roarEl.appendChild(card);
+});
+roarEl.insertAdjacentHTML("beforeend",
+ '<div class="card"><h3 style="color:var(--tan)">Roar hunting basics</h3>' +
+ '<p>• Listen at dawn and dusk from a vantage point; roars carry furthest on still, cold mornings.</p>' +
+ '<p>• Note the direction, then stalk in with the wind in your face.</p>' +
+ '<p>• Roaring back can draw a stag in, but can also pull in other hunters: identify your target beyond all doubt.</p>' +
+ '<p>• Wear blaze, assume every roar could be a person, and never shoot at sound or movement.</p></div>');
+
+// Sun & moon (same algorithms as the app)
+const LOCATIONS = [
+["Auckland",-36.8485,174.7633],["Hamilton",-37.7870,175.2793],
+["Wellington",-41.2865,174.7762],["Upper Hutt",-41.1244,175.0708],
+["Christchurch",-43.5321,172.6362],["Dunedin",-45.8742,170.5036],
+["Invercargill",-46.4132,168.3538]];
+const locSel = document.getElementById("loc");
+LOCATIONS.forEach((l, i) => {
+  const o = document.createElement("option"); o.value = i; o.textContent = l[0];
+  locSel.appendChild(o);
+});
+locSel.value = "3";
+function todayStr() {
+  const d = new Date();
+  return d.getFullYear() + "-" + String(d.getMonth() + 1).padStart(2, "0") + "-" + String(d.getDate()).padStart(2, "0");
+}
+document.getElementById("date").value = todayStr();
+document.getElementById("logDate").value = todayStr();
+
+function sunTimes(dateMs, lat, lon) {
+  const jd = dateMs / 86400000 + 2440587.5;
+  const n = Math.ceil(jd - 2451545.0 + 0.0008);
+  const jStar = n - lon / 360;
+  const m = ((357.5291 + 0.98560028 * jStar) % 360 + 360) % 360;
+  const mRad = m * Math.PI / 180;
+  const c = 1.9148 * Math.sin(mRad) + 0.02 * Math.sin(2 * mRad) + 0.0003 * Math.sin(3 * mRad);
+  const lambda = ((m + c + 180 + 102.9372) % 360 + 360) % 360;
+  const lRad = lambda * Math.PI / 180;
+  const jTransit = 2451545 + jStar + 0.0053 * Math.sin(mRad) - 0.0069 * Math.sin(2 * lRad);
+  const sinDec = Math.sin(lRad) * Math.sin(23.44 * Math.PI / 180);
+  const cosDec = Math.cos(Math.asin(sinDec));
+  const latRad = lat * Math.PI / 180;
+  let cosH = (Math.sin(-0.833 * Math.PI / 180) - Math.sin(latRad) * sinDec) / (Math.cos(latRad) * cosDec);
+  cosH = Math.max(-1, Math.min(1, cosH));
+  const h = Math.acos(cosH) * 180 / Math.PI;
+  const toMs = j => (j - 2440587.5) * 86400000;
+  return [toMs(jTransit - h / 360), toMs(jTransit), toMs(jTransit + h / 360)];
+}
+function moonInfo(dateMs) {
+  const jd = dateMs / 86400000 + 2440587.5;
+  const syn = 29.530588853;
+  const age = ((jd - 2451550.1) % syn + syn) % syn;
+  const frac = age / syn;
+  return { age: age, frac: frac, illum: (1 - Math.cos(2 * Math.PI * frac)) / 2 };
+}
+function phaseName(frac) {
+  const names = ["New Moon","Waxing Crescent","First Quarter","Waxing Gibbous",
+    "Full Moon","Waning Gibbous","Last Quarter","Waning Crescent"];
+  return names[Math.floor(((frac + 1 / 16) % 1) * 8)];
+}
+const timeFmt = new Intl.DateTimeFormat("en-NZ", { hour: "numeric", minute: "2-digit", timeZone: "Pacific/Auckland" });
+const dateFmt = new Intl.DateTimeFormat("en-NZ", { weekday: "short", day: "numeric", month: "short", year: "numeric", timeZone: "Pacific/Auckland" });
+const dateFmtShort = new Intl.DateTimeFormat("en-NZ", { weekday: "short", day: "numeric", month: "short", timeZone: "Pacific/Auckland" });
+
+function drawMoon(frac) {
+  const cv = document.getElementById("moon"), ctx = cv.getContext("2d");
+  const cx = 60, cy = 60, r = 52;
+  ctx.clearRect(0, 0, 120, 120);
+  ctx.fillStyle = "#2a332a";
+  ctx.beginPath(); ctx.arc(cx, cy, r, 0, 2 * Math.PI); ctx.fill();
+  const illum = (1 - Math.cos(2 * Math.PI * frac)) / 2;
+  if (illum > 0.98) {
+    ctx.fillStyle = "#f2e8c9";
+    ctx.beginPath(); ctx.arc(cx, cy, r, 0, 2 * Math.PI); ctx.fill();
+  } else if (illum > 0.02) {
+    ctx.fillStyle = "#f2e8c9";
+    ctx.beginPath();
+    if (frac < 0.5) ctx.arc(cx, cy, r, -Math.PI / 2, Math.PI / 2);
+    else ctx.arc(cx, cy, r, Math.PI / 2, 3 * Math.PI / 2);
+    ctx.closePath(); ctx.fill();
+    ctx.fillStyle = illum < 0.5 ? "#2a332a" : "#f2e8c9";
+    ctx.beginPath();
+    ctx.ellipse(cx, cy, Math.max(0.1, r * Math.abs(1 - 2 * illum)), r, 0, 0, 2 * Math.PI);
+    ctx.fill();
+  }
+  ctx.strokeStyle = "#8a927f"; ctx.lineWidth = 2;
+  ctx.beginPath(); ctx.arc(cx, cy, r, 0, 2 * Math.PI); ctx.stroke();
+}
+
+function updateSunMoon() {
+  const out = document.getElementById("sunmoonOut");
+  const val = document.getElementById("date").value;
+  const parts = val.split("-").map(Number);
+  if (parts.length !== 3 || parts.some(isNaN)) { out.textContent = "Please pick a date."; return; }
+  // Midday NZ time approx (UTC+12/13): use 00:00 UTC of that date + 0h is safe for the day calc
+  const baseMs = Date.UTC(parts[0], parts[1] - 1, parts[2], 0, 0, 0);
+  const loc = LOCATIONS[Number(locSel.value)];
+  const sun = sunTimes(baseMs, loc[1], loc[2]);
+  const moon = moonInfo(baseMs + 12 * 3600000);
+  drawMoon(moon.frac);
+  const syn = 29.530588853;
+  const toNew = syn - moon.age;
+  const toFull = moon.age < syn / 2 ? syn / 2 - moon.age : syn * 1.5 - moon.age;
+  let txt = loc[0] + " — " + dateFmt.format(new Date(baseMs + 12 * 3600000)) + "\n\n";
+  txt += "🌅 Sunrise:  " + timeFmt.format(new Date(sun[0])) + "\n";
+  txt += "☀️ Solar noon:  " + timeFmt.format(new Date(sun[1])) + "\n";
+  txt += "🌇 Sunset:  " + timeFmt.format(new Date(sun[2])) + "\n";
+  txt += "Daylight: " + ((sun[2] - sun[0]) / 3600000).toFixed(1) + " hours\n\n";
+  txt += "🌙 Moon: " + phaseName(moon.frac) + "\n";
+  txt += "Illumination: " + Math.round(moon.illum * 100) + "%   •   Age: " + moon.age.toFixed(1) + " days\n";
+  txt += "Next full moon ≈ " + dateFmt.format(new Date(baseMs + toFull * 86400000)) + "\n";
+  txt += "Next new moon ≈ " + dateFmt.format(new Date(baseMs + toNew * 86400000)) + "\n\n";
+  txt += "Next 7 days (sunrise / sunset):\n";
+  for (let i = 1; i <= 7; i++) {
+    const ms = baseMs + i * 86400000;
+    const s2 = sunTimes(ms, loc[1], loc[2]);
+    txt += "  " + dateFmtShort.format(new Date(ms + 12 * 3600000)) + ":  " +
+      timeFmt.format(new Date(s2[0])) + " / " + timeFmt.format(new Date(s2[2])) + "\n";
+  }
+  txt += "\nApproximate only — check local conditions before relying on these times.";
+  out.textContent = txt;
+}
+document.getElementById("calc").addEventListener("click", updateSunMoon);
+locSel.addEventListener("change", updateSunMoon);
+document.getElementById("date").addEventListener("change", updateSunMoon);
+updateSunMoon();
+
+// Wind compass
+const COMPASS16 = ["N","NNE","NE","ENE","E","ESE","SE","SSE","S","SSW","SW","WSW","W","WNW","NW","NNW"];
+let windFrom = 315;
+function drawCompass() {
+  const svg = document.getElementById("compass");
+  const cx = 170, cy = 170, r = 140;
+  const pt = (deg, rad) => [cx + rad * Math.sin(deg * Math.PI / 180), cy - rad * Math.cos(deg * Math.PI / 180)];
+  let s = "";
+  // scent wedge downwind
+  const to = windFrom + 180;
+  let wedge = "M" + cx + "," + cy;
+  for (let a = -28; a <= 28; a += 4) { const p = pt(to + a, r); wedge += " L" + p[0].toFixed(1) + "," + p[1].toFixed(1); }
+  s += '<path d="' + wedge + ' Z" fill="rgba(215,38,61,0.35)"/>';
+  s += '<circle cx="' + cx + '" cy="' + cy + '" r="' + r + '" fill="none" stroke="#8a927f" stroke-width="2"/>';
+  s += '<circle cx="' + cx + '" cy="' + cy + '" r="' + (r * 0.62) + '" fill="none" stroke="#8a927f" stroke-width="1.5"/>';
+  for (let i = 0; i < 16; i++) {
+    const a = pt(i * 22.5, i % 4 === 0 ? r * 0.86 : r * 0.93), b = pt(i * 22.5, r);
+    s += '<line x1="' + a[0] + '" y1="' + a[1] + '" x2="' + b[0] + '" y2="' + b[1] + '" stroke="#8a927f" stroke-width="2"/>';
+  }
+  ["N","E","S","W"].forEach((lab, i) => {
+    const p = pt(i * 90, r + 18);
+    s += '<text x="' + p[0] + '" y="' + (p[1] + 7) + '" text-anchor="middle" font-size="22" font-weight="bold" fill="' + (i === 0 ? "#d7263d" : "#f4f1e8") + '">' + lab + "</text>";
+  });
+  const src = pt(windFrom, r), dst = pt(windFrom + 180, r * 0.55);
+  s += '<line x1="' + src[0] + '" y1="' + src[1] + '" x2="' + dst[0] + '" y2="' + dst[1] + '" stroke="#d9a441" stroke-width="6" stroke-linecap="round"/>';
+  const ang = Math.atan2(dst[1] - src[1], dst[0] - src[0]);
+  const h1 = [dst[0] - 24 * Math.cos(ang - 0.45), dst[1] - 24 * Math.sin(ang - 0.45)];
+  const h2 = [dst[0] - 24 * Math.cos(ang + 0.45), dst[1] - 24 * Math.sin(ang + 0.45)];
+  s += '<polygon points="' + dst[0] + "," + dst[1] + " " + h1[0] + "," + h1[1] + " " + h2[0] + "," + h2[1] + '" fill="#d9a441"/>';
+  s += '<circle cx="' + cx + '" cy="' + cy + '" r="9" fill="#7fb069"/>';
+  s += '<text x="' + cx + '" y="' + (cy + 30) + '" text-anchor="middle" font-size="15" fill="#f4f1e8">you</text>';
+  s += '<text x="' + src[0] + '" y="' + (src[1] - 8) + '" text-anchor="middle" font-size="15" font-weight="bold" fill="#d9a441">WIND</text>';
+  svg.innerHTML = s;
+  const i = Math.round(windFrom / 22.5) % 16;
+  const j = Math.round(((windFrom + 180) % 360) / 22.5) % 16;
+  document.getElementById("windOut").textContent =
+    "Wind from the " + COMPASS16[i] + " (" + Math.round(windFrom) + "°), blowing toward the " + COMPASS16[j] + ".\n\n" +
+    "Your scent carries to the " + COMPASS16[j] + " — deer downwind of you (to your " + COMPASS16[j] + ") will smell you first.\n" +
+    "Approach from the " + COMPASS16[j] + " side, walking into the wind toward the " + COMPASS16[i] + ", and glass ahead as you go.";
+}
+document.getElementById("compass").addEventListener("click", e => {
+  const rect = e.currentTarget.getBoundingClientRect();
+  const x = (e.clientX - rect.left) / rect.width * 340 - 170;
+  const y = (e.clientY - rect.top) / rect.height * 340 - 170;
+  windFrom = (Math.atan2(x, -y) * 180 / Math.PI + 360) % 360;
+  drawCompass();
+});
+drawCompass();
+
+// Hunt log (localStorage)
+const LOG_KEY = "deerHuntingLog";
+function loadLog() {
+  try { return JSON.parse(localStorage.getItem(LOG_KEY) || "[]"); } catch (e) { return []; }
+}
+function renderLog() {
+  const list = document.getElementById("logList");
+  list.innerHTML = "";
+  const entries = loadLog();
+  if (!entries.length) {
+    list.innerHTML = '<div class="card"><p class="muted">No entries yet. Add your first hunt above — entries are saved in this browser only.</p></div>';
+    return;
+  }
+  entries.forEach((o, idx) => {
+    const card = document.createElement("div"); card.className = "card";
+    const head = document.createElement("div"); head.className = "loghead";
+    const h = document.createElement("h3"); h.style.fontSize = "16px";
+    h.textContent = o.date + "  •  " + o.species;
+    const del = document.createElement("button");
+    del.className = "del"; del.textContent = "Delete";
+    del.addEventListener("click", () => {
+      if (!confirm("Remove this hunt log entry?")) return;
+      const cur = loadLog(); cur.splice(idx, 1);
+      localStorage.setItem(LOG_KEY, JSON.stringify(cur));
+      renderLog();
+    });
+    head.appendChild(h); head.appendChild(del); card.appendChild(head);
+    if (o.location) {
+      const p = document.createElement("p"); p.style.color = "var(--tan)";
+      p.textContent = "📍 " + o.location; card.appendChild(p);
+    }
+    if (o.notes) {
+      const p = document.createElement("p"); p.className = "muted";
+      p.textContent = o.notes; card.appendChild(p);
+    }
+    list.appendChild(card);
+  });
+}
+document.getElementById("addLog").addEventListener("click", () => {
+  const date = document.getElementById("logDate").value;
+  if (!date) { alert("Please pick a date."); return; }
+  const entries = loadLog();
+  entries.unshift({
+    date: date,
+    species: document.getElementById("logSpecies").value,
+    location: document.getElementById("logLoc").value.trim(),
+    notes: document.getElementById("logNotes").value.trim()
+  });
+  localStorage.setItem(LOG_KEY, JSON.stringify(entries));
+  document.getElementById("logLoc").value = "";
+  document.getElementById("logNotes").value = "";
+  renderLog();
+});
+renderLog();
+</script>
+</body>
+</html>

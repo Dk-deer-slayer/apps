@@ -1,0 +1,423 @@
+<!DOCTYPE html>
+<html lang="en-NZ">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Toolbox NZ</title>
+<meta name="description" content="Torch, Morse code, unit converter, compass and timer — free offline-style tools.">
+<meta name="theme-color" content="#101418">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Toolbox NZ">
+<style>
+:root{--bg:#101418;--card:#1b2129;--card2:#232b36;--ink:#f2f2f2;--muted:#9aa6b2;--amber:#ffb300;--red:#d32f2f;--green:#2e9e5b}
+*{box-sizing:border-box}body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--ink);padding-bottom:92px}
+header{padding:18px 16px 4px;max-width:680px;margin:0 auto}
+header a{color:var(--amber);text-decoration:none;font-weight:700;font-size:14px}
+h1{margin:8px 0 2px;font-size:28px}header p{margin:0;color:var(--muted);font-size:15px}
+nav{position:fixed;left:0;right:0;bottom:0;z-index:5;background:#0b0e12;padding:8px;display:flex;gap:6px}
+nav button{flex:1;border:0;background:var(--card);color:var(--muted);font-weight:700;font-size:13px;padding:10px 2px;border-radius:12px;cursor:pointer}
+nav button.on{background:var(--amber);color:#231600}
+main{max-width:680px;margin:0 auto;padding:6px 14px 20px}
+section.page{display:none}section.page.on{display:block}
+.card{background:var(--card);border-radius:16px;padding:16px;margin:12px 0}
+.card h2{margin:0 0 10px;font-size:18px}.card p{color:var(--muted);font-size:14px;line-height:1.45}
+.row{display:flex;gap:8px;flex-wrap:wrap}.row>*{flex:1}
+button.act{border:0;border-radius:12px;padding:14px 10px;font-weight:700;font-size:15px;cursor:pointer;background:var(--card2);color:var(--ink)}
+button.amber{background:var(--amber);color:#231600}button.red{background:var(--red);color:#fff}
+button.green{background:var(--green);color:#fff}button.white{background:#f5f5f5;color:#111}
+button.on{outline:3px solid var(--amber)}
+input,select{width:100%;border:0;border-radius:10px;background:var(--card2);color:var(--ink);font-size:17px;padding:13px;margin:4px 0}
+#light{height:220px;border-radius:16px;background:var(--card2);cursor:pointer;margin-bottom:10px}
+#morseLight{height:90px;border-radius:16px;background:var(--card2);margin-bottom:10px}
+.mono{font-family:ui-monospace,Menlo,Consolas,monospace}
+#morseOut{font-size:26px;color:var(--amber);font-weight:700;padding:10px 2px;word-break:break-all}
+.big{font-size:48px;font-weight:800;text-align:center;padding:8px 0}
+.result{font-size:24px;color:var(--amber);font-weight:700;padding:10px 2px;white-space:pre-line}
+.table{color:var(--muted);font-size:15px;line-height:1.7;white-space:pre-line}
+.chips{display:flex;gap:6px;overflow-x:auto;padding-bottom:6px}
+.chips button{flex:none;border:0;border-radius:999px;padding:10px 16px;font-weight:700;background:var(--card2);color:var(--ink);cursor:pointer}
+.chips button.on{background:var(--amber);color:#231600}
+#quizQ{font-size:40px;color:var(--amber);font-weight:800;text-align:center}
+#dial{width:min(300px,80vw);height:min(300px,80vw);margin:0 auto;display:block}
+footer{max-width:680px;margin:0 auto;padding:0 16px;color:var(--muted);font-size:13px}
+</style>
+</head>
+<body>
+<header>
+<a href="../">← Deer Slayers Apps</a>
+<h1>🧰 Toolbox NZ</h1>
+<p>Torch • Morse • Convert • Compass • Timer</p>
+</header>
+<main>
+<section class="page on" id="page-torch">
+  <div class="card"><h2>Screen light</h2>
+    <div id="light" title="Tap to toggle"></div>
+    <p>Tap the panel to turn the light on / off. Red keeps your night vision. Turn your screen brightness right up for the brightest light.</p>
+    <div class="row">
+      <button class="act white" data-color="#ffffff">⚪ White</button>
+      <button class="act red" data-color="#ff1744">🔴 Red</button>
+      <button class="act green" data-color="#00e676">🟢 Green</button>
+      <button class="act" id="lightOff">Off</button>
+    </div>
+    <div class="row" style="margin-top:8px">
+      <button class="act" id="strobeBtn">⚡ Strobe</button>
+      <button class="act" id="sosBtn">🆘 SOS flash</button>
+    </div>
+    <p>On the web the camera LED can't be used as a torch — the screen light is the web version's torch. The Android app can use the camera flash too.</p>
+  </div>
+</section>
+
+<section class="page" id="page-morse">
+  <div class="card"><h2>Text to Morse</h2>
+    <div id="morseLight"></div>
+    <input id="morseIn" value="SOS" autocomplete="off" placeholder="Type a message, e.g. SOS">
+    <div id="morseOut" class="mono">... --- ...</div>
+    <div class="row">
+      <button class="act amber" id="morsePlay">▶ Play flash + beep</button>
+      <button class="act" id="morseStop">■ Stop</button>
+    </div>
+    <p>Dot = short, dash = 3× longer. SOS = ... --- ... is the international distress signal.</p>
+  </div>
+  <div class="card"><h2>Practice quiz</h2>
+    <div id="quizQ" class="mono"></div>
+    <p>Which letter is that?</p>
+    <div class="row" id="quizBtns"></div>
+    <p id="quizScore">Score 0 / 0</p>
+  </div>
+  <div class="card"><h2>Morse alphabet</h2><div class="table mono" id="chart"></div></div>
+</section>
+
+<section class="page" id="page-convert">
+  <div class="card"><h2>Unit converter</h2>
+    <div class="chips" id="cats"></div>
+    <input id="convIn" type="number" inputmode="decimal" value="1">
+    <div class="row">
+      <select id="fromSel"></select>
+      <button class="act amber" id="swap" style="flex:0 0 56px">⇄</button>
+      <select id="toSel"></select>
+    </div>
+    <div class="result" id="convOut"></div>
+    <div class="table" id="convTable"></div>
+  </div>
+  <div class="card"><h2>🦌 Deer weight estimate</h2>
+    <p>Enter the deer's live (whole) weight in kg. Rough guide only — condition and species change it a lot.</p>
+    <input id="deerIn" type="number" inputmode="decimal" value="80">
+    <div class="table" id="deerOut" style="color:var(--ink);font-size:16px"></div>
+  </div>
+</section>
+
+<section class="page" id="page-compass">
+  <div class="card"><h2>Compass</h2>
+    <canvas id="dial" width="600" height="600"></canvas>
+    <div class="big" id="heading" style="color:var(--amber)">—°</div>
+    <div class="row"><button class="act amber" id="compassBtn">🧭 Enable compass</button></div>
+    <p id="compassNote">Tap Enable compass and allow motion/orientation access if asked. Hold the phone flat, away from metal and magnets. If your browser doesn't provide a heading, the compass can't work here — the Android app uses the phone's compass sensor directly.</p>
+  </div>
+</section>
+
+<section class="page" id="page-timer">
+  <div class="card"><h2>Stopwatch</h2>
+    <div class="big mono" id="swTxt">00:00.0</div>
+    <div class="row">
+      <button class="act amber" id="swStart">▶ Start / Pause</button>
+      <button class="act" id="swLap">🏁 Lap</button>
+      <button class="act" id="swReset">↺ Reset</button>
+    </div>
+    <div class="table mono" id="swLaps"></div>
+  </div>
+  <div class="card"><h2>Countdown timer</h2>
+    <div class="big mono" id="cdTxt" style="color:var(--amber)">05:00.0</div>
+    <div class="row" id="cdPresets"></div>
+    <div class="row">
+      <input id="cdMin" type="number" inputmode="numeric" value="5" aria-label="Minutes">
+      <input id="cdSec" type="number" inputmode="numeric" value="0" aria-label="Seconds">
+    </div>
+    <div class="row">
+      <button class="act amber" id="cdStart">▶ Start / Pause</button>
+      <button class="act" id="cdReset">↺ Reset</button>
+    </div>
+    <p>Beeps (and vibrates where supported) when time's up. Keep this page open.</p>
+  </div>
+</section>
+</main>
+<footer>Toolbox NZ — free tools, no sign-up. Add to Home Screen for app-like use.</footer>
+<nav id="tabs">
+  <button data-page="torch" class="on">🔦<br>Torch</button>
+  <button data-page="morse">📡<br>Morse</button>
+  <button data-page="convert">🔁<br>Convert</button>
+  <button data-page="compass">🧭<br>Compass</button>
+  <button data-page="timer">⏱<br>Timer</button>
+</nav>
+<script>
+"use strict";
+const $ = id => document.getElementById(id);
+// tabs
+document.querySelectorAll("#tabs button").forEach(b => b.onclick = () => {
+  document.querySelectorAll("#tabs button").forEach(x => x.classList.toggle("on", x === b));
+  document.querySelectorAll("section.page").forEach(s => s.classList.toggle("on", s.id === "page-" + b.dataset.page));
+});
+// audio beep
+let audioCtx = null;
+function beep(ms) {
+  try {
+    audioCtx = audioCtx || new (window.AudioContext || window.webkitAudioContext)();
+    const o = audioCtx.createOscillator(), g = audioCtx.createGain();
+    o.frequency.value = 700; g.gain.value = 0.25;
+    o.connect(g); g.connect(audioCtx.destination);
+    o.start(); o.stop(audioCtx.currentTime + ms / 1000);
+  } catch (e) {}
+}
+// torch
+let lightOn = false, lightColor = "#ffffff", flashMode = null, flashTimer = null, flashStep = 0;
+function setLight(on, color) {
+  lightOn = on; if (color) lightColor = color;
+  $("light").style.background = on ? lightColor : "var(--card2)";
+}
+$("light").onclick = () => { stopFlash(); setLight(!lightOn); };
+document.querySelectorAll("[data-color]").forEach(b => b.onclick = () => { stopFlash(); setLight(true, b.dataset.color); });
+$("lightOff").onclick = () => { stopFlash(); setLight(false); };
+function stopFlash() {
+  flashMode = null; clearTimeout(flashTimer);
+  $("strobeBtn").classList.remove("on"); $("sosBtn").classList.remove("on");
+}
+function flashTick() {
+  if (!flashMode) return;
+  const sos = [1,1,1,1,1,3,3,1,3,1,3,3,1,1,1,1,1,7];
+  let on, delay;
+  if (flashMode === "strobe") { on = flashStep % 2 === 0; delay = on ? 90 : 110; }
+  else { const i = flashStep % sos.length; on = i % 2 === 0; delay = sos[i] * 180; }
+  setLight(on); flashStep++;
+  flashTimer = setTimeout(flashTick, delay);
+}
+function startFlash(mode, btn) {
+  if (flashMode === mode) { stopFlash(); setLight(false); return; }
+  stopFlash(); flashMode = mode; flashStep = 0; btn.classList.add("on"); flashTick();
+}
+$("strobeBtn").onclick = e => startFlash("strobe", e.currentTarget);
+$("sosBtn").onclick = e => startFlash("sos", e.currentTarget);
+// morse
+const MORSE = [["A",".-"],["B","-..."],["C","-.-."],["D","-.."],["E","."],["F","..-."],["G","--."],
+["H","...."],["I",".."],["J",".---"],["K","-.-"],["L",".-.."],["M","--"],["N","-."],
+["O","---"],["P",".--."],["Q","--.-"],["R",".-."],["S","..."],["T","-"],["U","..-"],
+["V","...-"],["W",".--"],["X","-..-"],["Y","-.--"],["Z","--.."],
+["1",".----"],["2","..---"],["3","...--"],["4","....-"],["5","....."],
+["6","-...."],["7","--..."],["8","---.."],["9","----."],["0","-----"],
+[".",".-.-.-"],[",","--..--"],["?","..--.."],["/","-..-."],["-","-....-"]];
+const MMAP = {}; MORSE.forEach(p => MMAP[p[0]] = p[1]);
+function toMorse(s) {
+  return s.toUpperCase().trim().split(/\s+/).filter(Boolean).map(w =>
+    [...w].map(ch => MMAP[ch]).filter(Boolean).join(" ")).join("  /  ");
+}
+$("morseIn").oninput = e => $("morseOut").textContent = toMorse(e.target.value) || "—";
+$("chart").textContent = MORSE.map((p,i) => p[0] + "  " + p[1].padEnd(7) + (i % 3 === 2 ? "\n" : "   ")).join("");
+let morseTimer = null;
+function stopMorse() { clearTimeout(morseTimer); morseTimer = null; $("morseLight").style.background = "var(--card2)"; }
+$("morseStop").onclick = stopMorse;
+$("morsePlay").onclick = () => {
+  stopMorse();
+  const unit = 130, seq = [];
+  $("morseIn").value.toUpperCase().trim().split(/\s+/).filter(Boolean).forEach((w, wi) => {
+    if (wi) seq.push([0, unit * 7]);
+    [...w].forEach((ch, i) => {
+      const m = MMAP[ch]; if (!m) return;
+      if (i) seq.push([0, unit * 3]);
+      [...m].forEach((s, j) => { if (j) seq.push([0, unit]); seq.push([1, s === "-" ? unit * 3 : unit]); });
+    });
+  });
+  let i = 0;
+  (function step() {
+    if (i >= seq.length) { stopMorse(); return; }
+    const [on, dur] = seq[i++];
+    $("morseLight").style.background = on ? "var(--amber)" : "var(--card2)";
+    if (on) beep(dur);
+    morseTimer = setTimeout(step, dur);
+  })();
+};
+// quiz
+let quizAnswer = 0, quizRight = 0, quizTotal = 0;
+function newQuiz() {
+  quizAnswer = Math.floor(Math.random() * 26);
+  $("quizQ").textContent = MORSE[quizAnswer][1];
+  const opts = [quizAnswer];
+  while (opts.length < 4) { const o = Math.floor(Math.random() * 26); if (!opts.includes(o)) opts.push(o); }
+  opts.sort(() => Math.random() - 0.5);
+  $("quizBtns").innerHTML = "";
+  opts.forEach(o => {
+    const b = document.createElement("button");
+    b.className = "act"; b.textContent = MORSE[o][0]; b.style.fontSize = "20px";
+    b.onclick = () => {
+      quizTotal++;
+      if (o === quizAnswer) { quizRight++; b.classList.add("green"); }
+      else b.classList.add("red");
+      $("quizScore").textContent = "Score " + quizRight + " / " + quizTotal +
+        (o === quizAnswer ? "  ✓ Correct!" : "  ✗ It was " + MORSE[quizAnswer][0]);
+      setTimeout(newQuiz, 900);
+    };
+    $("quizBtns").appendChild(b);
+  });
+}
+newQuiz();
+// converter
+const CATS = ["Length","Weight","Temp","Speed","Area"];
+const UNITS = [
+  [["metres (m)",1],["kilometres (km)",1000],["centimetres (cm)",0.01],["millimetres (mm)",0.001],["feet (ft)",0.3048],["inches (in)",0.0254],["yards (yd)",0.9144],["miles (mi)",1609.344],["nautical miles",1852]],
+  [["kilograms (kg)",1],["grams (g)",0.001],["tonnes (t)",1000],["pounds (lb)",0.45359237],["ounces (oz)",0.028349523],["stone",6.350293]],
+  [["Celsius (°C)",1],["Fahrenheit (°F)",1],["Kelvin (K)",1]],
+  [["km/h",1],["mph",1.609344],["m/s",3.6],["knots",1.852]],
+  [["square metres (m²)",1],["hectares (ha)",10000],["square km (km²)",1000000],["square feet (ft²)",0.09290304],["acres",4046.8564]]
+];
+let cat = 0;
+function fmt(v) {
+  if (!isFinite(v)) return "—";
+  const a = Math.abs(v);
+  if (a && (a < 0.0001 || a >= 1e7)) return v.toPrecision(4);
+  return String(Math.round(v * 10000) / 10000);
+}
+function convertVal(c, v, f, t) {
+  if (c === 2) {
+    const cel = f === 0 ? v : f === 1 ? (v - 32) * 5 / 9 : v - 273.15;
+    return t === 0 ? cel : t === 1 ? cel * 9 / 5 + 32 : cel + 273.15;
+  }
+  return v * UNITS[c][f][1] / UNITS[c][t][1];
+}
+CATS.forEach((name, i) => {
+  const b = document.createElement("button");
+  b.textContent = name; if (i === 0) b.className = "on";
+  b.onclick = () => {
+    cat = i;
+    document.querySelectorAll("#cats button").forEach((x, j) => x.classList.toggle("on", j === i));
+    fillUnits(); updateConvert();
+  };
+  $("cats").appendChild(b);
+});
+function fillUnits() {
+  const opts = UNITS[cat].map((u, i) => '<option value="' + i + '">' + u[0] + "</option>").join("");
+  $("fromSel").innerHTML = opts; $("toSel").innerHTML = opts;
+  $("fromSel").value = 0;
+  $("toSel").value = cat === 0 ? 4 : cat === 1 ? 3 : cat === 2 ? 1 : Math.min(1, UNITS[cat].length - 1);
+}
+function updateConvert() {
+  const v = parseFloat($("convIn").value), f = +$("fromSel").value, t = +$("toSel").value;
+  if (isNaN(v)) { $("convOut").textContent = "Enter a number"; $("convTable").textContent = ""; return; }
+  $("convOut").textContent = fmt(v) + " " + UNITS[cat][f][0] + "  =\n" + fmt(convertVal(cat, v, f, t)) + " " + UNITS[cat][t][0];
+  $("convTable").textContent = UNITS[cat].map((u, i) => "• " + fmt(convertVal(cat, v, f, i)) + " " + u[0]).join("\n");
+}
+["convIn","fromSel","toSel"].forEach(id => $(id).addEventListener("input", updateConvert));
+$("swap").onclick = () => { const f = $("fromSel").value; $("fromSel").value = $("toSel").value; $("toSel").value = f; updateConvert(); };
+fillUnits(); updateConvert();
+function updateDeer() {
+  const kg = parseFloat($("deerIn").value);
+  $("deerOut").textContent = (!kg || kg <= 0) ? "Enter a live weight in kg." :
+    "Live weight: " + fmt(kg) + " kg (" + fmt(kg / 0.45359237) + " lb)\n" +
+    "Dressed carcass (≈55%): ~" + fmt(kg * 0.55) + " kg\n" +
+    "Boned-out meat (≈35–40%): ~" + fmt(kg * 0.35) + "–" + fmt(kg * 0.40) + " kg\n" +
+    "Rough estimate only — fat cover, gut fill and species matter.";
+}
+$("deerIn").addEventListener("input", updateDeer); updateDeer();
+// compass
+let heading = null;
+function drawDial() {
+  const cv = $("dial"), ctx = cv.getContext("2d"), cx = 300, cy = 300, r = 280;
+  ctx.clearRect(0, 0, 600, 600);
+  ctx.fillStyle = "#232b36"; ctx.beginPath(); ctx.arc(cx, cy, r, 0, 7); ctx.fill();
+  ctx.strokeStyle = "#9aa6b2"; ctx.lineWidth = 4; ctx.stroke();
+  const pts = ["N","NE","E","SE","S","SW","W","NW"], az = heading || 0;
+  ctx.textAlign = "center"; ctx.textBaseline = "middle";
+  for (let deg = 0; deg < 360; deg += 15) {
+    const a = (deg - az - 90) * Math.PI / 180, r1 = r - (deg % 45 === 0 ? 36 : 20);
+    ctx.strokeStyle = deg === 0 ? "#d32f2f" : "#9aa6b2";
+    ctx.beginPath();
+    ctx.moveTo(cx + r1 * Math.cos(a), cy + r1 * Math.sin(a));
+    ctx.lineTo(cx + r * Math.cos(a), cy + r * Math.sin(a)); ctx.stroke();
+    if (deg % 45 === 0) {
+      ctx.fillStyle = deg === 0 ? "#d32f2f" : "#f2f2f2";
+      ctx.font = "bold " + (deg % 90 === 0 ? 44 : 30) + "px sans-serif";
+      ctx.fillText(pts[deg / 45], cx + (r - 76) * Math.cos(a), cy + (r - 76) * Math.sin(a));
+    }
+  }
+  ctx.fillStyle = "#d32f2f"; ctx.beginPath();
+  ctx.moveTo(cx, cy - r + 8); ctx.lineTo(cx - 22, cy - r + 68); ctx.lineTo(cx + 22, cy - r + 68);
+  ctx.closePath(); ctx.fill();
+  ctx.fillStyle = "#ffb300"; ctx.beginPath(); ctx.arc(cx, cy, 14, 0, 7); ctx.fill();
+}
+drawDial();
+function cardinal(d) {
+  const pts = ["N","NNE","NE","ENE","E","ESE","SE","SSE","S","SSW","SW","WSW","W","WNW","NW","NNW"];
+  return pts[Math.round(((d % 360) + 360) % 360 / 22.5) % 16];
+}
+function onOrient(e) {
+  let h = null;
+  if (typeof e.webkitCompassHeading === "number") h = e.webkitCompassHeading;
+  else if (e.absolute && typeof e.alpha === "number") h = 360 - e.alpha;
+  else if (typeof e.alpha === "number") h = 360 - e.alpha;
+  if (h === null || isNaN(h)) return;
+  heading = ((h % 360) + 360) % 360;
+  $("heading").textContent = Math.round(heading) + "°  " + cardinal(heading);
+  drawDial();
+}
+$("compassBtn").onclick = async () => {
+  try {
+    if (typeof DeviceOrientationEvent !== "undefined" &&
+        typeof DeviceOrientationEvent.requestPermission === "function") {
+      const res = await DeviceOrientationEvent.requestPermission();
+      if (res !== "granted") { $("compassNote").textContent = "Compass permission was declined. Allow motion/orientation access to use the compass."; return; }
+    }
+    window.addEventListener("deviceorientationabsolute", onOrient);
+    window.addEventListener("deviceorientation", onOrient);
+    $("compassBtn").textContent = "🧭 Compass on — hold phone flat";
+    setTimeout(() => {
+      if (heading === null) $("compassNote").textContent =
+        "No heading received from this browser/device yet. Some browsers don't provide one — the Android app uses the phone's compass sensor directly.";
+    }, 3000);
+  } catch (err) {
+    $("compassNote").textContent = "Compass isn't available in this browser. The Android app uses the phone's compass sensor directly.";
+  }
+};
+// timers
+function fmtTime(ms) {
+  const t = Math.floor(ms / 100), s = Math.floor(t / 10);
+  return String(Math.floor(s / 60)).padStart(2, "0") + ":" + String(s % 60).padStart(2, "0") + "." + (t % 10);
+}
+let swRunning = false, swBase = 0, swAccum = 0, lapCount = 0;
+let cdRunning = false, cdEnd = 0, cdLeft = 0, ticking = false;
+function tick() {
+  if (swRunning) $("swTxt").textContent = fmtTime(swAccum + performance.now() - swBase);
+  if (cdRunning) {
+    const left = cdEnd - performance.now();
+    if (left <= 0) {
+      cdRunning = false; cdLeft = 0; $("cdTxt").textContent = "00:00.0";
+      if (navigator.vibrate) navigator.vibrate([400, 200, 400, 200, 800]);
+      [0, 500, 1000].forEach(d => setTimeout(() => beep(350), d));
+    } else $("cdTxt").textContent = fmtTime(left);
+  }
+  if (swRunning || cdRunning) requestAnimationFrame(tick); else ticking = false;
+}
+function ensureTick() { if (!ticking) { ticking = true; requestAnimationFrame(tick); } }
+$("swStart").onclick = () => {
+  if (swRunning) { swAccum += performance.now() - swBase; swRunning = false; }
+  else { swBase = performance.now(); swRunning = true; ensureTick(); }
+};
+$("swLap").onclick = () => {
+  const now = swAccum + (swRunning ? performance.now() - swBase : 0);
+  if (now > 0) $("swLaps").textContent = "Lap " + (++lapCount) + "   " + fmtTime(now) +
+    ($("swLaps").textContent ? "\n" + $("swLaps").textContent : "");
+};
+$("swReset").onclick = () => { swRunning = false; swAccum = 0; lapCount = 0; $("swTxt").textContent = "00:00.0"; $("swLaps").textContent = ""; };
+[1, 5, 10, 30].forEach(m => {
+  const b = document.createElement("button");
+  b.className = "act"; b.textContent = m + " min";
+  b.onclick = () => { cdRunning = false; cdLeft = m * 60000; $("cdMin").value = m; $("cdSec").value = 0; $("cdTxt").textContent = fmtTime(cdLeft); };
+  $("cdPresets").appendChild(b);
+});
+$("cdStart").onclick = () => {
+  if (cdRunning) { cdLeft = Math.max(0, cdEnd - performance.now()); cdRunning = false; }
+  else {
+    if (cdLeft <= 0) cdLeft = ((parseFloat($("cdMin").value) || 0) * 60 + (parseFloat($("cdSec").value) || 0)) * 1000;
+    if (cdLeft > 0) { cdEnd = performance.now() + cdLeft; cdRunning = true; ensureTick(); }
+  }
+};
+$("cdReset").onclick = () => { cdRunning = false; cdLeft = 0; $("cdTxt").textContent = "00:00.0"; };
+</script>
+</body>
+</html>
