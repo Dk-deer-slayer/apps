@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="en-NZ">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Ham Listener NZ</title>
+<meta name="description" content="Listen to DMR, D-STAR, P25 and analog ham radio over the internet. NZ repeater directory included.">
+<meta name="theme-color" content="#12261a">
+<link rel="apple-touch-icon" href="../icons/ham.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Ham Listener">
+<style>
+:root{--bg:#12261a;--card:#f7f1de;--ink:#1d2b1f;--muted:#5c6b5e;--amber:#e8a020;--green:#1e4630;--cream:#f7f1de}
+*{box-sizing:border-box}body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--cream);padding-bottom:86px}
+header{padding:18px 16px 4px;max-width:680px;margin:0 auto}
+header a{color:var(--amber);text-decoration:none;font-weight:700;font-size:14px}
+h1{margin:8px 0 2px;font-size:28px}header p{margin:0;color:#cfe0cf;font-size:15px}
+nav{position:sticky;top:0;z-index:5;background:var(--bg);padding:12px 12px 8px;display:flex;gap:6px;overflow-x:auto;max-width:680px;margin:0 auto}
+nav button{flex:1;white-space:nowrap;border:1px solid #2f6b47;background:#1a3a28;color:var(--cream);font-weight:700;font-size:14px;padding:10px 8px;border-radius:999px;cursor:pointer}
+nav button.on{background:var(--amber);color:#231600;border-color:var(--amber)}
+main{max-width:680px;margin:0 auto;padding:6px 16px 20px}
+section.page{display:none}section.page.on{display:block}
+.card{background:var(--card);color:var(--ink);border-radius:16px;padding:14px 16px;margin:12px 0}
+.card h2{margin:0 0 4px;font-size:18px}.card p{margin:0;color:var(--muted);font-size:14px;line-height:1.45}
+.card .row{display:flex;justify-content:space-between;align-items:center;gap:12px}
+button.play{flex:none;border:0;background:var(--green);color:var(--cream);font-weight:800;font-size:15px;padding:12px 20px;border-radius:999px;cursor:pointer}
+button.play.playing{background:#b3261e}
+a.ext{color:var(--green);font-weight:700}
+.star{background:linear-gradient(135deg,#fff3d6,#f7f1de);border:2px solid var(--amber)}
+.star h2{color:#7a5200}
+.rep{padding:10px 2px;border-bottom:1px solid #e2d9bf}
+.rep:last-child{border-bottom:0}
+.rep b{font-size:15px}.rep .meta{color:var(--muted);font-size:13px;line-height:1.4}
+.badge{display:inline-block;background:#dcead9;color:var(--green);font-size:11px;font-weight:800;border-radius:6px;padding:1px 6px;margin-right:4px}
+.tg{display:inline-block;background:#1e4630;color:var(--cream);border:0;border-radius:999px;padding:5px 11px;font-size:13px;font-weight:700;margin:4px 4px 0 0;cursor:pointer}
+input,select{width:100%;padding:12px;border-radius:12px;border:1px solid #c9b98a;font-size:16px;background:#fff;color:var(--ink)}
+.filters{display:flex;gap:8px;margin:12px 0}.filters select{flex:1}
+#nowbar{position:fixed;left:0;right:0;bottom:0;z-index:6;background:#0b1a11;border-top:1px solid #2f6b47;padding:12px 16px calc(env(safe-area-inset-bottom) + 12px);display:none;align-items:center;gap:12px}
+#nowbar.on{display:flex}
+#nowbar .what{flex:1;min-width:0}#nowbar .what b{display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#nowbar .what span{color:#9db8a4;font-size:13px}
+#stopbtn{border:0;background:#b3261e;color:#fff;font-weight:800;padding:11px 18px;border-radius:999px;cursor:pointer}
+.note{color:#9db8a4;font-size:13px;line-height:1.5;margin:14px 2px}
+.addrow{display:flex;gap:8px}.addrow input{flex:1}.addrow button{flex:none;border:0;background:var(--amber);color:#231600;font-weight:800;padding:0 18px;border-radius:12px;cursor:pointer;font-size:15px}
+</style>
+</head>
+<body>
+<header>
+<a href="../">‹ Deer Slayers Apps</a>
+<h1>📻 Ham Listener NZ</h1>
+<p>Listen over the internet — no radio or licence needed. Tap Listen; silence usually just means nobody's talking right now.</p>
+</header>
+<nav id="tabs">
+<button data-page="dmr" class="on">DMR</button>
+<button data-page="dstar">D-STAR</button>
+<button data-page="p25">P25</button>
+<button data-page="analog">Analog</button>
+<button data-page="repeaters">Repeaters</button>
+</nav>
+<main>
+
+<section class="page on" id="page-dmr">
+<div id="dmr-cards"></div>
+<div class="card">
+<h2>Add your own talkgroup</h2>
+<p>Any BrandMeister TG number works. Some are quiet or private and may have no audio.</p>
+<div class="addrow" style="margin-top:10px">
+<input id="custom-tg" type="number" inputmode="numeric" placeholder="TG number, e.g. 3100">
+<button id="custom-add">Add</button>
+</div>
+<div id="custom-list"></div>
+</div>
+<p class="note">DMR audio comes from BrandMeister's public Hoseline. If your browser blocks the connection, use the <a class="ext" style="color:var(--amber)" href="https://hose.brandmeister.network/" target="_blank" rel="noopener">Hoseline web player</a> instead — same talkgroups.</p>
+</section>
+
+<section class="page" id="page-dstar">
+<div id="dstar-cards"></div>
+<div class="card star">
+<h2>★ Mt Climie, Upper Hutt — ZL2VH</h2>
+<p>Levi's local D-STAR repeaters. These are over-the-air repeaters, so there's no Listen button — nobody streams them publicly. When a local links one to a reflector, you'll hear them on REF030 C above.</p>
+<div id="climie"></div>
+<p style="margin-top:10px"><a class="ext" href="https://www.dstarusers.org/viewrepeater.php?system=ZL2VH" target="_blank" rel="noopener">ZL2VH last heard ↗</a> &nbsp;·&nbsp; <a class="ext" href="https://www.xlx299.nz/repeaters" target="_blank" rel="noopener">XLX299 NZ reflector ↗</a></p>
+</div>
+<p class="note">D-STAR reflector audio is streamed publicly by ON6UHF. If a stream won't start, try again in a moment — reflectors go quiet between overs.</p>
+</section>
+
+<section class="page" id="page-p25">
+<div id="p25-cards"></div>
+<p class="note">Amateur P25 is unencrypted and free to listen to. Police P25 is AES-256 encrypted — nobody can listen to that, whatever the movies say.</p>
+</section>
+
+<section class="page" id="page-analog">
+<div id="analog-cards"></div>
+<div class="card">
+<div class="row"><div>
+<h2>East Coast Reflector — US analog hub</h2>
+<p>Huge linked FM system across the US east coast. Their stream can't play inside this page (it's not HTTPS), so it opens their own player.</p>
+</div><a class="ext" href="https://eastcoastreflector.com/listen-live" target="_blank" rel="noopener">Open ↗</a></div>
+</div>
+<p class="note">No public stream of NZ FM repeaters exists — the National System is over-the-air only. In Upper Hutt, Mt Climie 147.300 FM is your local.</p>
+</section>
+
+<section class="page" id="page-repeaters">
+<input id="rep-search" type="search" placeholder="Search callsign, place or frequency…">
+<div class="filters">
+<select id="rep-country"><option value="NZ">New Zealand</option><option value="AU">Australia</option><option value="">NZ + AU</option></select>
+<select id="rep-mode"><option value="">All systems</option><option>Analog</option><option>DMR</option><option>D-STAR</option><option>P25</option><option>Fusion</option><option>NXDN</option></select>
+</div>
+<div class="card"><div id="rep-list"></div></div>
+<p class="note" id="rep-count"></p>
+<p class="note">Tap a TG chip on a DMR repeater to listen to that talkgroup. Directory from vhf.nz + RadioID.net, Dec 2026.</p>
+</section>
+
+</main>
+<div id="nowbar"><div class="what"><b id="now-name">—</b><span id="now-status">Connecting…</span></div><button id="stopbtn">Stop</button></div>
+<audio id="player" preload="none"></audio>
+<script src="repeaters.js"></script>
+<script>
+"use strict";
+var $=function(id){return document.getElementById(id);};
+var player=$("player"),current=null; // {id,name,kind}
+function setNow(name,status){
+  $("nowbar").classList.add("on");$("now-name").textContent=name;$("now-status").textContent=status;
+  document.querySelectorAll("button.play").forEach(function(b){
+    var on=current&&b.dataset.id===current.id;
+    b.textContent=on?"■ Stop":"▶ Listen";b.classList.toggle("playing",!!on);
+  });
+}
+function stopAll(){
+  try{player.pause();player.removeAttribute("src");player.load();}catch(e){}
+  hoselineStop();current=null;$("nowbar").classList.remove("on");setNow("—","");
+  $("nowbar").classList.remove("on");
+}
+$("stopbtn").addEventListener("click",stopAll);
+function playStream(id,name,url){
+  if(current&&current.id===id){stopAll();return;}
+  stopAll();current={id:id,name:name,kind:"stream"};
+  setNow(name,"Connecting…");
+  player.src=url;
+  var p=player.play();
+  if(p&&p.catch)p.catch(function(){if(current&&current.id===id)setNow(name,"Couldn't start — tap Listen again");});
+}
+player.addEventListener("playing",function(){if(current&&current.kind==="stream")setNow(current.name,"Playing — silence = nobody talking");});
+player.addEventListener("waiting",function(){if(current&&current.kind==="stream")setNow(current.name,"Buffering…");});
+player.addEventListener("error",function(){if(current&&current.kind==="stream")setNow(current.name,"Stream error — try again shortly");});
+
+var STREAMS={
+ dmr:[{tg:91,name:"TG 91 — Worldwide",blurb:"Busiest DMR talkgroup in the world, active around the clock."},
+      {tg:530,name:"TG 530 — New Zealand",blurb:"Kiwi hams around NZ. Busiest NZ daytime and evenings."},
+      {tg:95,name:"TG 95 — Australia & NZ",blurb:"Regional chat for VK and ZL."},
+      {tg:505,name:"TG 505 — Australia",blurb:"Australian national talkgroup."}],
+ dstar:[{id:"REF030C",name:"REF030 C — International",blurb:"One of the busiest D-STAR reflectors in the world — US, Australia, NZ and everywhere else.",url:"https://on6uhf.com/api/dstar-gateway?source=ref030c"},
+        {id:"DCS011B",name:"DCS011 B — Europe",blurb:"European reflector via Belgium. Often busy in NZ evenings.",url:"https://on6uhf.com/api/dstar-gateway?source=dcs011b"}],
+ p25:[{id:"RAGCHEW",name:"RagChew Hub — P25 + Fusion + DMR",blurb:"P25, a Fusion room and DMR bridged into one conversation. Easiest way to hear P25 and Fusion.",url:"https://ragchewhub.org/listen"}],
+ analog:[{id:"DODROPIN",name:"DoDropIn — worldwide analog hub",blurb:"FM repeaters and nodes worldwide bridged together, nets running most hours.",url:"https://dodropin.taild71578.ts.net/listen/stream.mp3"}]
+};
+function cardHTML(id,name,blurb){
+  return '<div class="card"><div class="row"><div><h2>'+name+'</h2><p>'+blurb+'</p></div>'+
+    '<button class="play" data-id="'+id+'">▶ Listen</button></div></div>';
+}
+function wireCards(el,items,handler){
+  el.innerHTML=items.map(function(s){return cardHTML(s.id||("TG"+s.tg),s.name,s.blurb);}).join("");
+  el.querySelectorAll("button.play").forEach(function(b,i){b.addEventListener("click",function(){handler(items[i]);});});
+}
+wireCards($("dmr-cards"),STREAMS.dmr,function(s){playTG(s.tg,s.name);});
+wireCards($("dstar-cards"),STREAMS.dstar,function(s){playStream(s.id,s.name,s.url);});
+wireCards($("p25-cards"),STREAMS.p25,function(s){playStream(s.id,s.name,s.url);});
+wireCards($("analog-cards"),STREAMS.analog,function(s){playStream(s.id,s.name,s.url);});
+
+/* ---- custom talkgroups ---- */
+var customs=[];
+try{customs=JSON.parse(localStorage.getItem("hamCustomTGs")||"[]");}catch(e){}
+function renderCustoms(){
+  $("custom-list").innerHTML=customs.map(function(tg,i){
+    return '<div class="rep"><div class="row" style="display:flex;justify-content:space-between;align-items:center"><b>TG '+tg+'</b><span>'+
+      '<button class="play" data-id="TG'+tg+'" data-tg="'+tg+'">▶ Listen</button> '+
+      '<button class="tg" data-del="'+i+'" style="background:#b3261e">✕</button></span></div></div>';
+  }).join("");
+  $("custom-list").querySelectorAll("[data-tg]").forEach(function(b){
+    b.addEventListener("click",function(){playTG(+b.dataset.tg,"TG "+b.dataset.tg);});
+  });
+  $("custom-list").querySelectorAll("[data-del]").forEach(function(b){
+    b.addEventListener("click",function(){customs.splice(+b.dataset.del,1);saveCustoms();});
+  });
+  if(current)setNow(current.name,$("now-status").textContent);
+}
+function saveCustoms(){localStorage.setItem("hamCustomTGs",JSON.stringify(customs));renderCustoms();}
+$("custom-add").addEventListener("click",function(){
+  var tg=parseInt($("custom-tg").value,10);
+  if(!tg||tg<1||tg>9999999){alert("Enter a TG number between 1 and 9999999.");return;}
+  if(customs.indexOf(tg)>=0){alert("TG "+tg+" is already in your list.");return;}
+  customs.push(tg);$("custom-tg").value="";saveCustoms();
+});
+renderCustoms();
+
+/* ---- BrandMeister Hoseline (DMR) ---- */
+var hoseWS=null,hoseCtx=null,hoseNext=0,hoseGen=0;
+var MULAW=new Float32Array(256);
+for(var mc=0;mc<256;mc++){var mv=(~mc)&0xFF;var mag=(((mv&0x0F)<<3)+0x84)<<((mv&0x70)>>4);var smp=mag-0x84;MULAW[mc]=((mv&0x80)?-smp:smp)/32768;}
+function msgpackRead(buf){
+  var pos=0,view=new DataView(buf),bytes=new Uint8Array(buf);
+  function str(n){var s=new TextDecoder().decode(bytes.subarray(pos,pos+n));pos+=n;return s;}
+  function bin(n){var b=bytes.slice(pos,pos+n);pos+=n;return b;}
+  function read(){
+    var b=bytes[pos++];
+    if(b<0x80)return b; if(b>=0xE0)return b-256;
+    if((b&0xE0)===0xA0)return str(b&0x1F);
+    if((b&0xF0)===0x90)return arr(b&0x0F);
+    if((b&0xF0)===0x80)return map(b&0x0F);
+    switch(b){
+      case 0xC0:return null;case 0xC2:return false;case 0xC3:return true;
+      case 0xC4:return bin(bytes[pos++]);
+      case 0xC5:{var n=view.getUint16(pos);pos+=2;return bin(n);}
+      case 0xC6:{var n2=view.getUint32(pos);pos+=4;return bin(n2);}
+      case 0xCA:{var f=view.getFloat32(pos);pos+=4;return f;}
+      case 0xCB:{var d=view.getFloat64(pos);pos+=8;return d;}
+      case 0xCC:return bytes[pos++];
+      case 0xCD:{var v=view.getUint16(pos);pos+=2;return v;}
+      case 0xCE:{var v2=view.getUint32(pos);pos+=4;return v2;}
+      case 0xCF:{var v3=Number(view.getBigUint64(pos));pos+=8;return v3;}
+      case 0xD0:{var v4=view.getInt8(pos);pos+=1;return v4;}
+      case 0xD1:{var v5=view.getInt16(pos);pos+=2;return v5;}
+      case 0xD2:{var v6=view.getInt32(pos);pos+=4;return v6;}
+      case 0xD3:{var v7=Number(view.getBigInt64(pos));pos+=8;return v7;}
+      case 0xD9:return str(bytes[pos++]);
+      case 0xDA:{var n3=view.getUint16(pos);pos+=2;return str(n3);}
+      case 0xDB:{var n4=view.getUint32(pos);pos+=4;return str(n4);}
+      case 0xDC:{var n5=view.getUint16(pos);pos+=2;return arr(n5);}
+      case 0xDD:{var n6=view.getUint32(pos);pos+=4;return arr(n6);}
+      case 0xDE:{var n7=view.getUint16(pos);pos+=2;return map(n7);}
+      case 0xDF:{var n8=view.getUint32(pos);pos+=4;return map(n8);}
+      default:throw new Error("bad msgpack "+b);
+    }
+  }
+  function arr(n){var a=[];for(var i=0;i<n;i++)a.push(read());return a;}
+  function map(n){var o={};for(var i=0;i<n;i++){var k=read();o[k]=read();}return o;}
+  return read();
+}
+function hoseAudio(mulaw){
+  if(!hoseCtx)return;
+  var buf=hoseCtx.createBuffer(1,mulaw.length,8000),ch=buf.getChannelData(0);
+  for(var i=0;i<mulaw.length;i++)ch[i]=MULAW[mulaw[i]];
+  var src=hoseCtx.createBufferSource();src.buffer=buf;src.connect(hoseCtx.destination);
+  var now=hoseCtx.currentTime;
+  if(hoseNext<now+0.08)hoseNext=now+0.35; /* small jitter buffer */
+  src.start(hoseNext);hoseNext+=buf.duration;
+}
+function hoselineStop(){
+  hoseGen++;
+  if(hoseWS){try{hoseWS.close();}catch(e){}hoseWS=null;}
+  if(hoseCtx){try{hoseCtx.close();}catch(e){}hoseCtx=null;}
+}
+function playTG(tg,name){
+  var id="TG"+tg;
+  if(current&&current.id===id){stopAll();return;}
+  stopAll();current={id:id,name:name,kind:"dmr"};
+  setNow(name,"Connecting to Hoseline…");
+  var gen=++hoseGen;
+  var AC=window.AudioContext||window.webkitAudioContext;
+  if(AC){hoseCtx=new AC();if(hoseCtx.resume)hoseCtx.resume();hoseNext=0;}
+  fetch("https://hose.brandmeister.network/").then(function(r){return r.text();}).then(function(page){
+    if(gen!==hoseGen)return;
+    var m=page.match(/new\s+\w+\("wss:\/\/hose\.brandmeister\.network\/spotter\/",(\w+)\)/);
+    if(!m)throw new Error("token");
+    var a=page.match(new RegExp("\\b"+m[1]+"=\"([^\"]+)\""));
+    if(!a)throw new Error("token");
+    var ws=new WebSocket("wss://hose.brandmeister.network/spotter/?token="+encodeURIComponent(a[1]),"spotter");
+    ws.binaryType="arraybuffer";hoseWS=ws;
+    ws.onopen=function(){
+      if(gen!==hoseGen)return;
+      var sub;
+      if(tg<128)sub=new Uint8Array([0x92,0x01,0x91,tg]);
+      else if(tg<256)sub=new Uint8Array([0x92,0x01,0x91,0xCC,tg]);
+      else if(tg<65536)sub=new Uint8Array([0x92,0x01,0x91,0xCD,tg>>8,tg&0xFF]);
+      else sub=new Uint8Array([0x92,0x01,0x91,0xCE,(tg>>>24)&0xFF,(tg>>>16)&0xFF,(tg>>>8)&0xFF,tg&0xFF]);
+      ws.send(sub);
+      setNow(name,"Playing — silence = nobody talking");
+    };
+    ws.onmessage=function(ev){
+      if(gen!==hoseGen||!(ev.data instanceof ArrayBuffer))return;
+      try{
+        var msg=msgpackRead(ev.data);
+        if(Array.isArray(msg)&&msg[0]===20&&msg[1]&&msg[1].length)hoseAudio(msg[1]);
+        else if(Array.isArray(msg)&&msg[0]===11)setNow(name,"Playing — call in progress");
+        else if(Array.isArray(msg)&&msg[0]===13)setNow(name,"Playing — silence = nobody talking");
+      }catch(e){}
+    };
+    ws.onerror=function(){if(gen===hoseGen)setNow(name,"Hoseline blocked here — use the web player link below");};
+    ws.onclose=function(){if(gen===hoseGen&&current&&current.id===id)setNow(name,"Connection closed — tap Listen to retry");};
+  }).catch(function(){
+    if(gen===hoseGen)setNow(name,"Browser blocked Hoseline — use the web player link below");
+  });
+}
+
+/* ---- Mt Climie + repeaters ---- */
+var REPS=window.REPEATERS||[];
+function esc(s){return String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;");}
+function repHTML(r){
+  var badges=r[4].split(",").map(function(m){return '<span class="badge">'+esc(m)+'</span>';}).join("");
+  var tgs="";
+  if(r[6])tgs=r[6].split(";").slice(0,6).map(function(t){
+    var p=t.split("|");if(!p[0])return "";
+    return '<button class="tg" data-tg="'+esc(p[0])+'">▶ TG '+esc(p[0])+(p[1]?" "+esc(p[1]):"")+(p[2]?" · TS"+esc(p[2]):"")+'</button>';
+  }).join("");
+  return '<div class="rep"><b>'+esc(r[1])+(r[0]?' · '+esc(r[0]):"")+'</b><div class="meta">'+esc(r[2])+'<br>'+esc(r[3])+'<br>'+badges+'</div>'+tgs+'</div>';
+}
+function wireTG(el){
+  el.querySelectorAll("[data-tg]").forEach(function(b){
+    b.addEventListener("click",function(){playTG(+b.dataset.tg,"TG "+b.dataset.tg);});
+  });
+}
+var climie=REPS.filter(function(r){return r[0]==="ZL2VH";})
+  .sort(function(a,b){return parseFloat(a[3])-parseFloat(b[3]);});
+$("climie").innerHTML=climie.map(repHTML).join("");
+function renderReps(){
+  var q=$("rep-search").value.trim().toLowerCase(),country=$("rep-country").value,mode=$("rep-mode").value;
+  var hits=REPS.filter(function(r){
+    if(country&&r[5]!==country)return false;
+    if(mode&&r[4].split(",").indexOf(mode)<0)return false;
+    if(q&&(r[0]+" "+r[1]+" "+r[2]+" "+r[3]).toLowerCase().indexOf(q)<0)return false;
+    return true;
+  });
+  $("rep-list").innerHTML=hits.slice(0,100).map(repHTML).join("")||'<p class="meta">No repeaters match.</p>';
+  wireTG($("rep-list"));
+  $("rep-count").textContent=hits.length+" repeaters"+(hits.length>100?" — showing first 100, search to narrow down":"");
+}
+["rep-search","rep-country","rep-mode"].forEach(function(id){
+  $(id).addEventListener("input",renderReps);$(id).addEventListener("change",renderReps);
+});
+renderReps();
+
+/* ---- tabs ---- */
+document.querySelectorAll("#tabs button").forEach(function(b){
+  b.addEventListener("click",function(){
+    document.querySelectorAll("#tabs button").forEach(function(x){x.classList.toggle("on",x===b);});
+    document.querySelectorAll("section.page").forEach(function(p){p.classList.toggle("on",p.id==="page-"+b.dataset.page);});
+    window.scrollTo(0,0);
+  });
+});
+</script>
+</body>
+</html>

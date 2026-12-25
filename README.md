@@ -1,6 +1,13 @@
 # Deer Slayers Apps
 
-Free Android apps by Levi. The easiest way in: install the
+Free apps by Levi, for Android and iPhone.
+
+**📱 iPhone / web:** https://dk-deer-slayer.github.io/apps/ — open it
+in Safari, tap Share → Add to Home Screen, and the apps live on your
+home screen like real apps. Flappy Kiwi and Ham Listener NZ run right
+in the browser; Apex Pest Solutions opens its web version.
+
+**🤖 Android:** the easiest way in is to install the
 **Deer Slayers Apps** store once and get everything (plus updates)
 from inside it — or download any app directly from the
 [Releases](../../releases) page. Open the APK on your phone and allow
@@ -10,7 +17,7 @@ from inside it — or download any app directly from the
 |---|---|---|
 | Deer Slayers Apps | Levi's mini app store — browse and install all the apps below, with automatic updates | [APK](https://github.com/Dk-deer-slayer/apps/releases/download/app-store-v1.1/DeerSlayersApps.apk) |
 | Apex Pest Solutions | Identify New Zealand pests from a photo. Works offline, free. | [APK](https://github.com/Dk-deer-slayer/apps/releases/download/apex-pest-solutions-v1.8/ApexPestSolutions.apk) |
-| Ham Listener NZ | Listen to DMR, D-STAR, P25 and analog ham radio over the internet, plus a NZ repeater directory. | [APK](https://github.com/Dk-deer-slayer/apps/releases/download/ham-listener-nz-v1.3/DStarListener.apk) |
+| Ham Listener NZ | Listen to DMR, D-STAR, P25 and analog ham radio over the internet, plus a NZ repeater directory. | [APK](https://github.com/Dk-deer-slayer/apps/releases/download/ham-listener-nz-v1.4.2/DStarListener.apk) |
 | Flappy Kiwi | A Flappy-style game starring a kiwi. | [APK](https://github.com/Dk-deer-slayer/apps/releases/download/flappy-kiwi-v1.0/FlappyKiwi.apk) |
 
 All apps are free, with no accounts and no ads.
