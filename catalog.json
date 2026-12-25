@@ -64,12 +64,12 @@
         "Free, no ads"
       ],
       "featured": false,
-      "versionName": "1.9.2",
-      "versionCode": 14,
-      "size": 698586,
-      "download": "https://github.com/Dk-deer-slayer/apps/releases/download/blackout-store-v1.9.2/BlackoutStore.apk",
+      "versionName": "1.9.3",
+      "versionCode": 15,
+      "size": 698650,
+      "download": "https://github.com/Dk-deer-slayer/apps/releases/download/blackout-store-v1.9.3/BlackoutStore.apk",
       "iconUrl": "https://raw.githubusercontent.com/Dk-deer-slayer/apps/main/icons/blackout.png",
-      "sha256": "c7b8ff2f91029bc44078e7d8bb359f66e702f9969094e35c8ab846100b429d70"
+      "sha256": "f6999e7b63697b7608d1210d11affe8693bc04890a748dab08f1f4c47b328dec"
     },
     {
       "id": "possum-whack",
