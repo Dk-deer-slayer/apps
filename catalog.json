@@ -394,6 +394,29 @@
       "iconUrl": "https://raw.githubusercontent.com/Dk-deer-slayer/apps/main/icons/bush-survival.png",
       "priceCoins": 600,
       "sha256": "875ee788fe45393cd645d2f2a054c94f8211d42432aa37db62607f5ee63b93fb"
+    },
+    {
+      "id": "blackout-ai",
+      "name": "Blackout AI",
+      "package": "nz.blackout.ai",
+      "category": "Tools",
+      "blurb": "Your own AI, trained by you — runs on your phone",
+      "description": "Your own AI assistant with its brain running 100% on your phone: no account, no API key, no cost, chats never leave the device. Download the brain once on Wi-Fi (Fast 547 MB or Smart 1.6 GB), then chat offline forever. Name it, set its attitude from chill to savage, teach it facts and exact answers, correct its replies, and export your training data. Small brain, big personality — your training makes it yours.",
+      "features": [
+        "On-device brain, works offline, no account or API key",
+        "Name it + attitude/humour/length personality sliders",
+        "Teach facts and Q&A answers, correct replies",
+        "Fast (547 MB) or Smart (1.6 GB) brain download",
+        "Export/import training data as JSONL",
+        "Multiple saved chats, streaming replies"
+      ],
+      "featured": true,
+      "versionName": "1.0",
+      "versionCode": 1,
+      "size": 13141663,
+      "download": "https://github.com/Dk-deer-slayer/apps/releases/download/blackout-ai-v1.0/BlackoutAI.apk",
+      "iconUrl": "https://raw.githubusercontent.com/Dk-deer-slayer/apps/main/icons/blackout-ai.png",
+      "sha256": "63f37e08d71f03464c0efbb44b71dd934b262edbcad602d5adbce20288c30fda"
     }
   ],
   "promoCodes": [
