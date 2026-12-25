@@ -335,22 +335,22 @@
    "name": "Bush Brawl: Fight Night",
    "package": "nz.bush.brawl",
    "category": "Games",
-   "blurb": "3D arena fighter — joystick, combos, unlockable fighters",
-   "description": "Original 3D arena fighting game. Free-roam the arena with the left joystick, orbit the camera, sidestep to dodge, chain punch-kick combos, launch and juggle, throw, and unleash special moves. 8 fighters (5 unlockable), 5 stages, Arcade ladder, Versus, Survival waves and Training. Best of three rounds, cartoon action, no gore.",
+   "blurb": "REAL 3D arena fighter — joystick, orbit camera, unlockable fighters",
+   "description": "Original REAL 3D arena fighting game (OpenGL). Free-roam the 3D arena with the left joystick, drag to orbit the camera, sidestep to dodge, chain combos, launch and juggle, throw, and unleash special moves. 8 fighters (5 unlockable), 5 stages, Arcade ladder, Versus, Survival waves and Training. Best of three rounds, cartoon action, no gore.",
    "features": [
-    "3D arena: joystick movement + camera orbit",
+    "Real 3D arena + 3D fighters (OpenGL)",
+    "Joystick movement + drag camera orbit",
     "8 fighters, 5 unlockable, 5 stages",
-    "Arcade, Versus, Survival and Training modes",
-    "Difficulty levels, outfits and titles to unlock"
+    "Arcade, Versus, Survival and Training modes"
    ],
    "featured": false,
-   "versionName": "1.1",
-   "versionCode": 2,
-   "size": 693612,
-   "download": "https://github.com/Dk-deer-slayer/apps/releases/download/bush-brawl-v1.1/BushBrawl.apk",
+   "versionName": "1.2",
+   "versionCode": 4,
+   "size": 689583,
+   "download": "https://github.com/Dk-deer-slayer/apps/releases/download/bush-brawl-v1.2/BushBrawl.apk",
    "iconUrl": "https://raw.githubusercontent.com/Dk-deer-slayer/apps/main/icons/bush-brawl.png",
    "priceCoins": 800,
-   "sha256": "3fde7af38f63fddf5fda7e45bf1210799824cfbb93d9ed075fdedec7a808699f"
+   "sha256": "0fbcc29ec4b2cecfdca107893ad4188a95906f75067574f4eee8f9b7327b4695"
   },
   {
    "id": "possum-patrol",
