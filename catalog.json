@@ -380,22 +380,22 @@
       "name": "Bush Survival",
       "package": "nz.bush.survival",
       "category": "Games",
-      "blurb": "REAL 3D bush survival — hunt, fish, craft guns, survive",
-      "description": "Real 3D (OpenGL) NZ bush survival on a bigger map with river and lake. Left joystick + orbit camera. Gather, chop, hunt deer/rabbits, fish, cook, build campfire/shelter/cabin, crafting tiers up to rifle, pistol and shotgun. Wild pigs and stoats attack you. Rain, storms, fog, wind and a full sun/day cycle drain warmth — follow quests and survive more days.",
+      "blurb": "REAL 3D bush survival revamp - garden, bees, watchtower, difficulty",
+      "description": "Real 3D (OpenGL) NZ bush survival revamp: gradient sky, rainbow, fireflies, birds, detailed terrain/water, shadows and night glow. Difficulty select, garden plot, bee box, watchtower, bandage, 20 quests, pinch zoom and camera smoothing. Hunt, fish, cook, build campfire/shelter/cabin, crafting tiers up to rifle, pistol and shotgun. Wild pigs and stoats telegraph then attack. Rain, storms, fog, wind and a full sun/day cycle.",
       "features": [
-        "Real 3D world + character (OpenGL)",
-        "Hunting, fishing, fist fights, guns",
-        "Crafting tiers + scrollable build tab",
-        "Quests, weather, day/night, outfits"
+        "Real 3D revamp: sky/rainbow/fireflies/terrain detail",
+        "Difficulty + garden/bee box/watchtower/bandage",
+        "20 quests, pinch zoom, tool row",
+        "Hunting, fishing, guns, weather, outfits"
       ],
       "featured": false,
-      "versionName": "1.2",
-      "versionCode": 3,
-      "size": 726386,
-      "download": "https://github.com/Dk-deer-slayer/apps/releases/download/bush-survival-v1.2/BushSurvival.apk",
+      "versionName": "1.3",
+      "versionCode": 4,
+      "size": 738674,
+      "download": "https://github.com/Dk-deer-slayer/apps/releases/download/bush-survival-v1.3/BushSurvival.apk",
       "iconUrl": "https://raw.githubusercontent.com/Dk-deer-slayer/apps/main/icons/bush-survival.png",
       "priceCoins": 600,
-      "sha256": "310f1ce3a65009daba572ca715909a6b25b6b4f7ea96e231880a5fdcc4e405e2"
+      "sha256": "eefd72d57333f642e426a5695dc243fafdc2fc0106144adea9d98fd294a3ee8a"
     },
     {
       "id": "blackout-ai",

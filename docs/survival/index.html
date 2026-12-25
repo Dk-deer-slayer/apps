@@ -49,7 +49,8 @@ var BUILD_ITEMS=[
  {id:"lantern",name:"Lantern Post",wood:4,stone:2,desc:"Permanent light"},
  {id:"collector",name:"Rain Collector",wood:6,stone:1,desc:"Collects rain"},
  {id:"spear",name:"Spear",wood:4,stone:2,desc:"Hunt animals"},
- {id:"rod",name:"Fishing Rod",wood:3,stone:0,desc:"Fish at ponds"}
+ {id:"rod",name:"Fishing Rod",wood:3,stone:0,desc:"Fish at ponds"},
+ {id:"bandage",name:"Bandage",wood:2,stone:0,desc:"Heal +40 now"}
 ];
 var OUTFITS=[
  {id:"classic",name:"Classic",req:0,jacket:"#d65420",jacketD:"#b8431a",cap:"#245c3c",pants:"#3e4a54",pack:"#2e6e4a",packTop:"#c49e54"},
@@ -140,7 +141,7 @@ function layout(){
     overMenu:{x:W/2-120*u,y:H*0.62+70*u,w:240*u,h:50*u},
     closeBuild:{x:W-52*u,y:96*u,r:22*u}
   };
-  var pw=Math.min(700*u,W-24*u),ph=52*u+4*70*u+12*u;
+  var pw=Math.min(700*u,W-24*u),ph=52*u+Math.ceil(BUILD_ITEMS.length/2)*70*u+12*u;
   var px=(W-pw)/2,py=Math.max(8*u,(H-ph)/2);
   btns.buildRows=[];
   for(var i=0;i<BUILD_ITEMS.length;i++){
@@ -448,6 +449,7 @@ function tryBuild(item){
     showToast("Stone axe crafted! Chopping is twice as fast.");}
   else if(item.id==="spear"){hasSpear=true;SFX.build();
     showToast("Spear crafted! Hold ACTION near a rabbit, deer or pig to hunt. Sprint (Shift) to catch them.");}
+  else if(item.id==="bandage"){meters.health=clamp(meters.health+40,0,100);SFX.build();showToast("Bandaged up! +40 health.");}
   else if(item.id==="rod"){hasRod=true;SFX.build();
     showToast("Fishing rod crafted! Hold ACTION at a pond edge to fish.");}
   vibrate(35);buildOpen=false;checkQuests();
@@ -1439,7 +1441,7 @@ function drawMenu(){
   drawMenuScene();
   // version badge
   ctx.fillStyle="rgba(8,26,16,.78)";rr(W-196*u,12*u,184*u,44*u,14*u);ctx.fill();
-  text("v1.2",W-104*u,26*u,16*u,"#ffd34d");
+  text("v1.3",W-104*u,26*u,16*u,"#ffd34d");
   text("Real 3D on Android",W-104*u,45*u,12.5*u,"rgba(255,255,255,.85)");
   shadowText("BUSH SURVIVAL",W/2,H*0.12,Math.min(64*u,W*0.085),"#fff3d6");
   text("Chop · Gather · Hunt · Fish · Build · Survive the NZ bush",
