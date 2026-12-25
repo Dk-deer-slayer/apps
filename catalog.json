@@ -63,18 +63,18 @@
         "Login profiles, favourites, wishlist and ratings on this device",
         "Store updates itself from inside the app",
         "Free, no ads",
-        "Play Protect-friendly installs via Android's installer"
+        "Installs open Android installer directly, with a Play Protect warning first"
       ],
       "featured": false,
-      "versionName": "1.9.7",
-      "versionCode": 20,
-      "size": 522372,
-      "download": "https://github.com/Dk-deer-slayer/apps/releases/download/blackout-store-v1.9.7/BlackoutStore.apk",
+      "versionName": "1.9.9",
+      "versionCode": 21,
+      "size": 534660,
+      "download": "https://github.com/Dk-deer-slayer/apps/releases/download/blackout-store-v1.9.9/BlackoutStore.apk",
       "iconUrl": "https://raw.githubusercontent.com/Dk-deer-slayer/apps/main/icons/blackout.png",
-      "sha256": "a002b60b0cd9d2572f61d1b52d32648b19d4cc7993568db85eefd68e9d13fe11",
-      "version": "1.9.8",
-      "sizeBytes": 526468,
-      "downloadUrl": "https://github.com/Dk-deer-slayer/apps/releases/download/blackout-store-v1.9.8/BlackoutStore.apk"
+      "sha256": "f84b84c83add9657d342eae537b32946276ebae42ef0f05909e32b3b5b060b11",
+      "version": "1.9.9",
+      "sizeBytes": 534660,
+      "downloadUrl": "https://github.com/Dk-deer-slayer/apps/releases/download/blackout-store-v1.9.9/BlackoutStore.apk"
     },
     {
       "id": "possum-whack",
