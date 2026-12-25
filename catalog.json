@@ -64,12 +64,12 @@
         "Free, no ads"
       ],
       "featured": false,
-      "versionName": "1.9.3",
-      "versionCode": 15,
+      "versionName": "1.9.4",
+      "versionCode": 16,
       "size": 698650,
-      "download": "https://github.com/Dk-deer-slayer/apps/releases/download/blackout-store-v1.9.3/BlackoutStore.apk",
+      "download": "https://github.com/Dk-deer-slayer/apps/releases/download/blackout-store-v1.9.4/BlackoutStore.apk",
       "iconUrl": "https://raw.githubusercontent.com/Dk-deer-slayer/apps/main/icons/blackout.png",
-      "sha256": "f6999e7b63697b7608d1210d11affe8693bc04890a748dab08f1f4c47b328dec"
+      "sha256": "8a765a7c70bda8e2d6f9f2bb37671be6fde8d500cf82de54b1e6ab3f95157054"
     },
     {
       "id": "possum-whack",
@@ -400,9 +400,10 @@
       "name": "Blackout AI",
       "package": "nz.blackout.ai",
       "category": "Tools",
-      "blurb": "Your own AI, trained by you — runs on your phone",
-      "description": "Your own AI assistant with its brain running 100% on your phone: no account, no API key, no cost, chats never leave the device. Download the brain once on Wi-Fi (Fast 547 MB or Smart 1.6 GB), then chat offline forever. Name it, set its attitude from chill to savage, teach it facts and exact answers, correct its replies, and export your training data. Small brain, big personality — your training makes it yours.",
+      "blurb": "Your own AI, trained by you — access code required",
+      "description": "Access code required — coins can't buy this one. Redeem a code in Profile > Rewards to unlock. Your own AI assistant with its brain running 100% on your phone: no account, no API key, no cost, chats never leave the device. Download the brain once on Wi-Fi (Fast 547 MB or Smart 1.6 GB), then chat offline forever. Name it, set its attitude from chill to savage, teach it facts and exact answers, correct its replies, and export your training data. Small brain, big personality — your training makes it yours.",
       "features": [
+        "Access code required (no coin purchase)",
         "On-device brain, works offline, no account or API key",
         "Name it + attitude/humour/length personality sliders",
         "Teach facts and Q&A answers, correct replies",
@@ -416,7 +417,8 @@
       "size": 13141663,
       "download": "https://github.com/Dk-deer-slayer/apps/releases/download/blackout-ai-v1.0/BlackoutAI.apk",
       "iconUrl": "https://raw.githubusercontent.com/Dk-deer-slayer/apps/main/icons/blackout-ai.png",
-      "sha256": "63f37e08d71f03464c0efbb44b71dd934b262edbcad602d5adbce20288c30fda"
+      "sha256": "63f37e08d71f03464c0efbb44b71dd934b262edbcad602d5adbce20288c30fda",
+      "codeOnly": true
     }
   ],
   "promoCodes": [
@@ -454,6 +456,11 @@
       "appId": "deer-range",
       "label": "Deer Target Range",
       "codeHash": "111420d12213cb941264d0e174cd198d3e24f2d89828e15cca57497938523f77"
+    },
+    {
+      "appId": "blackout-ai",
+      "label": "Blackout AI",
+      "codeHash": "16e24008200f9a9d5b5a07c17b43861382bb2c212ce68c1da0ce49c8d691bb7b"
     }
   ]
 }
