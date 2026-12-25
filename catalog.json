@@ -7,11 +7,11 @@
       "name": "Apex Pest Solutions",
       "package": "nz.apex.pestsolutions",
       "category": "Tools",
-      "blurb": "Identify NZ pests from a photo \u2014 free and offline",
-      "description": "Take or pick a photo of a pest anywhere in New Zealand and Apex Pest Solutions identifies it and tells you what to do about it. It recognises 69 NZ species \u2014 ants, spiders, cockroaches, wasps, rodents and more \u2014 with safety warnings for the dangerous ones. Everything runs on your phone: no account, no internet, no cost per photo.",
+      "blurb": "Identify NZ pests from a photo — free and offline",
+      "description": "Take or pick a photo of a pest anywhere in New Zealand and Apex Pest Solutions identifies it and tells you what to do about it. It recognises 69 NZ species — ants, spiders, cockroaches, wasps, rodents and more — with safety warnings for the dangerous ones. Everything runs on your phone: no account, no internet, no cost per photo.",
       "features": [
         "69 New Zealand pest species",
-        "Works fully offline \u2014 photos never leave your phone",
+        "Works fully offline — photos never leave your phone",
         "Danger ratings and what-to-do advice",
         "Free, no account, no ads"
       ],
@@ -27,19 +27,20 @@
       "name": "Ham Listener NZ",
       "package": "nz.dstar.listener",
       "category": "Radio",
-      "blurb": "Listen to ham radio \u2014 DMR, D-STAR, P25, analog",
-      "description": "Listen to amateur radio over the internet, no radio or licence needed. Tune into worldwide DMR talkgroups (including NZ), D-STAR reflectors, a P25/Fusion hub and analog FM systems, plus a directory of 212 New Zealand repeaters. Audio keeps playing with your screen locked.",
+      "blurb": "Listen to ham radio — DMR, D-STAR, P25, analog",
+      "description": "Listen to amateur radio over the internet, no radio or licence needed. Tune into worldwide DMR talkgroups (including NZ) or add your own talkgroup numbers, D-STAR reflectors, a P25/Fusion hub and analog FM systems, plus a directory of 256 NZ and 185 Australian repeaters with per-repeater talkgroup lists. Audio keeps playing with your screen locked.",
       "features": [
         "DMR, D-STAR, P25 and analog tabs",
-        "NZ talkgroup + worldwide channels",
-        "212 NZ repeaters with search and filters",
+        "Add your own DMR talkgroups",
+        "441 NZ + AU repeaters with search and filters",
+        "Per-repeater talkgroups you can edit",
         "Screen-off playback, receive-only"
       ],
       "featured": false,
-      "versionName": "1.3",
-      "versionCode": 4,
-      "size": 144856,
-      "download": "https://github.com/Dk-deer-slayer/apps/releases/download/ham-listener-nz-v1.3/DStarListener.apk",
+      "versionName": "1.4",
+      "versionCode": 5,
+      "size": 165336,
+      "download": "https://github.com/Dk-deer-slayer/apps/releases/download/ham-listener-nz-v1.4/DStarListener.apk",
       "iconUrl": "https://raw.githubusercontent.com/Dk-deer-slayer/apps/main/icons/ham.png"
     },
     {
@@ -47,7 +48,7 @@
       "name": "Flappy Kiwi",
       "package": "nz.flappy.kiwi",
       "category": "Games",
-      "blurb": "Flap the kiwi through the pipes \u2014 how far can you get?",
+      "blurb": "Flap the kiwi through the pipes — how far can you get?",
       "description": "The classic tap-to-flap game, Kiwi style. Guide the kiwi through the pipes, chase medals from bronze to platinum, and watch the sky change from day to dusk as your score climbs. Simple to learn, hard to put down.",
       "features": [
         "Animated kiwi and parallax scenery",
@@ -67,8 +68,8 @@
       "name": "Deer Slayers Apps",
       "package": "nz.apex.apps",
       "category": "Tools",
-      "blurb": "Levi's app store \u2014 get all his apps and updates in one place",
-      "description": "Deer Slayers Apps is Levi's own little app store. Browse his free apps, tap Install, and get updates automatically \u2014 the store checks GitHub for new apps and versions every time it opens, and works offline with the apps built into it.",
+      "blurb": "Levi's app store — get all his apps and updates in one place",
+      "description": "Deer Slayers Apps is Levi's own little app store. Browse his free apps, tap Install, and get updates automatically — the store checks GitHub for new apps and versions every time it opens, and works offline with the apps built into it.",
       "features": [
         "All of Levi's apps in one place",
         "Automatic update checks via GitHub",
