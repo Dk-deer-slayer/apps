@@ -73,15 +73,17 @@
    "description": "Deer Slayers Apps is Levi's own little app store. Browse his free apps, tap Install, and get updates automatically — the store checks GitHub for new apps and versions every time it opens, and works offline with the apps built into it.",
    "features": [
     "All of Levi's apps in one place",
-    "Automatic update checks via GitHub",
+    "Store updates itself from inside the app",
+    "Clean light design",
+    "Owner can hide or remove apps",
     "Works offline with built-in apps",
     "Free, no account, no ads"
    ],
    "featured": false,
-   "versionName": "1.1",
-   "versionCode": 2,
-   "size": 57702297,
-   "download": "https://github.com/Dk-deer-slayer/apps/releases/download/app-store-v1.1/DeerSlayersApps.apk",
+   "versionName": "1.2",
+   "versionCode": 3,
+   "size": 57923686,
+   "download": "https://github.com/Dk-deer-slayer/apps/releases/download/app-store-v1.2/DeerSlayersApps.apk",
    "iconUrl": "https://raw.githubusercontent.com/Dk-deer-slayer/apps/main/icons/deer-slayers.png"
   },
   {
