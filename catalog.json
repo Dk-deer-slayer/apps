@@ -448,14 +448,14 @@
         "Closed-app notifications, battery-light"
       ],
       "featured": true,
-      "versionName": "1.13",
-      "versionCode": 14,
-      "size": 10069677,
-      "download": "https://github.com/Dk-deer-slayer/apps/releases/download/blackout-messenger-v1.13/BlackoutMessenger.apk",
+      "versionName": "1.14",
+      "versionCode": 15,
+      "size": 10352702,
+      "download": "https://github.com/Dk-deer-slayer/apps/releases/download/blackout-messenger-v1.14/BlackoutMessenger.apk",
       "iconUrl": "https://raw.githubusercontent.com/Dk-deer-slayer/apps/main/icons/blackout-messenger.png",
-      "sha256": "1a31bb702f5e554f22dda10871c11de9c07035387906123c896f5d7552b2ea31",
-      "version": "1.13",
-      "downloadUrl": "https://github.com/Dk-deer-slayer/apps/releases/download/blackout-messenger-v1.13/BlackoutMessenger.apk"
+      "sha256": "7f5fa67afee64653b62f1643f6736233399f0fbc6cc4da7506cebcf9624f953d",
+      "version": "1.14",
+      "downloadUrl": "https://github.com/Dk-deer-slayer/apps/releases/download/blackout-messenger-v1.14/BlackoutMessenger.apk"
     }
   ],
   "promoCodes": [
