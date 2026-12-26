@@ -477,14 +477,14 @@
         "Unique username + password account, login/logout, delete account"
       ],
       "featured": true,
-      "versionName": "1.5",
-      "version": "1.5",
-      "versionCode": 6,
-      "size": 689584,
-      "download": "https://github.com/Dk-deer-slayer/apps/releases/download/blackout-clips-v1.5/BlackoutClips.apk",
-      "downloadUrl": "https://github.com/Dk-deer-slayer/apps/releases/download/blackout-clips-v1.5/BlackoutClips.apk",
+      "versionName": "1.5.1",
+      "version": "1.5.1",
+      "versionCode": 7,
+      "size": 693680,
+      "download": "https://github.com/Dk-deer-slayer/apps/releases/download/blackout-clips-v1.5.1/BlackoutClips.apk",
+      "downloadUrl": "https://github.com/Dk-deer-slayer/apps/releases/download/blackout-clips-v1.5.1/BlackoutClips.apk",
       "iconUrl": "https://raw.githubusercontent.com/Dk-deer-slayer/apps/main/icons/blackout-clips.png",
-      "sha256": "07e8f3554556be2a44751e759448c4209eb82fbb0c2d9bf4995c1ecd8510df3e"
+      "sha256": "32326e52b665985e21091cdce3ed3897664dc02af49ad1ae6999a0007657a0b7"
     }
   ],
   "promoCodes": [
