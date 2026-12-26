@@ -72,15 +72,15 @@
         "Installs open Android installer directly, with a Play Protect warning first"
       ],
       "featured": false,
-      "versionName": "1.9.12",
-      "versionCode": 24,
-      "size": 518414,
-      "download": "https://github.com/Dk-deer-slayer/apps/releases/download/blackout-store-v1.9.12/BlackoutStore.apk",
+      "versionName": "1.9.13",
+      "versionCode": 25,
+      "size": 518478,
+      "download": "https://github.com/Dk-deer-slayer/apps/releases/download/blackout-store-v1.9.13/BlackoutStore.apk",
       "iconUrl": "https://raw.githubusercontent.com/Dk-deer-slayer/apps/main/icons/blackout.png",
-      "sha256": "39d9e834dd57f9ae332c6b97f77c0d66f50c88bf707adf65cc78ee28ed9aa5bf",
-      "version": "1.9.12",
-      "sizeBytes": 518414,
-      "downloadUrl": "https://github.com/Dk-deer-slayer/apps/releases/download/blackout-store-v1.9.12/BlackoutStore.apk"
+      "sha256": "bda6b19511767a47b57ba4d7a758b5dee870913a57b32687ef04ef42fe262281",
+      "version": "1.9.13",
+      "sizeBytes": 518478,
+      "downloadUrl": "https://github.com/Dk-deer-slayer/apps/releases/download/blackout-store-v1.9.13/BlackoutStore.apk"
     },
     {
       "id": "possum-whack",
