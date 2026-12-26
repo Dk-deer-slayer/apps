@@ -423,13 +423,16 @@
         "Data stored outside app in Files-visible folder"
       ],
       "featured": true,
-      "versionName": "1.7.7",
-      "versionCode": 21,
-      "size": 14313623,
-      "download": "https://github.com/Dk-deer-slayer/apps/releases/download/blackout-ai-v1.7.7/BlackoutAI.apk",
+      "versionName": "1.7.8",
+      "versionCode": 22,
+      "size": 14309527,
+      "download": "https://github.com/Dk-deer-slayer/apps/releases/download/blackout-ai-v1.7.8/BlackoutAI.apk",
       "iconUrl": "https://raw.githubusercontent.com/Dk-deer-slayer/apps/main/icons/blackout-ai.png",
-      "sha256": "383e5eda84035c864c93393bb8063ea9c750cff877c5c9960996825b9639ab18",
-      "codeOnly": true
+      "sha256": "b0ed9f80f8644e17383599a9d167c254c04957e14a694cdf10f8cc6d88cd950b",
+      "codeOnly": true,
+      "version": "1.7.8",
+      "sizeBytes": 14309527,
+      "downloadUrl": "https://github.com/Dk-deer-slayer/apps/releases/download/blackout-ai-v1.7.8/BlackoutAI.apk"
     },
     {
       "id": "blackout-messenger",
@@ -448,14 +451,15 @@
         "Closed-app notifications, battery-light"
       ],
       "featured": true,
-      "versionName": "1.14",
-      "versionCode": 15,
-      "size": 10352702,
-      "download": "https://github.com/Dk-deer-slayer/apps/releases/download/blackout-messenger-v1.14/BlackoutMessenger.apk",
+      "versionName": "1.15",
+      "versionCode": 16,
+      "size": 10352772,
+      "download": "https://github.com/Dk-deer-slayer/apps/releases/download/blackout-messenger-v1.15/BlackoutMessenger.apk",
       "iconUrl": "https://raw.githubusercontent.com/Dk-deer-slayer/apps/main/icons/blackout-messenger.png",
-      "sha256": "7f5fa67afee64653b62f1643f6736233399f0fbc6cc4da7506cebcf9624f953d",
-      "version": "1.14",
-      "downloadUrl": "https://github.com/Dk-deer-slayer/apps/releases/download/blackout-messenger-v1.14/BlackoutMessenger.apk"
+      "sha256": "8d452e2b371e6eb0f10014336f7a8814067d0eab70c241f8ce1bb96f1e073a90",
+      "version": "1.15",
+      "downloadUrl": "https://github.com/Dk-deer-slayer/apps/releases/download/blackout-messenger-v1.15/BlackoutMessenger.apk",
+      "sizeBytes": 10352772
     },
     {
       "id": "blackout-clips",
@@ -477,14 +481,15 @@
         "Unique username + password account, login/logout, delete account"
       ],
       "featured": true,
-      "versionName": "1.7",
-      "version": "1.7",
-      "versionCode": 9,
-      "size": 701872,
-      "download": "https://github.com/Dk-deer-slayer/apps/releases/download/blackout-clips-v1.7/BlackoutClips.apk",
-      "downloadUrl": "https://github.com/Dk-deer-slayer/apps/releases/download/blackout-clips-v1.7/BlackoutClips.apk",
+      "versionName": "1.8",
+      "version": "1.8",
+      "versionCode": 10,
+      "size": 648624,
+      "download": "https://github.com/Dk-deer-slayer/apps/releases/download/blackout-clips-v1.8/BlackoutClips.apk",
+      "downloadUrl": "https://github.com/Dk-deer-slayer/apps/releases/download/blackout-clips-v1.8/BlackoutClips.apk",
       "iconUrl": "https://raw.githubusercontent.com/Dk-deer-slayer/apps/main/icons/blackout-clips.png",
-      "sha256": "7f946329a229cb9675690ffcae74f5bfbcd374aba7fb4d5cb6a2ec0871246aba"
+      "sha256": "981cc3b608c2136455b24252c41f41b20cd6c6b35cc77949e374a7c1c0a5517a",
+      "sizeBytes": 648624
     }
   ],
   "promoCodes": [
