@@ -436,27 +436,27 @@
    "name": "Blackout Messenger",
    "package": "nz.blackout.messenger",
    "category": "Social",
-   "blurb": "Encrypted messaging, stories, photos + call ringing — free server, friend codes",
-   "description": "Blackout-style messenger, polished mockup layout (compact B logo header, slim red search pill, rounded chat cards, single bottom navigation) with a real free server behind it. Add friends by friend code (username + public key) and chats, photos, stories and call ringing are end-to-end encrypted (ECDH + AES-GCM) — the public server only sees scrambled ciphertext, no signup and no passwords stored. Accounts/profiles, friends, stories row + viewer, photo sharing + gallery, calls tab with recent calls, search, notifications and settings. Demo contacts included so you can try the layout; real friends need each other's codes. Call audio/video via WebRTC is coming in an update — ringing/accept/decline is real now.",
+   "blurb": "Encrypted messaging, stickers, GIFs, voice, stories + call ringing — free server, friend codes",
+   "description": "Blackout-style messenger with a smooth flat-row layout, initial avatars, floating pill navigation and dark bottom sheets, with a real free server behind it. Add friends by friend code (username + public key) and chats, photos, stories, animated Blackout stickers, GIFs, voice messages and call ringing are end-to-end encrypted (ECDH + AES-GCM) — the public server only sees scrambled ciphertext, no signup and no passwords stored. Accounts/profiles, friends, stories, photo sharing, calls tab, search, notifications and settings. Demo contacts included; real friends need each other's codes. Call audio/video via WebRTC is coming in an update — ringing/accept/decline is real now.",
    "features": [
-    "Polish v1.2 — compact header, slim search, tighter chat rows",
+    "Smooth v1.3 — flat rows, floating pill nav, dark sheets, no emoji icons",
+    "Animated Blackout sticker pack + send GIFs from gallery",
+    "Hold-mic voice messages with waveform (encrypted)",
     "Real cross-phone messaging via free public server",
     "End-to-end encrypted chats/photos/stories (ECDH + AES-GCM)",
     "Friend codes with public key + safety code in chat",
     "Accounts/profiles, switch accounts",
     "Stories: post photo/text, viewer with progress",
     "Photos in chat + shared gallery",
-    "Calls: real ring/accept/decline, recent calls (audio coming)",
-    "Presence (online/offline), search, notifications",
-    "Black/red Blackout theme"
+    "Calls: real ring/accept/decline, recent calls (audio coming)"
    ],
    "featured": true,
-   "versionName": "1.2",
-   "versionCode": 3,
-   "size": 578995,
-   "download": "https://github.com/Dk-deer-slayer/apps/releases/download/blackout-messenger-v1.2/BlackoutMessenger.apk",
+   "versionName": "1.3",
+   "versionCode": 4,
+   "size": 591283,
+   "download": "https://github.com/Dk-deer-slayer/apps/releases/download/blackout-messenger-v1.3/BlackoutMessenger.apk",
    "iconUrl": "https://raw.githubusercontent.com/Dk-deer-slayer/apps/main/icons/blackout-messenger.png",
-   "sha256": "a0756f003e8721dda18705168b5c43ac882dbc3ccbe1aa5421f0638560efe9d5"
+   "sha256": "32a2a7ffcc6d71256d7520790cbbe24849c13b9ab9b6d22e29aa9dfaa90b9a3e"
   }
  ],
  "promoCodes": [
