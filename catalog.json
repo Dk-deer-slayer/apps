@@ -504,15 +504,15 @@
         "Closed-app notifications, battery-light"
       ],
       "featured": true,
-      "versionName": "1.19",
-      "versionCode": 20,
-      "size": 10365060,
-      "download": "https://github.com/Dk-deer-slayer/apps/releases/download/blackout-messenger-v1.19/BlackoutMessenger.apk",
+      "versionName": "1.20",
+      "versionCode": 21,
+      "size": 10369156,
+      "download": "https://github.com/Dk-deer-slayer/apps/releases/download/blackout-messenger-v1.20/BlackoutMessenger.apk",
       "iconUrl": "https://raw.githubusercontent.com/Dk-deer-slayer/apps/main/icons/blackout-messenger.png",
-      "sha256": "43a0574c3bbd95a706260362e53832545bf1dadf94e6cc3eb5f0f34f4c1e2f21",
-      "version": "1.19",
-      "downloadUrl": "https://github.com/Dk-deer-slayer/apps/releases/download/blackout-messenger-v1.19/BlackoutMessenger.apk",
-      "sizeBytes": 10365060
+      "sha256": "5f3e61eb5ccbca4c0c5f19146f9d25cab8c0daddd4a1124a886f48d1719dabec",
+      "version": "1.20",
+      "downloadUrl": "https://github.com/Dk-deer-slayer/apps/releases/download/blackout-messenger-v1.20/BlackoutMessenger.apk",
+      "sizeBytes": 10369156
     },
     {
       "id": "blackout-clips",
