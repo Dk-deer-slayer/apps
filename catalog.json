@@ -440,7 +440,7 @@
       "package": "nz.blackout.messenger",
       "category": "Social",
       "blurb": "Encrypted messaging + real voice/video calls — free server, friend codes",
-      "description": "Encrypted messenger: friend codes, E2E chats/photos/stories/location, stickers, voice messages, real WebRTC voice+video calls, electric-guitar ringtone, custom message sounds, app colour themes, incoming-call popup, closed-app notifications (battery-light), custom profiles. v1.13: shorter loud guitar notification beat, cleaner encrypted banner.",
+      "description": "Encrypted messenger: friend codes, E2E chats/photos/stories/location, stickers, voice messages, real WebRTC voice+video calls, electric-guitar ringtone, custom message sounds, app colour themes, incoming-call popup, closed-app notifications (battery-light), custom profiles. v1.16: Edit profile Save button fixed.",
       "features": [
         "End-to-end encrypted chats, photos, stories",
         "Real WebRTC voice + video calls",
@@ -451,15 +451,15 @@
         "Closed-app notifications, battery-light"
       ],
       "featured": true,
-      "versionName": "1.15",
-      "versionCode": 16,
-      "size": 10352772,
-      "download": "https://github.com/Dk-deer-slayer/apps/releases/download/blackout-messenger-v1.15/BlackoutMessenger.apk",
+      "versionName": "1.16",
+      "versionCode": 17,
+      "size": 10356868,
+      "download": "https://github.com/Dk-deer-slayer/apps/releases/download/blackout-messenger-v1.16/BlackoutMessenger.apk",
       "iconUrl": "https://raw.githubusercontent.com/Dk-deer-slayer/apps/main/icons/blackout-messenger.png",
-      "sha256": "8d452e2b371e6eb0f10014336f7a8814067d0eab70c241f8ce1bb96f1e073a90",
-      "version": "1.15",
-      "downloadUrl": "https://github.com/Dk-deer-slayer/apps/releases/download/blackout-messenger-v1.15/BlackoutMessenger.apk",
-      "sizeBytes": 10352772
+      "sha256": "4b35c4d962031642c3fcfbee819df92b2a76ec62a7d0095f5da1a4d37a3643ea",
+      "version": "1.16",
+      "downloadUrl": "https://github.com/Dk-deer-slayer/apps/releases/download/blackout-messenger-v1.16/BlackoutMessenger.apk",
+      "sizeBytes": 10356868
     },
     {
       "id": "blackout-clips",
