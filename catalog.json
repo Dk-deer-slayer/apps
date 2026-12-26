@@ -456,6 +456,34 @@
       "sha256": "7f5fa67afee64653b62f1643f6736233399f0fbc6cc4da7506cebcf9624f953d",
       "version": "1.14",
       "downloadUrl": "https://github.com/Dk-deer-slayer/apps/releases/download/blackout-messenger-v1.14/BlackoutMessenger.apk"
+    },
+    {
+      "id": "blackout-clips",
+      "name": "Blackout Clips",
+      "package": "nz.blackout.clips",
+      "category": "Social",
+      "blurb": "Short clips, stories + video-only lives with your mates — free server, friend codes",
+      "description": "Blackout Clips is a short-clip app for you and your mates: swipe a full-screen For You feed, post clips from your camera or gallery, add built-in beats, stories, follows, comments and video-only lives. No signup and no password — pick a username and share your BC1 friend code. It runs on a free public server, so clips reach mates while their app is open, shared clips are capped at 3 MB (bigger ones stay on your phone, labelled LOCAL ONLY), and lives are video-only at a few frames per second. Public posts can be received by anyone using the app at the time; friends-only posts go only to your friends.",
+      "features": [
+        "Full-screen swipe feed: For You, Trending, Following, Categories",
+        "Record or pick clips, captions, hashtags, categories",
+        "Built-in synthesized beats + Original Audio",
+        "Stories, follows, friends with BC1 friend codes",
+        "Likes, comments, shares and notifications synced live",
+        "Video-only lives with viewer comments",
+        "Profiles with photo, bio, counts and clip grid",
+        "Explore search, trending and categories",
+        "Free, no ads, no signup — honest limits in About"
+      ],
+      "featured": true,
+      "versionName": "1.0",
+      "version": "1.0",
+      "versionCode": 1,
+      "size": 656748,
+      "download": "https://github.com/Dk-deer-slayer/apps/releases/download/blackout-clips-v1.0/BlackoutClips.apk",
+      "downloadUrl": "https://github.com/Dk-deer-slayer/apps/releases/download/blackout-clips-v1.0/BlackoutClips.apk",
+      "iconUrl": "https://raw.githubusercontent.com/Dk-deer-slayer/apps/main/icons/blackout-clips.png",
+      "sha256": "7719b47c6ec84ce7867f6688e508410d4e83e06ca1adefa511d2a342f0911321"
     }
   ],
   "promoCodes": [
