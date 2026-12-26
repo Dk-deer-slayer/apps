@@ -463,7 +463,7 @@
       "package": "nz.blackout.clips",
       "category": "Social",
       "blurb": "Short clips, stories + video-only lives with your mates — free server, friend codes",
-      "description": "Blackout Clips is a short-clip app for you and your mates: swipe a full-screen For You feed, record camera-first with tap/hold, flip, timer and sounds, or pick from your gallery. Stories, follows, comments and video-only lives. v1.6: Profile blank-screen fix, dedicated Search page from the feed search icon (Explore is browse-only), slimmed Friends page. v1.5: camera-first Create, bigger profile picture with settings gear top-right, grouped settings (private profile, default audience Public/Friends only, who can comment/add you, approve followers, who can see followers/following/liked videos/friends, notification toggles, theme colours, data saver, account info, delete account), My clips | Liked profile tabs, full-screen notifications inbox, search from the feed icon. Accounts have a unique username and a password stored only on your phone; display names can match other people. Share your BC1 friend code to add mates. Free public server: clips reach mates while their app is open, shared clips capped at 3 MB (bigger stay on your phone, LOCAL ONLY), lives video-only at a few frames per second.",
+      "description": "Blackout Clips is a short-clip app for you and your mates: swipe a full-screen For You feed, record camera-first with tap/hold, flip, timer and sounds, or pick from your gallery. Stories, follows, comments and video-only lives. v1.7: tap pause fixed (single tap pauses immediately, double-tap likes), camera preview orientation fixed, record/upload controls anchored bottom with Story/Clip/Live modes visible. v1.6: Profile blank-screen fix, dedicated Search page from the feed search icon (Explore is browse-only), slimmed Friends page. v1.5: camera-first Create, bigger profile picture with settings gear top-right, grouped settings (private profile, default audience Public/Friends only, who can comment/add you, approve followers, who can see followers/following/liked videos/friends, notification toggles, theme colours, data saver, account info, delete account), My clips | Liked profile tabs, full-screen notifications inbox, search from the feed icon. Accounts have a unique username and a password stored only on your phone; display names can match other people. Share your BC1 friend code to add mates. Free public server: clips reach mates while their app is open, shared clips capped at 3 MB (bigger stay on your phone, LOCAL ONLY), lives video-only at a few frames per second.",
       "features": [
         "Camera-first Create: tap/hold record, flip, timer, sounds, Story/Clip/Live",
         "Full-screen swipe feed: For You, Following, Categories",
@@ -477,14 +477,14 @@
         "Unique username + password account, login/logout, delete account"
       ],
       "featured": true,
-      "versionName": "1.6",
-      "version": "1.6",
-      "versionCode": 8,
-      "size": 697776,
-      "download": "https://github.com/Dk-deer-slayer/apps/releases/download/blackout-clips-v1.6/BlackoutClips.apk",
-      "downloadUrl": "https://github.com/Dk-deer-slayer/apps/releases/download/blackout-clips-v1.6/BlackoutClips.apk",
+      "versionName": "1.7",
+      "version": "1.7",
+      "versionCode": 9,
+      "size": 701872,
+      "download": "https://github.com/Dk-deer-slayer/apps/releases/download/blackout-clips-v1.7/BlackoutClips.apk",
+      "downloadUrl": "https://github.com/Dk-deer-slayer/apps/releases/download/blackout-clips-v1.7/BlackoutClips.apk",
       "iconUrl": "https://raw.githubusercontent.com/Dk-deer-slayer/apps/main/icons/blackout-clips.png",
-      "sha256": "458d19dc323e6380b3e74c7cae6b0de719cb0166ad39ac6f164f0fe6e7941468"
+      "sha256": "7f946329a229cb9675690ffcae74f5bfbcd374aba7fb4d5cb6a2ec0871246aba"
     }
   ],
   "promoCodes": [
