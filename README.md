@@ -12,13 +12,13 @@
 - **Blackout Messenger** — end-to-end encrypted chats, photos, stories, voice/video calls. Friend codes, no phone number.
 - **Blackout Clips** — reels, stories, following, lives, likes, sounds. Friends-only/private options.
 - **Bush Brawl / Bush Survival** — REAL 3D, joystick + orbit camera.
-- **Ham Listener NZ** — DMR/D-STAR/P25/analog streams + 441 repeaters. No licence needed to listen.
+- **Ham Listener DMR** — DMR talkgroups + worldwide talkgroup/repeater search. No licence needed to listen.
 
 ## All apps
 
 | App | What it does | Version | Download |
 |---|---|---|---|
-| Ham Listener NZ | Listen to ham radio — DMR, D-STAR, P25, analog | 1.4.2 | [APK](https://github.com/Dk-deer-slayer/apps/releases/download/ham-listener-nz-v1.4.2/DStarListener.apk) |
+| Ham Listener DMR | Listen to DMR talkgroups — worldwide search | 1.0 | [APK](https://github.com/Dk-deer-slayer/apps/releases/download/ham-listener-dmr-v1.0/HamListenerDMR.apk) |
 | Flappy Kiwi | Flap the kiwi through the pipes — how far can you get? | 1.2 | [APK](https://github.com/Dk-deer-slayer/apps/releases/download/flappy-kiwi-v1.2/FlappyKiwi.apk) |
 | Blackout Store | Free apps & games with daily rewards, coins and profiles | 1.9.12 | [APK](https://github.com/Dk-deer-slayer/apps/releases/download/blackout-store-v1.9.12/BlackoutStore.apk) |
 | Possum Whack | Whack the possums, spare the kiwi — 60 seconds! | 1.1 | [APK](https://github.com/Dk-deer-slayer/apps/releases/download/possum-whack-v1.1/PossumWhack.apk) |
