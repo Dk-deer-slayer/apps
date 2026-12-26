@@ -437,7 +437,7 @@
       "package": "nz.blackout.messenger",
       "category": "Social",
       "blurb": "Encrypted messaging + real voice/video calls — free server, friend codes",
-      "description": "Encrypted messenger: friend codes, E2E chats/photos/stories/location, stickers, voice messages, real WebRTC voice+video calls, incoming-call popup, closed-app notifications (battery-light), custom ringtone, custom profiles, themes. v1.8: demo contacts removed.",
+      "description": "Encrypted messenger: friend codes, E2E chats/photos/stories/location, stickers, voice messages, real WebRTC voice+video calls, incoming-call popup, closed-app notifications (battery-light), custom ringtone, custom profiles, themes. v1.9: call relay (TURN) fix + allocation diagnostics.",
       "features": [
         "End-to-end encrypted chats, photos, stories",
         "Real WebRTC voice + video calls",
@@ -449,12 +449,13 @@
       ],
       "featured": true,
       "versionName": "1.8",
-      "versionCode": 9,
-      "size": 10045101,
+      "versionCode": 10,
+      "size": 10049197,
       "download": "https://github.com/Dk-deer-slayer/apps/releases/download/blackout-messenger-v1.8/BlackoutMessenger.apk",
       "iconUrl": "https://raw.githubusercontent.com/Dk-deer-slayer/apps/main/icons/blackout-messenger.png",
-      "sha256": "25685833c2b76e4019fde807581a5d6ecbf153fcd559624f81b3ad5acab16248",
-      "version": "1.8"
+      "sha256": "9a2cc15f37c5c3561d912b78b28d5557c8c851934ad58d2e03ed507a59500b6e",
+      "version": "1.9",
+      "downloadUrl": "https://github.com/Dk-deer-slayer/apps/releases/download/blackout-messenger-v1.9/BlackoutMessenger.apk"
     }
   ],
   "promoCodes": [
