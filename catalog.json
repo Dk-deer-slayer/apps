@@ -437,7 +437,7 @@
       "package": "nz.blackout.messenger",
       "category": "Social",
       "blurb": "Encrypted messaging + real voice/video calls \u2014 free server, friend codes",
-      "description": "Encrypted messenger: friend codes, E2E chats/photos/stories, stickers, voice messages, real WebRTC voice+video calls, custom ringtone, themes.",
+      "description": "Encrypted messenger: friend codes, E2E chats/photos/stories/location, stickers, voice messages, real WebRTC voice+video calls, custom ringtone, custom profiles, themes.",
       "features": [
         "End-to-end encrypted chats, photos, stories",
         "Real WebRTC voice + video calls",
@@ -447,13 +447,13 @@
         "Animated stickers + GIFs + voice messages"
       ],
       "featured": true,
-      "versionName": "1.4",
-      "versionCode": 5,
-      "size": 10024553,
-      "download": "https://github.com/Dk-deer-slayer/apps/releases/download/blackout-messenger-v1.4/BlackoutMessenger.apk",
+      "versionName": "1.5",
+      "versionCode": 6,
+      "size": 10028649,
+      "download": "https://github.com/Dk-deer-slayer/apps/releases/download/blackout-messenger-v1.5/BlackoutMessenger.apk",
       "iconUrl": "https://raw.githubusercontent.com/Dk-deer-slayer/apps/main/icons/blackout-messenger.png",
-      "sha256": "d0ebc5059b23594c038f32e136a4ffca1195413e132d1ebf6ef3b095458bfa2d",
-      "version": "1.4"
+      "sha256": "a9a56891d35b651513902bc9c81831a74bdcf37664cddd8a7247de25103d48d7",
+      "version": "1.5"
     }
   ],
   "promoCodes": [
