@@ -55,7 +55,6 @@
       "blurb": "Free apps & games with daily rewards, coins and profiles",
       "description": "Blackout Store is a free app store. Create a profile on this device to earn coins from daily login rewards, a daily spin, installs, ratings and favourites. Spend coins to unlock premium games, avatar frames and profile titles. Share the store with a link or QR code. Browse apps and games, tap Install, and get updates automatically — the store checks for new apps and versions every time it opens; apps download from the online catalog, so installing needs a connection.",
       "features": [
-        "Swipeable in-app preview galleries on every app page",
         "Daily login rewards with streaks and a daily spin wheel",
         "Coins for installing, rating and favouriting apps",
         "Coin-priced premium games, avatar frames and titles",
@@ -74,7 +73,7 @@
       "iconUrl": "https://raw.githubusercontent.com/Dk-deer-slayer/apps/main/icons/blackout.png",
       "sha256": "9c982a3f37e794eb94afafb2e5f7812e859735f3ebf0ddba585e8f32e1058bbb",
       "version": "1.9.11",
-      "sizeBytes": 534660,
+      "sizeBytes": 514249,
       "downloadUrl": "https://github.com/Dk-deer-slayer/apps/releases/download/blackout-store-v1.9.11/BlackoutStore.apk"
     },
     {
