@@ -23,7 +23,10 @@
       "size": 165336,
       "download": "https://github.com/Dk-deer-slayer/apps/releases/download/ham-listener-nz-v1.4.2/DStarListener.apk",
       "iconUrl": "https://raw.githubusercontent.com/Dk-deer-slayer/apps/main/icons/ham.png",
-      "sha256": "2c3a579b7d8115b6e4dc33deaad789a1e91d9f643cf45cfad53ef66502db5a74"
+      "sha256": "2c3a579b7d8115b6e4dc33deaad789a1e91d9f643cf45cfad53ef66502db5a74",
+      "version": "1.4.2",
+      "downloadUrl": "https://github.com/Dk-deer-slayer/apps/releases/download/ham-listener-nz-v1.4.2/DStarListener.apk",
+      "sizeBytes": 165336
     },
     {
       "id": "flappy-kiwi",
@@ -45,7 +48,10 @@
       "size": 570799,
       "download": "https://github.com/Dk-deer-slayer/apps/releases/download/flappy-kiwi-v1.2/FlappyKiwi.apk",
       "iconUrl": "https://raw.githubusercontent.com/Dk-deer-slayer/apps/main/icons/flappy.png",
-      "sha256": "b5a8d0678f0659e704c84ea3f4ea50e2174b30509c75bf5ced49577b37a297f2"
+      "sha256": "b5a8d0678f0659e704c84ea3f4ea50e2174b30509c75bf5ced49577b37a297f2",
+      "version": "1.2",
+      "downloadUrl": "https://github.com/Dk-deer-slayer/apps/releases/download/flappy-kiwi-v1.2/FlappyKiwi.apk",
+      "sizeBytes": 570799
     },
     {
       "id": "blackout-store",
@@ -96,7 +102,10 @@
       "size": 214233,
       "download": "https://github.com/Dk-deer-slayer/apps/releases/download/possum-whack-v1.1/PossumWhack.apk",
       "iconUrl": "https://raw.githubusercontent.com/Dk-deer-slayer/apps/main/icons/possum-whack.png",
-      "sha256": "77cebeea3e44e7bca863cbe9ce736e0468722f4d52dfe008e4d8495fa1285f95"
+      "sha256": "77cebeea3e44e7bca863cbe9ce736e0468722f4d52dfe008e4d8495fa1285f95",
+      "version": "1.1",
+      "downloadUrl": "https://github.com/Dk-deer-slayer/apps/releases/download/possum-whack-v1.1/PossumWhack.apk",
+      "sizeBytes": 214233
     },
     {
       "id": "kiwi-runner",
@@ -118,7 +127,10 @@
       "size": 160989,
       "download": "https://github.com/Dk-deer-slayer/apps/releases/download/kiwi-runner-v1.1/KiwiRunner.apk",
       "iconUrl": "https://raw.githubusercontent.com/Dk-deer-slayer/apps/main/icons/kiwi-runner.png",
-      "sha256": "5fbe2b4fc6feff6dd9dd7e6c6468197d0a9b8661a8d49672c6328a7bbd6d1847"
+      "sha256": "5fbe2b4fc6feff6dd9dd7e6c6468197d0a9b8661a8d49672c6328a7bbd6d1847",
+      "version": "1.1",
+      "downloadUrl": "https://github.com/Dk-deer-slayer/apps/releases/download/kiwi-runner-v1.1/KiwiRunner.apk",
+      "sizeBytes": 160989
     },
     {
       "id": "kiwi-snake",
@@ -139,7 +151,10 @@
       "size": 173271,
       "download": "https://github.com/Dk-deer-slayer/apps/releases/download/kiwi-snake-v1.0/KiwiSnake.apk",
       "iconUrl": "https://raw.githubusercontent.com/Dk-deer-slayer/apps/main/icons/kiwi-snake.png",
-      "sha256": "f8624f979398c768f2543a53c1baa91f161e2f366f54281c2d9ce9ac1b12319e"
+      "sha256": "f8624f979398c768f2543a53c1baa91f161e2f366f54281c2d9ce9ac1b12319e",
+      "version": "1.0",
+      "downloadUrl": "https://github.com/Dk-deer-slayer/apps/releases/download/kiwi-snake-v1.0/KiwiSnake.apk",
+      "sizeBytes": 173271
     },
     {
       "id": "bush-memory",
@@ -160,7 +175,10 @@
       "size": 165085,
       "download": "https://github.com/Dk-deer-slayer/apps/releases/download/bush-memory-v1.0/BushMemory.apk",
       "iconUrl": "https://raw.githubusercontent.com/Dk-deer-slayer/apps/main/icons/bush-memory.png",
-      "sha256": "e27460b6755ab99e2e35395ac406610dc5bfa5ec9db87ac1b2943ea4765f5c30"
+      "sha256": "e27460b6755ab99e2e35395ac406610dc5bfa5ec9db87ac1b2943ea4765f5c30",
+      "version": "1.0",
+      "downloadUrl": "https://github.com/Dk-deer-slayer/apps/releases/download/bush-memory-v1.0/BushMemory.apk",
+      "sizeBytes": 165085
     },
     {
       "id": "deer-dash",
@@ -181,7 +199,10 @@
       "size": 160989,
       "download": "https://github.com/Dk-deer-slayer/apps/releases/download/deer-dash-v1.0/DeerDash.apk",
       "iconUrl": "https://raw.githubusercontent.com/Dk-deer-slayer/apps/main/icons/deer-dash.png",
-      "sha256": "df264a4f75ab9cb118b3516a3e0532da257d0326fbfe6e6a482db29400638a2a"
+      "sha256": "df264a4f75ab9cb118b3516a3e0532da257d0326fbfe6e6a482db29400638a2a",
+      "version": "1.0",
+      "downloadUrl": "https://github.com/Dk-deer-slayer/apps/releases/download/deer-dash-v1.0/DeerDash.apk",
+      "sizeBytes": 160989
     },
     {
       "id": "deer-hunting",
@@ -203,7 +224,10 @@
       "size": 177630,
       "download": "https://github.com/Dk-deer-slayer/apps/releases/download/deer-hunting-v1.0/DeerSlayerHunting.apk",
       "iconUrl": "https://raw.githubusercontent.com/Dk-deer-slayer/apps/main/icons/deer-hunting.png",
-      "sha256": "4a04295a5ecf7d8cd3c71b30d5e005576b694ad53e12e4cbcaf22e3125ba9614"
+      "sha256": "4a04295a5ecf7d8cd3c71b30d5e005576b694ad53e12e4cbcaf22e3125ba9614",
+      "version": "1.0",
+      "downloadUrl": "https://github.com/Dk-deer-slayer/apps/releases/download/deer-hunting-v1.0/DeerSlayerHunting.apk",
+      "sizeBytes": 177630
     },
     {
       "id": "nz-fishing",
@@ -224,7 +248,10 @@
       "size": 181724,
       "download": "https://github.com/Dk-deer-slayer/apps/releases/download/nz-fishing-v1.0/NZFishing.apk",
       "iconUrl": "https://raw.githubusercontent.com/Dk-deer-slayer/apps/main/icons/nz-fishing.png",
-      "sha256": "6a9fd275d83bda9225ce4444eae3050fd80a80416ea06d079a39850f6dc0e147"
+      "sha256": "6a9fd275d83bda9225ce4444eae3050fd80a80416ea06d079a39850f6dc0e147",
+      "version": "1.0",
+      "downloadUrl": "https://github.com/Dk-deer-slayer/apps/releases/download/nz-fishing-v1.0/NZFishing.apk",
+      "sizeBytes": 181724
     },
     {
       "id": "toolbox-nz",
@@ -245,7 +272,10 @@
       "size": 112092,
       "download": "https://github.com/Dk-deer-slayer/apps/releases/download/toolbox-nz-v1.0/ToolboxNZ.apk",
       "iconUrl": "https://raw.githubusercontent.com/Dk-deer-slayer/apps/main/icons/toolbox-nz.png",
-      "sha256": "45fbc6a69d4be9d26dc7796125ddd9e815f6aa28e2ab67b79a9a360fe86b4b6c"
+      "sha256": "45fbc6a69d4be9d26dc7796125ddd9e815f6aa28e2ab67b79a9a360fe86b4b6c",
+      "version": "1.0",
+      "downloadUrl": "https://github.com/Dk-deer-slayer/apps/releases/download/toolbox-nz-v1.0/ToolboxNZ.apk",
+      "sizeBytes": 112092
     },
     {
       "id": "bush-defence",
@@ -267,7 +297,10 @@
       "download": "https://github.com/Dk-deer-slayer/apps/releases/download/bush-defence-v1.0/BushDefence.apk",
       "iconUrl": "https://raw.githubusercontent.com/Dk-deer-slayer/apps/main/icons/bush-defence.png",
       "priceCoins": 500,
-      "sha256": "9df4f691638c84bb6782631dd0dd0c594adad7f6ac9410ae2a00a8d75ee05b32"
+      "sha256": "9df4f691638c84bb6782631dd0dd0c594adad7f6ac9410ae2a00a8d75ee05b32",
+      "version": "1.0",
+      "downloadUrl": "https://github.com/Dk-deer-slayer/apps/releases/download/bush-defence-v1.0/BushDefence.apk",
+      "sizeBytes": 152797
     },
     {
       "id": "trout-fishing",
@@ -289,7 +322,10 @@
       "download": "https://github.com/Dk-deer-slayer/apps/releases/download/trout-fishing-v1.0/TroutFishing.apk",
       "iconUrl": "https://raw.githubusercontent.com/Dk-deer-slayer/apps/main/icons/trout-fishing.png",
       "priceCoins": 300,
-      "sha256": "369af1d3091cbc988ddab883f2a3007de5d802cbddf24647b2711388115d0697"
+      "sha256": "369af1d3091cbc988ddab883f2a3007de5d802cbddf24647b2711388115d0697",
+      "version": "1.0",
+      "downloadUrl": "https://github.com/Dk-deer-slayer/apps/releases/download/trout-fishing-v1.0/TroutFishing.apk",
+      "sizeBytes": 160983
     },
     {
       "id": "deer-range",
@@ -311,7 +347,10 @@
       "download": "https://github.com/Dk-deer-slayer/apps/releases/download/deer-range-v1.0/DeerTargetRange.apk",
       "iconUrl": "https://raw.githubusercontent.com/Dk-deer-slayer/apps/main/icons/deer-range.png",
       "priceCoins": 300,
-      "sha256": "411f58c1479f72fac6b69b710c7cab46003776dedcbb7cbe058ca6d92885b9de"
+      "sha256": "411f58c1479f72fac6b69b710c7cab46003776dedcbb7cbe058ca6d92885b9de",
+      "version": "1.0",
+      "downloadUrl": "https://github.com/Dk-deer-slayer/apps/releases/download/deer-range-v1.0/DeerTargetRange.apk",
+      "sizeBytes": 193757
     },
     {
       "id": "kiwi-bricks",
@@ -332,7 +371,10 @@
       "size": 144601,
       "download": "https://github.com/Dk-deer-slayer/apps/releases/download/kiwi-bricks-v1.0/KiwiBrickBreaker.apk",
       "iconUrl": "https://raw.githubusercontent.com/Dk-deer-slayer/apps/main/icons/kiwi-bricks.png",
-      "sha256": "083d3b593b5f14764739d3b0ccd39c973d6b3e2c59b0cfe56aef7047f8fcb95b"
+      "sha256": "083d3b593b5f14764739d3b0ccd39c973d6b3e2c59b0cfe56aef7047f8fcb95b",
+      "version": "1.0",
+      "downloadUrl": "https://github.com/Dk-deer-slayer/apps/releases/download/kiwi-bricks-v1.0/KiwiBrickBreaker.apk",
+      "sizeBytes": 144601
     },
     {
       "id": "bush-brawl",
@@ -354,7 +396,10 @@
       "download": "https://github.com/Dk-deer-slayer/apps/releases/download/bush-brawl-v1.2/BushBrawl.apk",
       "iconUrl": "https://raw.githubusercontent.com/Dk-deer-slayer/apps/main/icons/bush-brawl.png",
       "priceCoins": 800,
-      "sha256": "0fbcc29ec4b2cecfdca107893ad4188a95906f75067574f4eee8f9b7327b4695"
+      "sha256": "0fbcc29ec4b2cecfdca107893ad4188a95906f75067574f4eee8f9b7327b4695",
+      "version": "1.2",
+      "downloadUrl": "https://github.com/Dk-deer-slayer/apps/releases/download/bush-brawl-v1.2/BushBrawl.apk",
+      "sizeBytes": 689583
     },
     {
       "id": "possum-patrol",
@@ -376,7 +421,10 @@
       "download": "https://github.com/Dk-deer-slayer/apps/releases/download/possum-patrol-v1.0/PossumPatrol.apk",
       "iconUrl": "https://raw.githubusercontent.com/Dk-deer-slayer/apps/main/icons/possum-patrol.png",
       "priceCoins": 500,
-      "sha256": "4850045587f56813b9a0d8a1dea95d6bd3e49ba8b3536399d3d7cfa5150b1afe"
+      "sha256": "4850045587f56813b9a0d8a1dea95d6bd3e49ba8b3536399d3d7cfa5150b1afe",
+      "version": "1.0",
+      "downloadUrl": "https://github.com/Dk-deer-slayer/apps/releases/download/possum-patrol-v1.0/PossumPatrol.apk",
+      "sizeBytes": 238809
     },
     {
       "id": "bush-survival",
@@ -398,7 +446,10 @@
       "download": "https://github.com/Dk-deer-slayer/apps/releases/download/bush-survival-v1.3/BushSurvival.apk",
       "iconUrl": "https://raw.githubusercontent.com/Dk-deer-slayer/apps/main/icons/bush-survival.png",
       "priceCoins": 600,
-      "sha256": "eefd72d57333f642e426a5695dc243fafdc2fc0106144adea9d98fd294a3ee8a"
+      "sha256": "eefd72d57333f642e426a5695dc243fafdc2fc0106144adea9d98fd294a3ee8a",
+      "version": "1.3",
+      "downloadUrl": "https://github.com/Dk-deer-slayer/apps/releases/download/bush-survival-v1.3/BushSurvival.apk",
+      "sizeBytes": 738674
     },
     {
       "id": "blackout-ai",
