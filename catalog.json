@@ -72,15 +72,15 @@
     "Installs open Android installer directly, with a Play Protect warning first"
    ],
    "featured": false,
-   "versionName": "1.9.16",
-   "versionCode": 28,
-   "size": 522574,
-   "download": "https://github.com/Dk-deer-slayer/apps/releases/download/blackout-store-v1.9.16/BlackoutStore.apk",
+   "versionName": "1.9.17",
+   "versionCode": 29,
+   "size": 522644,
+   "download": "https://github.com/Dk-deer-slayer/apps/releases/download/blackout-store-v1.9.17/BlackoutStore.apk",
    "iconUrl": "https://raw.githubusercontent.com/Dk-deer-slayer/apps/main/icons/blackout.png",
-   "sha256": "8134d0f6b601ef7392ee67c50c6420928e5271be80544a51050124839dd0b34d",
-   "version": "1.9.16",
-   "sizeBytes": 522574,
-   "downloadUrl": "https://github.com/Dk-deer-slayer/apps/releases/download/blackout-store-v1.9.16/BlackoutStore.apk"
+   "sha256": "04ba9356fbcecc6cbd609d2a191f771e5bd802d4707205367927c0307cc04161",
+   "version": "1.9.17",
+   "sizeBytes": 522644,
+   "downloadUrl": "https://github.com/Dk-deer-slayer/apps/releases/download/blackout-store-v1.9.17/BlackoutStore.apk"
   },
   {
    "id": "possum-whack",
@@ -742,6 +742,78 @@
    "iconUrl": "https://raw.githubusercontent.com/Dk-deer-slayer/apps/main/icons/blackout-calendar.png",
    "sha256": "7d6770351b934f797498b1d133443c11a812df3e91d5badf0fdadafd0c091843",
    "sizeBytes": 603506
+  },
+  {
+   "id": "blackout-gallery",
+   "name": "Blackout Gallery",
+   "package": "nz.blackout.gallery",
+   "category": "Tools",
+   "blurb": "Photos + videos \u2014 albums, favourites, search",
+   "description": "Blackout Gallery: photo and video grid, albums, favourites, search by name or date, full-screen viewer with pinch zoom, video playback, share and trash/delete. No internet, no account.",
+   "features": [
+    "Photo + video grid",
+    "Albums + favourites",
+    "Search + sort",
+    "Viewer + share"
+   ],
+   "featured": true,
+   "versionName": "1.0",
+   "version": "1.0",
+   "versionCode": 1,
+   "size": 615792,
+   "download": "https://github.com/Dk-deer-slayer/apps/releases/download/blackout-gallery-v1.0/BlackoutGallery.apk",
+   "downloadUrl": "https://github.com/Dk-deer-slayer/apps/releases/download/blackout-gallery-v1.0/BlackoutGallery.apk",
+   "iconUrl": "https://raw.githubusercontent.com/Dk-deer-slayer/apps/main/icons/blackout-gallery.png",
+   "sha256": "e75c521d484dfc5928582eed45087fca07ca9c4481c92212f39e5131c7d5357e",
+   "sizeBytes": 615792
+  },
+  {
+   "id": "blackout-clock",
+   "name": "Blackout Clock",
+   "package": "nz.blackout.clock",
+   "category": "Tools",
+   "blurb": "World clock, alarms, stopwatch, timer",
+   "description": "Blackout Clock: world clock with NZ towns, alarms with repeat days and snooze, stopwatch with laps, countdown timer. Works offline, no account.",
+   "features": [
+    "World clock",
+    "Alarms + snooze",
+    "Stopwatch laps",
+    "Timer"
+   ],
+   "featured": true,
+   "versionName": "1.0",
+   "version": "1.0",
+   "versionCode": 1,
+   "size": 669036,
+   "download": "https://github.com/Dk-deer-slayer/apps/releases/download/blackout-clock-v1.0/BlackoutClock.apk",
+   "downloadUrl": "https://github.com/Dk-deer-slayer/apps/releases/download/blackout-clock-v1.0/BlackoutClock.apk",
+   "iconUrl": "https://raw.githubusercontent.com/Dk-deer-slayer/apps/main/icons/blackout-clock.png",
+   "sha256": "cd732821a2b9f4dd59ad3e5a2b2761db117705e8a9718317e11b0733293d6266",
+   "sizeBytes": 669036
+  },
+  {
+   "id": "blackout-notes",
+   "name": "Blackout Notes",
+   "package": "nz.blackout.notes",
+   "category": "Tools",
+   "blurb": "Notes + checklists \u2014 pin, colours, reminders",
+   "description": "Blackout Notes: fast local notes and checklists with autosave, pin, colour labels, search, archive, reminders and txt export. No internet, no account.",
+   "features": [
+    "Notes + checklists",
+    "Pin + colours",
+    "Search + archive",
+    "Reminders + export"
+   ],
+   "featured": true,
+   "versionName": "1.0",
+   "version": "1.0",
+   "versionCode": 1,
+   "size": 599404,
+   "download": "https://github.com/Dk-deer-slayer/apps/releases/download/blackout-notes-v1.0/BlackoutNotes.apk",
+   "downloadUrl": "https://github.com/Dk-deer-slayer/apps/releases/download/blackout-notes-v1.0/BlackoutNotes.apk",
+   "iconUrl": "https://raw.githubusercontent.com/Dk-deer-slayer/apps/main/icons/blackout-notes.png",
+   "sha256": "3bbfb4ca6ec2460de1b17e7fe9298c1c080244d6c9f940a5311ac29b50d5df57",
+   "sizeBytes": 599404
   }
  ],
  "promoCodes": [
