@@ -7,7 +7,7 @@
       "name": "Ham Listener DMR",
       "package": "nz.hamlistener.dmr",
       "category": "Radio",
-      "blurb": "Listen to DMR talkgroups \u2014 worldwide search",
+      "blurb": "Listen to DMR talkgroups — worldwide search",
       "description": "Listen to amateur DMR over the internet, no radio or licence needed to listen. Search worldwide talkgroups and repeaters, browse D-STAR reflectors and a non-police P25 book, and check a DMR ID against RadioID. Receive-only: the PTT button only plays your voice back on this phone and never transmits or keys a reflector.",
       "features": [
         "DMR talkgroup listening",
@@ -34,8 +34,8 @@
       "name": "Flappy Kiwi",
       "package": "nz.flappy.kiwi",
       "category": "Games",
-      "blurb": "Flap the kiwi through the pipes \u2014 how far can you get?",
-      "description": "The classic tap-to-flap game, Kiwi style. Guide the kiwi through the pipes, chase medals from bronze to platinum, and watch the sky change from day to dusk as your score climbs. v1.2 skins update: 9 kiwi skins to unlock \u2014 Thug Life, Golden, Ninja, Pirate, Rainbow, Robo, Santa and Midnight \u2014 each with its own trail and pipe theme.",
+      "blurb": "Flap the kiwi through the pipes — how far can you get?",
+      "description": "The classic tap-to-flap game, Kiwi style. Guide the kiwi through the pipes, chase medals from bronze to platinum, and watch the sky change from day to dusk as your score climbs. v1.2 skins update: 9 kiwi skins to unlock — Thug Life, Golden, Ninja, Pirate, Rainbow, Robo, Santa and Midnight — each with its own trail and pipe theme.",
       "features": [
         "9 unlockable kiwi skins (Thug Life shades + gold chain!)",
         "Per-skin trail effects and pipe themes",
@@ -61,7 +61,7 @@
       "package": "nz.apex.apps",
       "category": "Tools",
       "blurb": "Free apps & games with daily rewards, coins and profiles",
-      "description": "Blackout Store is a free app store. Create a profile on this device to earn coins from daily login rewards, a daily spin, installs, ratings and favourites. Spend coins to unlock premium games, avatar frames and profile titles. Share the store with a link or QR code. Browse apps and games, tap Install, and get updates automatically \u2014 the store checks for new apps and versions every time it opens; apps download from the online catalog, so installing needs a connection.",
+      "description": "Blackout Store is a free app store. Create a profile on this device to earn coins from daily login rewards, a daily spin, installs, ratings and favourites. Spend coins to unlock premium games, avatar frames and profile titles. Share the store with a link or QR code. Browse apps and games, tap Install, and get updates automatically — the store checks for new apps and versions every time it opens; apps download from the online catalog, so installing needs a connection.",
       "features": [
         "Daily login rewards with streaks and a daily spin wheel",
         "Coins for installing, rating and favouriting apps",
@@ -90,8 +90,8 @@
       "name": "Possum Whack",
       "package": "nz.possum.whack",
       "category": "Games",
-      "blurb": "Whack the possums, spare the kiwi \u2014 60 seconds!",
-      "description": "Possums are popping out of tree stumps all over the NZ bush at night. Whack as many as you can in 60 seconds, chain combos for big multipliers, grab the golden possum for bonus points \u2014 but whatever you do, don't whack the kiwi!",
+      "blurb": "Whack the possums, spare the kiwi — 60 seconds!",
+      "description": "Possums are popping out of tree stumps all over the NZ bush at night. Whack as many as you can in 60 seconds, chain combos for big multipliers, grab the golden possum for bonus points — but whatever you do, don't whack the kiwi!",
       "features": [
         "60-second rounds, fast and getting faster",
         "Combo multiplier up to x5",
@@ -116,7 +116,7 @@
       "name": "Kiwi Runner",
       "package": "nz.kiwi.runner",
       "category": "Games",
-      "blurb": "Run the kiwi through the bush \u2014 jump, duck, collect worms",
+      "blurb": "Run the kiwi through the bush — jump, duck, collect worms",
       "description": "An endless runner through the NZ bush at dusk. Tap to jump logs, rocks and puddles, double-tap for a double jump, duck under low branches, and collect worms and berries as the speed keeps climbing. How far can your kiwi get?",
       "features": [
         "Jump, double-jump and duck",
@@ -142,7 +142,7 @@
       "name": "Kiwi Snake",
       "package": "nz.kiwi.snake",
       "category": "Games",
-      "blurb": "Snake in the NZ bush \u2014 eat worms, chase berries",
+      "blurb": "Snake in the NZ bush — eat worms, chase berries",
       "description": "The classic snake game, Kiwi style. Steer the kiwi-headed snake through the bush at night, eat wiggling worms to grow, grab timed berries for bonus points, and do not hit the walls or yourself. Speed ramps up the more you eat.",
       "features": [
         "Swipe steering + optional D-pad",
@@ -160,14 +160,14 @@
       "version": "1.0",
       "downloadUrl": "https://github.com/Dk-deer-slayer/apps/releases/download/kiwi-snake-v1.0/KiwiSnake.apk",
       "sizeBytes": 173271,
-      "whatsNew": "First release: kiwi snake \u2014 eat worms and berries, swipe or D-pad controls."
+      "whatsNew": "First release: kiwi snake — eat worms and berries, swipe or D-pad controls."
     },
     {
       "id": "bush-memory",
       "name": "Bush Memory Match",
       "package": "nz.bush.memory",
       "category": "Games",
-      "blurb": "Match pairs of NZ animals \u2014 kiwi, tui, kea and more",
+      "blurb": "Match pairs of NZ animals — kiwi, tui, kea and more",
       "description": "Flip the fern cards and match pairs of NZ animals: kiwi, tui, possum, deer, weta, morepork, kea and takahe. Three levels from a gentle bush walk to deep bush, with star ratings and best times to beat.",
       "features": [
         "3 levels, up to 10 pairs",
@@ -192,7 +192,7 @@
       "name": "Deer Dash",
       "package": "nz.deer.dash",
       "category": "Games",
-      "blurb": "3-lane deer runner \u2014 dodge trees, collect apples",
+      "blurb": "3-lane deer runner — dodge trees, collect apples",
       "description": "Dash down a bush track at dawn in this 3-lane runner. Swipe to change lanes, jump rocks and logs, duck low branches, and collect apples as the speed keeps climbing. How far can the deer get?",
       "features": [
         "3 lanes, jump and duck",
@@ -210,7 +210,7 @@
       "version": "1.0",
       "downloadUrl": "https://github.com/Dk-deer-slayer/apps/releases/download/deer-dash-v1.0/DeerDash.apk",
       "sizeBytes": 160989,
-      "whatsNew": "First release: 3-lane runner \u2014 swipe, jump and duck, grab apples."
+      "whatsNew": "First release: 3-lane runner — swipe, jump and duck, grab apples."
     },
     {
       "id": "deer-hunting",
@@ -218,7 +218,7 @@
       "package": "nz.deerslayer.hunting",
       "category": "Tools",
       "blurb": "NZ deer guide, roar calendar, sun/moon, hunt log",
-      "description": "Offline NZ deer hunting companion. Species guide for red, fallow, sika, rusa, sambar and whitetail deer, a roar and rut calendar, sunrise/sunset and moon phase calculator for NZ towns, a wind and scent compass, and a hunt log. General information only \u2014 always check DOC permits and firearms rules.",
+      "description": "Offline NZ deer hunting companion. Species guide for red, fallow, sika, rusa, sambar and whitetail deer, a roar and rut calendar, sunrise/sunset and moon phase calculator for NZ towns, a wind and scent compass, and a hunt log. General information only — always check DOC permits and firearms rules.",
       "features": [
         "6 deer species guide",
         "Roar season calendar",
@@ -244,7 +244,7 @@
       "package": "nz.fishing.tides",
       "category": "Tools",
       "blurb": "Tide estimates, species and knot guides, catch log",
-      "description": "Offline NZ fishing companion. Approximate tide estimates for 10 NZ ports with moon phase and solunar bite times, a fish species guide, knot-tying steps, and a catch log. Tide times are estimates only \u2014 check official LINZ/MetService tables before boating or fishing.",
+      "description": "Offline NZ fishing companion. Approximate tide estimates for 10 NZ ports with moon phase and solunar bite times, a fish species guide, knot-tying steps, and a catch log. Tide times are estimates only — check official LINZ/MetService tables before boating or fishing.",
       "features": [
         "Tide estimates for 10 NZ ports",
         "Moon phase and solunar bite times",
@@ -261,7 +261,7 @@
       "version": "1.0",
       "downloadUrl": "https://github.com/Dk-deer-slayer/apps/releases/download/nz-fishing-v1.0/NZFishing.apk",
       "sizeBytes": 181724,
-      "whatsNew": "First release: tide estimates for 10 ports, species guide, knots and catch log. Tides are estimates \u2014 check official sources before heading out."
+      "whatsNew": "First release: tide estimates for 10 ports, species guide, knots and catch log. Tides are estimates — check official sources before heading out."
     },
     {
       "id": "toolbox-nz",
@@ -293,8 +293,8 @@
       "name": "Bush Defence",
       "package": "nz.bush.defence",
       "category": "Games",
-      "blurb": "Tower defence \u2014 stop pests reaching the kiwi nest",
-      "description": "Cartoon tower defence in the NZ bush. Rats, stoats and possums follow the track toward the kiwi nest \u2014 place traps, spotlights, fences and sprayers, earn coins, upgrade your defences and hold the line wave after wave.",
+      "blurb": "Tower defence — stop pests reaching the kiwi nest",
+      "description": "Cartoon tower defence in the NZ bush. Rats, stoats and possums follow the track toward the kiwi nest — place traps, spotlights, fences and sprayers, earn coins, upgrade your defences and hold the line wave after wave.",
       "features": [
         "4 towers: trap, spotlight, fence, spray",
         "Upgrade and sell towers",
@@ -312,7 +312,7 @@
       "version": "1.0",
       "downloadUrl": "https://github.com/Dk-deer-slayer/apps/releases/download/bush-defence-v1.0/BushDefence.apk",
       "sizeBytes": 152797,
-      "whatsNew": "First release: tower defence \u2014 stop rats, stoats and possums reaching the kiwi nest."
+      "whatsNew": "First release: tower defence — stop rats, stoats and possums reaching the kiwi nest."
     },
     {
       "id": "trout-fishing",
@@ -338,14 +338,14 @@
       "version": "1.0",
       "downloadUrl": "https://github.com/Dk-deer-slayer/apps/releases/download/trout-fishing-v1.0/TroutFishing.apk",
       "sizeBytes": 160983,
-      "whatsNew": "First release: drag to cast, strike and reel with tension \u2014 don't snap the line."
+      "whatsNew": "First release: drag to cast, strike and reel with tension — don't snap the line."
     },
     {
       "id": "deer-range",
       "name": "Deer Target Range",
       "package": "nz.deer.range",
       "category": "Games",
-      "blurb": "Archery range \u2014 steel deer targets, wind and sway",
+      "blurb": "Archery range — steel deer targets, wind and sway",
       "description": "Archery at the range: steel deer-silhouette targets from 20 to 60 metres, moving targets, per-shot wind and a steady meter. Drag to aim, release to loose, and chase the bullseye across four rounds.",
       "features": [
         "4 rounds, 20-60m, moving targets",
@@ -372,7 +372,7 @@
       "package": "nz.kiwi.bricks",
       "category": "Games",
       "blurb": "Brick breaker with NZ layouts and power-ups",
-      "description": "Brick breaker with NZ-themed layouts \u2014 kiwi, silver fern, antlers, Aoraki and koru. Drag the paddle, angle your shots, catch power-ups like wide paddle, multi-ball and lasers, and clear every level.",
+      "description": "Brick breaker with NZ-themed layouts — kiwi, silver fern, antlers, Aoraki and koru. Drag the paddle, angle your shots, catch power-ups like wide paddle, multi-ball and lasers, and clear every level.",
       "features": [
         "5 NZ brick layouts",
         "Wide, multi-ball, slow, laser power-ups",
@@ -396,7 +396,7 @@
       "name": "Bush Brawl: Fight Night",
       "package": "nz.bush.brawl",
       "category": "Games",
-      "blurb": "REAL 3D arena fighter \u2014 joystick, orbit camera, unlockable fighters",
+      "blurb": "REAL 3D arena fighter — joystick, orbit camera, unlockable fighters",
       "description": "Original REAL 3D arena fighting game (OpenGL). Free-roam the 3D arena with the left joystick, drag to orbit the camera, sidestep to dodge, chain combos, launch and juggle, throw, and unleash special moves. 8 fighters (5 unlockable), 5 stages, Arcade ladder, Versus, Survival waves and Training. Best of three rounds, cartoon action, no gore.",
       "features": [
         "Real 3D arena + 3D fighters (OpenGL)",
@@ -422,8 +422,8 @@
       "name": "Possum Patrol",
       "package": "nz.possum.patrol",
       "category": "Games",
-      "blurb": "Spotlight shooter \u2014 pests poof, protect the natives",
-      "description": "Night spotlight shooter in the bush. Possums, stoats and rats dash between cover \u2014 drag to aim, fire, reload, chain headshot combos and guard the eggs. Kiwi and tui are protected: shoot one and it costs you.",
+      "blurb": "Spotlight shooter — pests poof, protect the natives",
+      "description": "Night spotlight shooter in the bush. Possums, stoats and rats dash between cover — drag to aim, fire, reload, chain headshot combos and guard the eggs. Kiwi and tui are protected: shoot one and it costs you.",
       "features": [
         "Drag aim, FIRE button, reload",
         "Headshot bonus and combo multiplier",
@@ -441,7 +441,7 @@
       "version": "1.0",
       "downloadUrl": "https://github.com/Dk-deer-slayer/apps/releases/download/possum-patrol-v1.0/PossumPatrol.apk",
       "sizeBytes": 238809,
-      "whatsNew": "First release: spotlight shooter \u2014 possums, stoats and rats, but don't hit the protected kiwi or tui."
+      "whatsNew": "First release: spotlight shooter — possums, stoats and rats, but don't hit the protected kiwi or tui."
     },
     {
       "id": "bush-survival",
@@ -474,8 +474,8 @@
       "name": "Blackout AI",
       "package": "nz.blackout.ai",
       "category": "Tools",
-      "blurb": "Your own AI \u2014 access code required, store-style accounts, owner-locked developer tools",
-      "description": "Access code required \u2014 coins can't buy this one. Redeem a code in Profile > Rewards to unlock. Your own AI assistant with its brain running 100% on your phone: no API key, no cost, chats never leave the device. Accounts like Blackout Store: profiles with avatar/colour and optional password, guest mode, each profile keeps its own chats, images, voice setting and stats while the brain and knowledge are shared. Developer tools are attached to the owner account only: training, personality, brain settings, Moltbook and training export unlock only when signed in as owner. Download the brain once on Wi-Fi (Fast 547 MB or Smart 1.6 GB), then chat offline forever. 15,178-entry knowledge pack built in \u2014 coding, NZ, hunting, fishing, ham radio, DayZ, science, history, faith and more.",
+      "blurb": "Your own AI — access code required, store-style accounts, owner-locked developer tools",
+      "description": "Access code required — coins can't buy this one. Redeem a code in Profile > Rewards to unlock. Your own AI assistant with its brain running 100% on your phone: no API key, no cost, chats never leave the device. Accounts like Blackout Store: profiles with avatar/colour and optional password, guest mode, each profile keeps its own chats, images, voice setting and stats while the brain and knowledge are shared. Developer tools are attached to the owner account only: training, personality, brain settings, Moltbook and training export unlock only when signed in as owner. Download the brain once on Wi-Fi (Fast 547 MB or Smart 1.6 GB), then chat offline forever. 15,178-entry knowledge pack built in — coding, NZ, hunting, fishing, ham radio, DayZ, science, history, faith and more.",
       "features": [
         "Access code required (no coin purchase)",
         "Accounts like Blackout Store: profiles, avatar/colour, guest mode",
@@ -509,10 +509,10 @@
       "name": "Blackout Messenger",
       "package": "nz.blackout.messenger",
       "category": "Social",
-      "blurb": "Encrypted messaging + real voice/video calls \u2014 friend requests + QR codes",
-      "description": "Encrypted messenger: pick your own unique username (no one else can have it, change it later in Edit profile \u2014 friends are told automatically), one-sided friend requests (scan a QR code or paste a code, they accept in their inbox), E2E chats/photos/stories/location, stickers, voice messages, real WebRTC voice+video calls, electric-guitar ringtone, custom message sounds, app colour themes, incoming-call popup, closed-app notifications (battery-light), custom profiles. v1.26: random refreshing fixed \u2014 pick-username screen stays put (typed text kept) and returns on every open until picked. v1.25: chosen unique usernames, tidy Calls screen.",
+      "blurb": "Encrypted messaging + real voice/video calls — friend requests + QR codes",
+      "description": "Encrypted messenger: pick your own unique username (no one else can have it, change it later in Edit profile — friends are told automatically), one-sided friend requests (scan a QR code or paste a code, they accept in their inbox), E2E chats/photos/stories/location, stickers, voice messages, real WebRTC voice+video calls, electric-guitar ringtone, custom message sounds, app colour themes, incoming-call popup, closed-app notifications (battery-light), custom profiles. v1.26: random refreshing fixed — pick-username screen stays put (typed text kept) and returns on every open until picked. v1.25: chosen unique usernames, tidy Calls screen.",
       "features": [
-        "Friend requests \u2014 only one person needs a code",
+        "Friend requests — only one person needs a code",
         "QR code to show, scan + share",
         "End-to-end encrypted chats, photos, stories",
         "Real WebRTC voice + video calls",
@@ -541,7 +541,7 @@
       "name": "Blackout Clips",
       "package": "nz.blackout.clips",
       "category": "Social",
-      "blurb": "Short clips, stories + video-only lives with your mates \u2014 free server, friend codes",
+      "blurb": "Short clips, stories + video-only lives with your mates — free server, friend codes",
       "description": "Blackout Clips is a short-clip app for you and your mates: swipe a full-screen For You feed, record camera-first with tap/hold, flip, timer and sounds, or pick from your gallery. Stories, follows, comments and video-only lives. v1.9: profile tidy - centred name/handle/counts, thin settings gear, slim buttons and My clips | Liked icon tabs, profile videos in a portrait 3-column grid (centre-cropped, never stretched). v1.8: distinct film-frame play-button logo. v1.7: tap pause fixed (single tap pauses immediately, double-tap likes), camera preview orientation fixed. Accounts have a unique username and a password stored only on your phone; display names can match other people. Share your BC1 friend code to add mates. Free public server: clips reach mates while their app is open, shared clips capped at 3 MB (bigger stay on your phone, LOCAL ONLY), lives video-only at a few frames per second.",
       "features": [
         "Camera-first Create: tap/hold record, flip, timer, sounds, Story/Clip/Live",
@@ -572,7 +572,7 @@
       "name": "Blackout Browser",
       "package": "nz.blackout.browser",
       "category": "Tools",
-      "blurb": "Fast black/red browser \u2014 tabs, bookmarks, private mode",
+      "blurb": "Fast black/red browser — tabs, bookmarks, private mode",
       "description": "Blackout Browser is a tidy black/red web browser: top address bar with tabs count and menu, home shortcuts and Discover cards, Blackout Search result cards, bookmarks, history, private mode with no history or cookies, desktop mode, slim auto-hiding bottom bar, share/copy link and clear browsing data.",
       "features": [
         "Blackout Search cards",
@@ -600,7 +600,7 @@
       "package": "nz.blackout.vault",
       "category": "Tools",
       "blurb": "PIN-locked encrypted notes, photos + files",
-      "description": "Blackout Vault locks notes, photos and files behind your PIN with AES-256-GCM encryption on your phone only. Auto-lock, search, export. Forgotten PIN cannot be reset \u2014 the vault stays sealed.",
+      "description": "Blackout Vault locks notes, photos and files behind your PIN with AES-256-GCM encryption on your phone only. Auto-lock, search, export. Forgotten PIN cannot be reset — the vault stays sealed.",
       "features": [
         "PIN lock + auto-lock",
         "AES-256-GCM encryption",
@@ -625,8 +625,8 @@
       "name": "Blackout Weather",
       "package": "nz.blackout.weather",
       "category": "Tools",
-      "blurb": "Weather worldwide \u2014 search any city, NZ towns built in",
-      "description": "Blackout Weather covers the whole world: search any city, plus 118 NZ towns built in (Upper Hutt first). Current conditions, next 24 hours, 7-day forecast in local time, favourites and units toggle. Heads-up alerts from forecast thresholds \u2014 not official warnings, check your local weather service for official warnings.",
+      "blurb": "Weather worldwide — search any city, NZ towns built in",
+      "description": "Blackout Weather covers the whole world: search any city, plus 118 NZ towns built in (Upper Hutt first). Current conditions, next 24 hours, 7-day forecast in local time, favourites and units toggle. Heads-up alerts from forecast thresholds — not official warnings, check your local weather service for official warnings.",
       "features": [
         "World city search",
         "118 NZ towns built in",
@@ -652,8 +652,8 @@
       "name": "Blackout Music",
       "package": "nz.blackout.music",
       "category": "Tools",
-      "blurb": "Spotify-style player \u2014 playlists, radio, podcasts, YouTube links",
-      "description": "Blackout Music: Home/Search/Your Library, playlists, Liked Songs, albums and artists from songs on your phone, plus free legal streaming \u2014 NZ and world internet radio, podcasts, Audius free music. Search a song and open it in the official YouTube app; save YouTube links to your library or playlists. Playback stays in YouTube. No account.",
+      "blurb": "Spotify-style player — playlists, radio, podcasts, YouTube links",
+      "description": "Blackout Music: Home/Search/Your Library, playlists, Liked Songs, albums and artists from songs on your phone, plus free legal streaming — NZ and world internet radio, podcasts, Audius free music. Search a song and open it in the official YouTube app; save YouTube links to your library or playlists. Playback stays in YouTube. No account.",
       "features": [
         "Playlists + Liked Songs",
         "YouTube song links",
@@ -678,7 +678,7 @@
       "name": "Blackout Camera",
       "package": "nz.blackout.camera",
       "category": "Tools",
-      "blurb": "Photo + video camera \u2014 flip, flash, tap focus",
+      "blurb": "Photo + video camera — flip, flash, tap focus",
       "description": "Blackout Camera: photo and video capture saved to Pictures/Blackout Camera, flip front/back, flash modes, tap-to-focus, self-timer and grid. No account, no internet.",
       "features": [
         "Photo + video",
@@ -700,37 +700,37 @@
     },
     {
       "id": "blackout-maps",
-      "name": "Blackout Maps NZ",
+      "name": "Blackout Maps",
       "package": "nz.blackout.maps",
       "category": "Tools",
-      "blurb": "NZ maps \u2014 full-screen, nearby places, voice nav",
-      "description": "Blackout Maps NZ: OpenStreetMap of New Zealand (Upper Hutt default) with in-app routing like a sat-nav \u2014 search a place, tap Directions for the route line, time/distance/arrival (Drive/Walk/Bike), turn-by-turn steps, then Start: map follows your GPS with next-turn banner and voice prompts, auto re-route if you miss a turn. Saved places and near-me included. Route times are estimates, no live traffic; keep the app open while navigating. Map and route data \u00a9 OpenStreetMap contributors, routing by OSRM.",
+      "blurb": "Worldwide maps — heading-up nav, ute marker, voice turns",
+      "description": "Blackout Maps: OpenStreetMap of the whole world (opens at street level in Upper Hutt) with in-app routing like a sat-nav — search any place worldwide, tap Directions for the route line, time/distance/arrival (Drive/Walk/Bike), turn-by-turn steps, then Start: heading-up map follows your ute close-up with big next-turn banner, bottom ETA bar, speed bubble and voice prompts, auto re-route if you miss a turn. Restaurants/Groceries/Petrol near you, saved places and near-me included. Route times are estimates, no live traffic; keep the app open while navigating. Map and route data © OpenStreetMap contributors, routing by OSRM.",
       "features": [
-        "Full-screen map + search pill",
+        "Worldwide search",
+        "Heading-up nav + ute marker",
         "Restaurants / Groceries / Petrol near you",
-        "Route line + ETA",
-        "Turn-by-turn + voice prompts",
-        "Saved places"
+        "Route line + ETA bar",
+        "Turn-by-turn + voice prompts"
       ],
       "featured": true,
-      "versionName": "1.2",
-      "version": "1.2",
-      "versionCode": 3,
-      "size": 619943,
-      "download": "https://github.com/Dk-deer-slayer/apps/releases/download/blackout-maps-v1.2/BlackoutMaps.apk",
-      "downloadUrl": "https://github.com/Dk-deer-slayer/apps/releases/download/blackout-maps-v1.2/BlackoutMaps.apk",
+      "versionName": "1.3",
+      "version": "1.3",
+      "versionCode": 4,
+      "size": 624039,
+      "download": "https://github.com/Dk-deer-slayer/apps/releases/download/blackout-maps-v1.3/BlackoutMaps.apk",
+      "downloadUrl": "https://github.com/Dk-deer-slayer/apps/releases/download/blackout-maps-v1.3/BlackoutMaps.apk",
       "iconUrl": "https://raw.githubusercontent.com/Dk-deer-slayer/apps/main/icons/blackout-maps.png",
-      "sha256": "588ec6e3005bad9ac44350e9a19715fcc67bab1eb34861c1004f569acfe9958c",
-      "sizeBytes": 619943,
-      "whatsNew": "New look like a proper maps app: full-screen map, floating search bar, Restaurants/Groceries/Petrol chips to find places near you, bottom sheet with Directions, and it opens at street level in Upper Hutt instead of the hills. Handwritten font fixed too."
+      "sha256": "9a4af981e870e509d2f7eb58935e366dbaf53c2f2b833591a2001a488a847608",
+      "sizeBytes": 624039,
+      "whatsNew": "Now worldwide, not just NZ — search any place on Earth. Navigation rebuilt to feel like a proper sat-nav: heading-up map follows your ute close-up and turns with you, big next-turn banner with real along-route distances, ETA bar at the bottom, speed bubble, compass for north-up, and a Re-centre button if you pan away. Directions actually advance as you drive now."
     },
     {
       "id": "blackout-mail",
       "name": "Blackout Mail",
       "package": "nz.blackout.mail",
       "category": "Tools",
-      "blurb": "Local inbox + compose \u2014 send via your mail app",
-      "description": "Blackout Mail: local Inbox/Drafts/Sent/Starred on your phone, compose and search. Honest limits: no server account and it cannot receive real email in-app \u2014 Send opens your real mail app ready to send, replies arrive there.",
+      "blurb": "Local inbox + compose — send via your mail app",
+      "description": "Blackout Mail: local Inbox/Drafts/Sent/Starred on your phone, compose and search. Honest limits: no server account and it cannot receive real email in-app — Send opens your real mail app ready to send, replies arrive there.",
       "features": [
         "Local folders",
         "Compose + drafts",
@@ -747,7 +747,7 @@
       "iconUrl": "https://raw.githubusercontent.com/Dk-deer-slayer/apps/main/icons/blackout-mail.png",
       "sha256": "2469b7ab3a0cb966c81be5996de2ec3278a91f5ffd37824ddda49d53e9a1130a",
       "sizeBytes": 599402,
-      "whatsNew": "First release: local inbox, drafts and sent mail. It can't receive real email \u2014 Send opens your real mail app."
+      "whatsNew": "First release: local inbox, drafts and sent mail. It can't receive real email — Send opens your real mail app."
     },
     {
       "id": "blackout-calendar",
@@ -779,7 +779,7 @@
       "name": "Blackout Gallery",
       "package": "nz.blackout.gallery",
       "category": "Tools",
-      "blurb": "Photos + videos \u2014 albums, favourites, search",
+      "blurb": "Photos + videos — albums, favourites, search",
       "description": "Blackout Gallery: photo and video grid, albums, favourites, search by name or date, full-screen viewer with pinch zoom, video playback, share and trash/delete. No internet, no account.",
       "features": [
         "Photo + video grid",
@@ -829,7 +829,7 @@
       "name": "Blackout Notes",
       "package": "nz.blackout.notes",
       "category": "Tools",
-      "blurb": "Notes + checklists \u2014 pin, colours, reminders",
+      "blurb": "Notes + checklists — pin, colours, reminders",
       "description": "Blackout Notes: fast local notes and checklists with autosave, pin, colour labels, search, archive, reminders and txt export. No internet, no account.",
       "features": [
         "Notes + checklists",
