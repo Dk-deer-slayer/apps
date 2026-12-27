@@ -26,7 +26,8 @@
    "sha256": "d940e6832f49652dde49d93684dd8aec917f3569099f92b1df0ace47a4d8d441",
    "version": "1.0",
    "downloadUrl": "https://github.com/Dk-deer-slayer/apps/releases/download/ham-listener-dmr-v1.0/HamListenerDMR.apk",
-   "sizeBytes": 984722
+   "sizeBytes": 984722,
+   "whatsNew": "First release: listen to DMR talkgroups, search talkgroups and repeaters worldwide, D-STAR reflector search and RadioID lookup. Receive-only."
   },
   {
    "id": "flappy-kiwi",
@@ -51,7 +52,8 @@
    "sha256": "b5a8d0678f0659e704c84ea3f4ea50e2174b30509c75bf5ced49577b37a297f2",
    "version": "1.2",
    "downloadUrl": "https://github.com/Dk-deer-slayer/apps/releases/download/flappy-kiwi-v1.2/FlappyKiwi.apk",
-   "sizeBytes": 570799
+   "sizeBytes": 570799,
+   "whatsNew": "9 unlockable skins (Thug Life at best 10, Golden at 25), per-skin trails and pipe themes, smoother GPU rendering."
   },
   {
    "id": "blackout-store",
@@ -72,15 +74,16 @@
     "Installs open Android installer directly, with a Play Protect warning first"
    ],
    "featured": false,
-   "versionName": "1.9.17",
-   "versionCode": 29,
-   "size": 522644,
-   "download": "https://github.com/Dk-deer-slayer/apps/releases/download/blackout-store-v1.9.17/BlackoutStore.apk",
+   "versionName": "1.9.18",
+   "versionCode": 30,
+   "size": 526740,
+   "download": "https://github.com/Dk-deer-slayer/apps/releases/download/blackout-store-v1.9.18/BlackoutStore.apk",
    "iconUrl": "https://raw.githubusercontent.com/Dk-deer-slayer/apps/main/icons/blackout.png",
-   "sha256": "04ba9356fbcecc6cbd609d2a191f771e5bd802d4707205367927c0307cc04161",
-   "version": "1.9.17",
-   "sizeBytes": 522644,
-   "downloadUrl": "https://github.com/Dk-deer-slayer/apps/releases/download/blackout-store-v1.9.17/BlackoutStore.apk"
+   "sha256": "79f091cb00ae0e9120bd4c80ed26df1ab68aed0b26d690df5a32c370a02616bf",
+   "version": "1.9.18",
+   "sizeBytes": 526740,
+   "downloadUrl": "https://github.com/Dk-deer-slayer/apps/releases/download/blackout-store-v1.9.18/BlackoutStore.apk",
+   "whatsNew": "Update banners, the Updates tab and app pages now say what changed in each update. New Blackout apps are recognised automatically, so no Store update is needed each batch for them to show as Open. Includes v1.9.17: Gallery, Clock and Notes show as Open once installed."
   },
   {
    "id": "possum-whack",
@@ -105,7 +108,8 @@
    "sha256": "77cebeea3e44e7bca863cbe9ce736e0468722f4d52dfe008e4d8495fa1285f95",
    "version": "1.1",
    "downloadUrl": "https://github.com/Dk-deer-slayer/apps/releases/download/possum-whack-v1.1/PossumWhack.apk",
-   "sizeBytes": 214233
+   "sizeBytes": 214233,
+   "whatsNew": "Faster possum spawns and medal targets. Remember: don't whack the kiwi."
   },
   {
    "id": "kiwi-runner",
@@ -130,7 +134,8 @@
    "sha256": "5fbe2b4fc6feff6dd9dd7e6c6468197d0a9b8661a8d49672c6328a7bbd6d1847",
    "version": "1.1",
    "downloadUrl": "https://github.com/Dk-deer-slayer/apps/releases/download/kiwi-runner-v1.1/KiwiRunner.apk",
-   "sizeBytes": 160989
+   "sizeBytes": 160989,
+   "whatsNew": "Obstacles are bigger and brighter so they're easier to see coming."
   },
   {
    "id": "kiwi-snake",
@@ -154,7 +159,8 @@
    "sha256": "f8624f979398c768f2543a53c1baa91f161e2f366f54281c2d9ce9ac1b12319e",
    "version": "1.0",
    "downloadUrl": "https://github.com/Dk-deer-slayer/apps/releases/download/kiwi-snake-v1.0/KiwiSnake.apk",
-   "sizeBytes": 173271
+   "sizeBytes": 173271,
+   "whatsNew": "First release: kiwi snake — eat worms and berries, swipe or D-pad controls."
   },
   {
    "id": "bush-memory",
@@ -178,7 +184,8 @@
    "sha256": "e27460b6755ab99e2e35395ac406610dc5bfa5ec9db87ac1b2943ea4765f5c30",
    "version": "1.0",
    "downloadUrl": "https://github.com/Dk-deer-slayer/apps/releases/download/bush-memory-v1.0/BushMemory.apk",
-   "sizeBytes": 165085
+   "sizeBytes": 165085,
+   "whatsNew": "First release: NZ animal memory matching, 3 levels with timer and stars."
   },
   {
    "id": "deer-dash",
@@ -202,7 +209,8 @@
    "sha256": "df264a4f75ab9cb118b3516a3e0532da257d0326fbfe6e6a482db29400638a2a",
    "version": "1.0",
    "downloadUrl": "https://github.com/Dk-deer-slayer/apps/releases/download/deer-dash-v1.0/DeerDash.apk",
-   "sizeBytes": 160989
+   "sizeBytes": 160989,
+   "whatsNew": "First release: 3-lane runner — swipe, jump and duck, grab apples."
   },
   {
    "id": "deer-hunting",
@@ -227,7 +235,8 @@
    "sha256": "4a04295a5ecf7d8cd3c71b30d5e005576b694ad53e12e4cbcaf22e3125ba9614",
    "version": "1.0",
    "downloadUrl": "https://github.com/Dk-deer-slayer/apps/releases/download/deer-hunting-v1.0/DeerSlayerHunting.apk",
-   "sizeBytes": 177630
+   "sizeBytes": 177630,
+   "whatsNew": "First release: deer species and roar calendar, sun and moon times, wind and scent compass, hunt log."
   },
   {
    "id": "nz-fishing",
@@ -251,7 +260,8 @@
    "sha256": "6a9fd275d83bda9225ce4444eae3050fd80a80416ea06d079a39850f6dc0e147",
    "version": "1.0",
    "downloadUrl": "https://github.com/Dk-deer-slayer/apps/releases/download/nz-fishing-v1.0/NZFishing.apk",
-   "sizeBytes": 181724
+   "sizeBytes": 181724,
+   "whatsNew": "First release: tide estimates for 10 ports, species guide, knots and catch log. Tides are estimates — check official sources before heading out."
   },
   {
    "id": "toolbox-nz",
@@ -275,7 +285,8 @@
    "sha256": "45fbc6a69d4be9d26dc7796125ddd9e815f6aa28e2ab67b79a9a360fe86b4b6c",
    "version": "1.0",
    "downloadUrl": "https://github.com/Dk-deer-slayer/apps/releases/download/toolbox-nz-v1.0/ToolboxNZ.apk",
-   "sizeBytes": 112092
+   "sizeBytes": 112092,
+   "whatsNew": "First release: torch and strobe, Morse translator, converter, compass, stopwatch and countdown."
   },
   {
    "id": "bush-defence",
@@ -300,7 +311,8 @@
    "sha256": "9df4f691638c84bb6782631dd0dd0c594adad7f6ac9410ae2a00a8d75ee05b32",
    "version": "1.0",
    "downloadUrl": "https://github.com/Dk-deer-slayer/apps/releases/download/bush-defence-v1.0/BushDefence.apk",
-   "sizeBytes": 152797
+   "sizeBytes": 152797,
+   "whatsNew": "First release: tower defence — stop rats, stoats and possums reaching the kiwi nest."
   },
   {
    "id": "trout-fishing",
@@ -325,7 +337,8 @@
    "sha256": "369af1d3091cbc988ddab883f2a3007de5d802cbddf24647b2711388115d0697",
    "version": "1.0",
    "downloadUrl": "https://github.com/Dk-deer-slayer/apps/releases/download/trout-fishing-v1.0/TroutFishing.apk",
-   "sizeBytes": 160983
+   "sizeBytes": 160983,
+   "whatsNew": "First release: drag to cast, strike and reel with tension — don't snap the line."
   },
   {
    "id": "deer-range",
@@ -350,7 +363,8 @@
    "sha256": "411f58c1479f72fac6b69b710c7cab46003776dedcbb7cbe058ca6d92885b9de",
    "version": "1.0",
    "downloadUrl": "https://github.com/Dk-deer-slayer/apps/releases/download/deer-range-v1.0/DeerTargetRange.apk",
-   "sizeBytes": 193757
+   "sizeBytes": 193757,
+   "whatsNew": "First release: archery range with wind, drift and drop on steel deer targets."
   },
   {
    "id": "kiwi-bricks",
@@ -374,7 +388,8 @@
    "sha256": "083d3b593b5f14764739d3b0ccd39c973d6b3e2c59b0cfe56aef7047f8fcb95b",
    "version": "1.0",
    "downloadUrl": "https://github.com/Dk-deer-slayer/apps/releases/download/kiwi-bricks-v1.0/KiwiBrickBreaker.apk",
-   "sizeBytes": 144601
+   "sizeBytes": 144601,
+   "whatsNew": "First release: brick breaker with 5 NZ layouts and power-ups."
   },
   {
    "id": "bush-brawl",
@@ -399,7 +414,8 @@
    "sha256": "0fbcc29ec4b2cecfdca107893ad4188a95906f75067574f4eee8f9b7327b4695",
    "version": "1.2",
    "downloadUrl": "https://github.com/Dk-deer-slayer/apps/releases/download/bush-brawl-v1.2/BushBrawl.apk",
-   "sizeBytes": 689583
+   "sizeBytes": 689583,
+   "whatsNew": "Real 3D fighting: left joystick to move, drag to move the camera, buttons to attack. 8 fighters, Arcade, Versus, Survival and Training."
   },
   {
    "id": "possum-patrol",
@@ -424,7 +440,8 @@
    "sha256": "4850045587f56813b9a0d8a1dea95d6bd3e49ba8b3536399d3d7cfa5150b1afe",
    "version": "1.0",
    "downloadUrl": "https://github.com/Dk-deer-slayer/apps/releases/download/possum-patrol-v1.0/PossumPatrol.apk",
-   "sizeBytes": 238809
+   "sizeBytes": 238809,
+   "whatsNew": "First release: spotlight shooter — possums, stoats and rats, but don't hit the protected kiwi or tui."
   },
   {
    "id": "bush-survival",
@@ -449,7 +466,8 @@
    "sha256": "eefd72d57333f642e426a5695dc243fafdc2fc0106144adea9d98fd294a3ee8a",
    "version": "1.3",
    "downloadUrl": "https://github.com/Dk-deer-slayer/apps/releases/download/bush-survival-v1.3/BushSurvival.apk",
-   "sizeBytes": 738674
+   "sizeBytes": 738674,
+   "whatsNew": "Big revamp: new sky, rainbows after rain, difficulty levels, bandages, garden plots, bee boxes, watchtower, pinch-zoom camera and 20 quests."
   },
   {
    "id": "blackout-ai",
@@ -483,7 +501,8 @@
    "codeOnly": true,
    "version": "1.7.8",
    "sizeBytes": 14309527,
-   "downloadUrl": "https://github.com/Dk-deer-slayer/apps/releases/download/blackout-ai-v1.7.8/BlackoutAI.apk"
+   "downloadUrl": "https://github.com/Dk-deer-slayer/apps/releases/download/blackout-ai-v1.7.8/BlackoutAI.apk",
+   "whatsNew": "New circuit-chip logo so it's easy to tell apart from Messenger and Clips."
   },
   {
    "id": "blackout-messenger",
@@ -514,7 +533,8 @@
    "sha256": "b410c60ddf524b0c5f21d53833e174cc932e2463e096808d54a99f07c6290d58",
    "version": "1.26",
    "downloadUrl": "https://github.com/Dk-deer-slayer/apps/releases/download/blackout-messenger-v1.26/BlackoutMessenger.apk",
-   "sizeBytes": 10504324
+   "sizeBytes": 10504324,
+   "whatsNew": "Fixed the screen randomly refreshing and losing the pick-your-username screen. If you're still on an @you name, it asks again on open until you pick one. Usernames are unique and can be changed later."
   },
   {
    "id": "blackout-clips",
@@ -544,7 +564,8 @@
    "downloadUrl": "https://github.com/Dk-deer-slayer/apps/releases/download/blackout-clips-v1.9/BlackoutClips.apk",
    "iconUrl": "https://raw.githubusercontent.com/Dk-deer-slayer/apps/main/icons/blackout-clips.png",
    "sha256": "2cf25d432242053a7e79a197f96539a1dcb992b44a9a051a33266f5ff02af179",
-   "sizeBytes": 652720
+   "sizeBytes": 652720,
+   "whatsNew": "Profile tidied: clips now show in a proper portrait 3-column grid instead of stretching wide."
   },
   {
    "id": "blackout-browser",
@@ -570,7 +591,8 @@
    "downloadUrl": "https://github.com/Dk-deer-slayer/apps/releases/download/blackout-browser-v1.3/BlackoutBrowser.apk",
    "iconUrl": "https://raw.githubusercontent.com/Dk-deer-slayer/apps/main/icons/blackout-browser.png",
    "sha256": "c6b5308cf8cdcafe9cc2de289fdfbd948dea98c13c010cb1e0e9a0ff62a0e55b",
-   "sizeBytes": 665005
+   "sizeBytes": 665005,
+   "whatsNew": "Menu cleaned up: flat rows, no grey boxes. Chrome-style top bar, clean home shortcuts and search result cards."
   },
   {
    "id": "blackout-vault",
@@ -595,7 +617,8 @@
    "downloadUrl": "https://github.com/Dk-deer-slayer/apps/releases/download/blackout-vault-v1.0/BlackoutVault.apk",
    "iconUrl": "https://raw.githubusercontent.com/Dk-deer-slayer/apps/main/icons/blackout-vault.png",
    "sha256": "9e0d5159e20fe39c2e92cd7acb0cbb96145dec484420f147bd67498fa6fddd62",
-   "sizeBytes": 656748
+   "sizeBytes": 656748,
+   "whatsNew": "First release: PIN-locked vault for notes, photos and files, encrypted on your phone. Forgotten PIN means it stays sealed."
   },
   {
    "id": "nz-weather",
@@ -621,7 +644,8 @@
    "downloadUrl": "https://github.com/Dk-deer-slayer/apps/releases/download/blackout-weather-v1.2/BlackoutWeather.apk",
    "iconUrl": "https://raw.githubusercontent.com/Dk-deer-slayer/apps/main/icons/blackout-weather.png",
    "sha256": "8d6e2676ec1c60b21cf49d303b75a6b897f29bff8365796509885bd581eddbb1",
-   "sizeBytes": 619949
+   "sizeBytes": 619949,
+   "whatsNew": "Now worldwide: search any city, not just NZ towns. More accurate forecasts using an average of four weather models, and tonight's low instead of this morning's."
   },
   {
    "id": "blackout-music",
@@ -646,7 +670,8 @@
    "downloadUrl": "https://github.com/Dk-deer-slayer/apps/releases/download/blackout-music-v1.3/BlackoutMusic.apk",
    "iconUrl": "https://raw.githubusercontent.com/Dk-deer-slayer/apps/main/icons/blackout-music.png",
    "sha256": "55c1ff9a5b22c39848a6f1da53ba6e342eac823a84b91ef442dd95c734e23edb",
-   "sizeBytes": 685842
+   "sizeBytes": 685842,
+   "whatsNew": "Fixed the keyboard disappearing after every letter in search. Spotify-style Home, Search and Library, playlists, radio, podcasts and YouTube links."
   },
   {
    "id": "blackout-camera",
@@ -670,7 +695,8 @@
    "downloadUrl": "https://github.com/Dk-deer-slayer/apps/releases/download/blackout-camera-v1.0/BlackoutCamera.apk",
    "iconUrl": "https://raw.githubusercontent.com/Dk-deer-slayer/apps/main/icons/blackout-camera.png",
    "sha256": "58ffaef3f18bf76d5393cb2f5f6aeca0473d6f6d9b24e0e114c4b24b55ca5cfb",
-   "sizeBytes": 619886
+   "sizeBytes": 619886,
+   "whatsNew": "First release: photo and video camera with flip, flash, tap-to-focus, timer and grid."
   },
   {
    "id": "blackout-maps",
@@ -695,7 +721,8 @@
    "downloadUrl": "https://github.com/Dk-deer-slayer/apps/releases/download/blackout-maps-v1.1/BlackoutMaps.apk",
    "iconUrl": "https://raw.githubusercontent.com/Dk-deer-slayer/apps/main/icons/blackout-maps.png",
    "sha256": "f93920290fb8c5f587ef18f81e5227927b44b93ceb465b908442ade394aa69a6",
-   "sizeBytes": 615786
+   "sizeBytes": 615786,
+   "whatsNew": "Navigation added: search a place, get the route line, turn-by-turn steps, ETA and voice prompts while you drive, walk or bike. No live traffic, so times are estimates."
   },
   {
    "id": "blackout-mail",
@@ -719,7 +746,8 @@
    "downloadUrl": "https://github.com/Dk-deer-slayer/apps/releases/download/blackout-mail-v1.0/BlackoutMail.apk",
    "iconUrl": "https://raw.githubusercontent.com/Dk-deer-slayer/apps/main/icons/blackout-mail.png",
    "sha256": "2469b7ab3a0cb966c81be5996de2ec3278a91f5ffd37824ddda49d53e9a1130a",
-   "sizeBytes": 599402
+   "sizeBytes": 599402,
+   "whatsNew": "First release: local inbox, drafts and sent mail. It can't receive real email — Send opens your real mail app."
   },
   {
    "id": "blackout-calendar",
@@ -743,7 +771,8 @@
    "downloadUrl": "https://github.com/Dk-deer-slayer/apps/releases/download/blackout-calendar-v1.0/BlackoutCalendar.apk",
    "iconUrl": "https://raw.githubusercontent.com/Dk-deer-slayer/apps/main/icons/blackout-calendar.png",
    "sha256": "7d6770351b934f797498b1d133443c11a812df3e91d5badf0fdadafd0c091843",
-   "sizeBytes": 603506
+   "sizeBytes": 603506,
+   "whatsNew": "First release: month view, agenda, local events with reminders, and NZ public holidays."
   },
   {
    "id": "blackout-gallery",
@@ -767,7 +796,8 @@
    "downloadUrl": "https://github.com/Dk-deer-slayer/apps/releases/download/blackout-gallery-v1.0/BlackoutGallery.apk",
    "iconUrl": "https://raw.githubusercontent.com/Dk-deer-slayer/apps/main/icons/blackout-gallery.png",
    "sha256": "e75c521d484dfc5928582eed45087fca07ca9c4481c92212f39e5131c7d5357e",
-   "sizeBytes": 615792
+   "sizeBytes": 615792,
+   "whatsNew": "First release: photo and video grid, albums, favourites, pinch-zoom viewer and trash."
   },
   {
    "id": "blackout-clock",
@@ -791,7 +821,8 @@
    "downloadUrl": "https://github.com/Dk-deer-slayer/apps/releases/download/blackout-clock-v1.0/BlackoutClock.apk",
    "iconUrl": "https://raw.githubusercontent.com/Dk-deer-slayer/apps/main/icons/blackout-clock.png",
    "sha256": "cd732821a2b9f4dd59ad3e5a2b2761db117705e8a9718317e11b0733293d6266",
-   "sizeBytes": 669036
+   "sizeBytes": 669036,
+   "whatsNew": "First release: world clock, alarms with snooze, stopwatch and timer."
   },
   {
    "id": "blackout-notes",
@@ -815,7 +846,8 @@
    "downloadUrl": "https://github.com/Dk-deer-slayer/apps/releases/download/blackout-notes-v1.0/BlackoutNotes.apk",
    "iconUrl": "https://raw.githubusercontent.com/Dk-deer-slayer/apps/main/icons/blackout-notes.png",
    "sha256": "3bbfb4ca6ec2460de1b17e7fe9298c1c080244d6c9f940a5311ac29b50d5df57",
-   "sizeBytes": 599404
+   "sizeBytes": 599404,
+   "whatsNew": "First release: notes and checklists that autosave, with pinning, colours, search and reminders."
   }
  ],
  "promoCodes": [
