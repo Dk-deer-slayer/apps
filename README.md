@@ -36,7 +36,7 @@
 | Bush Brawl: Fight Night | REAL 3D arena fighter — joystick, orbit camera, unlockable fighters (800 coins in store) | 1.2 | [APK](https://github.com/Dk-deer-slayer/apps/releases/download/bush-brawl-v1.2/BushBrawl.apk) |
 | Possum Patrol | Spotlight shooter — pests poof, protect the natives (500 coins in store) | 1.0 | [APK](https://github.com/Dk-deer-slayer/apps/releases/download/possum-patrol-v1.0/PossumPatrol.apk) |
 | Bush Survival | REAL 3D bush survival revamp - garden, bees, watchtower, difficulty (600 coins in store) | 1.3 | [APK](https://github.com/Dk-deer-slayer/apps/releases/download/bush-survival-v1.3/BushSurvival.apk) |
-| Blackout Messenger | Encrypted messaging + real voice/video calls — friend requests + QR codes | 1.23 | [APK](https://github.com/Dk-deer-slayer/apps/releases/download/blackout-messenger-v1.23/BlackoutMessenger.apk) |
+| Blackout Messenger | Encrypted messaging + real voice/video calls — friend requests + QR codes | 1.24 | [APK](https://github.com/Dk-deer-slayer/apps/releases/download/blackout-messenger-v1.24/BlackoutMessenger.apk) |
 | Blackout Clips | Short clips, stories + video-only lives with your mates — free server, friend codes | 1.8 | [APK](https://github.com/Dk-deer-slayer/apps/releases/download/blackout-clips-v1.8/BlackoutClips.apk) |
 
 Premium games unlock with coins earned free in-store (daily rewards/spin) or promo codes from the owner.
