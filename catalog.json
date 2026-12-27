@@ -838,16 +838,16 @@
     "Reminders + export"
    ],
    "featured": true,
-   "versionName": "1.0",
-   "version": "1.0",
-   "versionCode": 1,
-   "size": 599404,
-   "download": "https://github.com/Dk-deer-slayer/apps/releases/download/blackout-notes-v1.0/BlackoutNotes.apk",
-   "downloadUrl": "https://github.com/Dk-deer-slayer/apps/releases/download/blackout-notes-v1.0/BlackoutNotes.apk",
+   "versionName": "1.1",
+   "version": "1.1",
+   "versionCode": 2,
+   "size": 599466,
+   "download": "https://github.com/Dk-deer-slayer/apps/releases/download/blackout-notes-v1.1/BlackoutNotes.apk",
+   "downloadUrl": "https://github.com/Dk-deer-slayer/apps/releases/download/blackout-notes-v1.1/BlackoutNotes.apk",
    "iconUrl": "https://raw.githubusercontent.com/Dk-deer-slayer/apps/main/icons/blackout-notes.png",
-   "sha256": "3bbfb4ca6ec2460de1b17e7fe9298c1c080244d6c9f940a5311ac29b50d5df57",
-   "sizeBytes": 599404,
-   "whatsNew": "First release: notes and checklists that autosave, with pinning, colours, search and reminders."
+   "sha256": "6f031196765e7967bed9147419a01284890c1876ef56db30a47a33a51b1eb2cd",
+   "sizeBytes": 599466,
+   "whatsNew": "Fixed the blank note editor — title and writing area now show properly and the keyboard opens for new notes."
   }
  ],
  "promoCodes": [
