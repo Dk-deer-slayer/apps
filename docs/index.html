@@ -1,417 +1,138 @@
-<!DOCTYPE html>
-<html lang="en-NZ">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Blackout Store — 21 NZ Apps & Games, Encrypted Messenger + Clips</title>
-<meta name="description" content="Free NZ app store: end-to-end encrypted Messenger, Blackout Clips reels, REAL 3D games, ham radio, hunting & fishing tools. Android + iPhone, no ads.">
-<meta property="og:title" content="Blackout Store — 21 NZ Apps & Games">
-<meta property="og:description" content="Encrypted Messenger, Clips reels, REAL 3D games, ham radio & NZ tools. Free to start, Android + iPhone.">
-<meta property="og:type" content="website">
-<meta property="og:url" content="https://dk-deer-slayer.github.io/apps/">
-<meta property="og:image" content="https://dk-deer-slayer.github.io/apps/icons/blackout.png">
-<meta name="twitter:card" content="summary_large_image">
-<meta name="keywords" content="NZ apps, encrypted messenger, ham radio NZ, DMR, D-STAR, hunting, fishing, kiwi games, Blackout Store">
-<meta name="theme-color" content="#0a0a0c">
-<link rel="manifest" href="manifest.webmanifest">
-<link rel="icon" type="image/png" href="icons/favicon.png">
-<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
-<meta name="apple-mobile-web-app-capable" content="yes">
-<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
-<meta name="apple-mobile-web-app-title" content="Blackout">
+<!DOCTYPE html><html lang="en-NZ"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Blackout Store — 32 Apps &amp; Games</title>
+<meta name="description" content="Blackout Store: 32 apps and games — encrypted Messenger, Clips, worldwide Maps and Weather, Music, Browser, real 3D games, ham radio and NZ tools. Free to start on Android, web versions for iPhone.">
+<meta property="og:title" content="Blackout Store — 32 Apps &amp; Games"><meta property="og:description" content="Encrypted Messenger, Clips, 3D Maps nav, Music, real 3D games and phone essentials. Download the store free.">
+<meta property="og:type" content="website"><meta property="og:url" content="https://dk-deer-slayer.github.io/apps/">
+<meta property="og:image" content="https://dk-deer-slayer.github.io/apps/icons/blackout.png"><meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0a0a0c"><link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="icons/favicon.png"><link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Blackout">
 <style>
-:root{--bg:#0a0a0c;--card:#16161a;--ink:#fff;--muted:#9a9aa5;--red:#e81820;--border:#2c2c34}
-*{box-sizing:border-box}body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--ink)}
-header{padding:26px 20px 6px;text-align:center;background:radial-gradient(ellipse at 50% 0%,#2a0a0e 0%,var(--bg) 65%)}
-header img{width:168px;height:168px;border-radius:36px}
-h1{margin:10px 0 4px;font-size:30px;letter-spacing:.5px}header p{margin:0;color:var(--muted)}
-main{max-width:640px;margin:0 auto;padding:14px 16px 40px}
-.search{width:100%;padding:14px 18px;border-radius:999px;border:1.5px solid var(--red);background:var(--card);color:var(--ink);font-size:16px;outline:none;margin:10px 0 4px}
-.search::placeholder{color:var(--muted)}
-.tiles{display:flex;gap:8px;margin:14px 0 4px}
-.tile{flex:1;background:var(--card);border:1px solid var(--border);border-radius:16px;padding:12px 2px;text-align:center;color:#d8d8de;text-decoration:none;font-size:12px;font-weight:600}
-.tile span{display:block;font-size:20px;margin-bottom:4px;color:#fff}
-.tile.hot{border-color:var(--red);box-shadow:0 0 12px rgba(232,24,32,.45);color:#fff}
-.tip{background:#1a0d10;border:1px solid #5a0e14;border-radius:14px;padding:14px 16px;margin:14px 0;font-size:15px;line-height:1.45;color:#e8e8ec}
-h2.sec{margin:24px 2px 4px;font-size:21px}
-.card{background:var(--card);border:1px solid var(--border);border-radius:18px;padding:16px;margin:12px 0;display:flex;gap:14px}
-.card img{width:72px;height:72px;border-radius:16px;flex:none}
-.card h2{margin:2px 0 4px;font-size:20px}.card p{margin:0 0 12px;color:var(--muted);font-size:15px;line-height:1.4}
-.btns{display:flex;gap:8px;flex-wrap:wrap}
-a.btn{display:inline-block;padding:10px 16px;border-radius:999px;text-decoration:none;font-weight:700;font-size:15px}
-a.ios{background:var(--red);color:#fff}a.and{background:#1e1e24;color:#fff;border:1px solid var(--border)}
-.note{font-size:13px;color:var(--muted);text-align:center;margin-top:22px;line-height:1.5}
-</style>
-</head>
-<body>
-<header>
-<img src="icons/blackout.png" alt="Blackout Store icon">
-<h1>BLACKOUT STORE</h1>
-<p>Free apps &amp; games — no account, no ads</p>
-</header>
-<main>
-<input class="search" id="q" type="search" placeholder="Search apps &amp; games…" aria-label="Search apps and games">
-<nav class="tiles">
-<a class="tile hot" href="#featured"><span>★</span>Featured</a>
-<a class="tile" href="#featured"><span>⊞</span>Apps</a>
-<a class="tile" href="#games"><span>✦</span>Games</a>
-<a class="tile" href="#store"><span>⬇</span>Store</a>
-</nav>
-<div class="tip"><strong>iPhone:</strong> tap a red button to open the web version. To keep it like a real app, tap <strong>Share → Add to Home Screen</strong>.<br><strong>Android:</strong> tap an Android APK button to download the app.</div>
-
-<h2 class="sec" id="featured">Featured Apps</h2>
-<section class="card" data-name="ham listener dmr radio talkgroups repeaters d-star p25">
-<img src="icons/ham-listener-dmr.png" alt="">
-<div>
-<h2>Ham Listener DMR</h2>
-<p>Listen to DMR talkgroups over the internet, search worldwide talkgroups and repeaters. No licence needed to listen, receive-only.</p>
-<div class="btns">
-<a class="btn ios" href="ham/">Open on iPhone</a>
-<a class="btn and" href="https://github.com/Dk-deer-slayer/apps/releases/download/ham-listener-dmr-v1.1/HamListenerDMR.apk">Android APK</a>
-</div></div>
-</section>
-
-<section class="card" data-name="deer hunting roar species moon wind log">
-<img src="icons/deer-hunting.png" alt="">
-<div>
-<h2>Deer Slayer Hunting</h2>
-<p>NZ deer species guide, roar calendar, sunrise/sunset and moon phase, wind compass and hunt log. Works offline.</p>
-<div class="btns">
-<a class="btn ios" href="hunting/">Open on iPhone</a>
-<a class="btn and" href="https://github.com/Dk-deer-slayer/apps/releases/download/deer-hunting-v1.1/DeerSlayerHunting.apk">Android APK</a>
-</div></div>
-</section>
-
-<section class="card" data-name="fishing tides species knots catch log">
-<img src="icons/nz-fishing.png" alt="">
-<div>
-<h2>NZ Fishing</h2>
-<p>Tide estimates for 10 NZ ports, moon and solunar bite times, species and knot guides, and a catch log.</p>
-<div class="btns">
-<a class="btn ios" href="fishing/">Open on iPhone</a>
-<a class="btn and" href="https://github.com/Dk-deer-slayer/apps/releases/download/nz-fishing-v1.1/NZFishing.apk">Android APK</a>
-</div></div>
-</section>
-
-<section class="card" data-name="toolbox torch morse converter compass level timer">
-<img src="icons/toolbox-nz.png" alt="">
-<div>
-<h2>Toolbox NZ</h2>
-<p>Torch, Morse code, unit converter, compass, bubble level and timer — five offline tools in one.</p>
-<div class="btns">
-<a class="btn ios" href="toolbox/">Open on iPhone</a>
-<a class="btn and" href="https://github.com/Dk-deer-slayer/apps/releases/download/toolbox-nz-v1.2/ToolboxNZ.apk">Android APK</a>
-</div></div>
-</section>
-
-<section class="card" data-name="blackout ai chat train brain offline">
-<img src="icons/blackout-ai.png" alt="">
-<div>
-<h2>Blackout AI</h2>
-<p>Your own AI, trained by you. Brain runs fully on your Android phone — no account, no API key, works offline. Name it, set its attitude, teach it facts and answers.</p>
-<div class="btns">
-<a class="btn ios" href="ai/">About</a>
-<a class="btn and" href="https://github.com/Dk-deer-slayer/apps/releases/download/blackout-ai-v1.7.9/BlackoutAI.apk">Android APK</a>
-</div></div>
-</section>
-
-<h2 class="sec" id="games">Popular Games</h2>
-<section class="card" data-name="flappy kiwi game">
-<img src="icons/flappy.png" alt="">
-<div>
-<h2>Flappy Kiwi</h2>
-<p>Tap to flap the kiwi through the pipes. How far can you get before the sky turns to dusk?</p>
-<div class="btns">
-<a class="btn ios" href="flappy/">Play on iPhone</a>
-<a class="btn and" href="https://github.com/Dk-deer-slayer/apps/releases/download/flappy-kiwi-v1.0/FlappyKiwi.apk">Android APK</a>
-</div></div>
-</section>
-
-<section class="card" data-name="possum whack game">
-<img src="icons/possum-whack.png" alt="">
-<div>
-<h2>Possum Whack</h2>
-<p>Whack the possums popping out of the stumps, chain combos, grab the golden one — but don't whack the kiwi!</p>
-<div class="btns">
-<a class="btn ios" href="possum/">Play on iPhone</a>
-<a class="btn and" href="https://github.com/Dk-deer-slayer/apps/releases/download/possum-whack-v1.1/PossumWhack.apk">Android APK</a>
-</div></div>
-</section>
-
-<section class="card" data-name="kiwi runner game">
-<img src="icons/kiwi-runner.png" alt="">
-<div>
-<h2>Kiwi Runner</h2>
-<p>Run the kiwi through the bush at dusk — jump the logs, duck the branches, collect the worms.</p>
-<div class="btns">
-<a class="btn ios" href="runner/">Play on iPhone</a>
-<a class="btn and" href="https://github.com/Dk-deer-slayer/apps/releases/download/kiwi-runner-v1.1/KiwiRunner.apk">Android APK</a>
-</div></div>
-</section>
-
-<section class="card" data-name="kiwi snake game worms berries">
-<img src="icons/kiwi-snake.png" alt="">
-<div>
-<h2>Kiwi Snake</h2>
-<p>Snake in the NZ bush at night — eat the worms, chase the berries, mind the walls.</p>
-<div class="btns">
-<a class="btn ios" href="snake/">Play on iPhone</a>
-<a class="btn and" href="https://github.com/Dk-deer-slayer/apps/releases/download/kiwi-snake-v1.1/KiwiSnake.apk">Android APK</a>
-</div></div>
-</section>
-
-<section class="card" data-name="memory match cards animals kiwi tui kea game">
-<img src="icons/bush-memory.png" alt="">
-<div>
-<h2>Bush Memory Match</h2>
-<p>Flip the fern cards and match pairs of NZ animals across three levels.</p>
-<div class="btns">
-<a class="btn ios" href="memory/">Play on iPhone</a>
-<a class="btn and" href="https://github.com/Dk-deer-slayer/apps/releases/download/bush-memory-v1.1/BushMemory.apk">Android APK</a>
-</div></div>
-</section>
-
-<section class="card" data-name="deer dash runner lanes apples game">
-<img src="icons/deer-dash.png" alt="">
-<div>
-<h2>Deer Dash</h2>
-<p>3-lane deer runner at dawn — dodge the trees, jump the logs, collect the apples.</p>
-<div class="btns">
-<a class="btn ios" href="dash/">Play on iPhone</a>
-<a class="btn and" href="https://github.com/Dk-deer-slayer/apps/releases/download/deer-dash-v1.0/DeerDash.apk">Android APK</a>
-</div></div>
-</section>
-
-<section class="card" data-name="bush defence tower defence pests trap spotlight waves game">
-<img src="icons/bush-defence.png" alt="">
-<div>
-<h2>Bush Defence</h2>
-<p>Tower defence in the bush — place traps, spotlights and fences to stop pests reaching the kiwi nest.</p>
-<div class="btns">
-<a class="btn ios" href="defence/">Play on iPhone</a>
-<a class="btn and" href="https://github.com/Dk-deer-slayer/apps/releases/download/bush-defence-v1.0/BushDefence.apk">Android APK</a>
-</div></div>
-</section>
-
-<section class="card" data-name="trout fishing cast reel river salmon game">
-<img src="icons/trout-fishing.png" alt="">
-<div>
-<h2>Trout Fishing</h2>
-<p>Drag back, cast into the deep hole, strike and play the tension meter to land the big one.</p>
-<div class="btns">
-<a class="btn ios" href="trout/">Play on iPhone</a>
-<a class="btn and" href="https://github.com/Dk-deer-slayer/apps/releases/download/trout-fishing-v1.1/TroutFishing.apk">Android APK</a>
-</div></div>
-</section>
-
-<section class="card" data-name="deer target range archery bow arrow wind game">
-<img src="icons/deer-range.png" alt="">
-<div>
-<h2>Deer Target Range</h2>
-<p>Steel deer targets, real wind, shaky arm — drag to aim, release to loose, hit the bullseye.</p>
-<div class="btns">
-<a class="btn ios" href="range/">Play on iPhone</a>
-<a class="btn and" href="https://github.com/Dk-deer-slayer/apps/releases/download/deer-range-v1.0/DeerTargetRange.apk">Android APK</a>
-</div></div>
-</section>
-
-<section class="card" data-name="kiwi brick breaker paddle ball power ups game">
-<img src="icons/kiwi-bricks.png" alt="">
-<div>
-<h2>Kiwi Brick Breaker</h2>
-<p>Smash kiwi, fern and antler brick layouts — catch power-ups and keep the ball alive.</p>
-<div class="btns">
-<a class="btn ios" href="bricks/">Play on iPhone</a>
-<a class="btn and" href="https://github.com/Dk-deer-slayer/apps/releases/download/kiwi-bricks-v1.0/KiwiBrickBreaker.apk">Android APK</a>
-</div></div>
-</section>
-
-<section class="card" data-name="bush brawl fight night fighting combo punch kick game">
-<img src="icons/bush-brawl.png" alt="">
-<div>
-<h2>Bush Brawl: Fight Night</h2>
-<p>Arcade fighter: pick your fighter, chain combos, launch and juggle, take down the champion.</p>
-<div class="btns">
-<a class="btn ios" href="brawl/">Play on iPhone</a>
-<a class="btn and" href="https://github.com/Dk-deer-slayer/apps/releases/download/bush-brawl-v1.0/BushBrawl.apk">Android APK</a>
-</div></div>
-</section>
-
-<section class="card" data-name="possum patrol shooter spotlight aim fire headshot game">
-<img src="icons/possum-patrol.png" alt="">
-<div>
-<h2>Possum Patrol</h2>
-<p>Spotlight shooter: pests poof into stars — but protect the kiwi and tui.</p>
-<div class="btns">
-<a class="btn ios" href="patrol/">Play on iPhone</a>
-<a class="btn and" href="https://github.com/Dk-deer-slayer/apps/releases/download/possum-patrol-v1.0/PossumPatrol.apk">Android APK</a>
-</div></div>
-</section>
-
-<section class="card" data-name="bush survival survivor campfire shelter gather craft game">
-<img src="icons/bush-survival.png" alt="">
-<div>
-<h2>Bush Survival</h2>
-<p>Gather, build a fire and shelter, and survive as many bush nights as you can.</p>
-<div class="btns">
-<a class="btn ios" href="survival/">Play on iPhone</a>
-<a class="btn and" href="https://github.com/Dk-deer-slayer/apps/releases/download/bush-survival-v1.0/BushSurvival.apk">Android APK</a>
-</div></div>
-</section>
-
-<section class="card" data-name="blackout messenger chat messages encrypted friends stories calls social">
-<img src="icons/blackout-messenger.png" alt="">
-<div>
-<h2>Blackout Messenger</h2>
-<p>Encrypted messaging, stories, photos + call ringing — free server, friend codes, no signup.</p>
-<div class="btns">
-<a class="btn ios" href="messenger/">About / iPhone info</a>
-<a class="btn and" href="https://github.com/Dk-deer-slayer/apps/releases/download/blackout-messenger-v1.0/BlackoutMessenger.apk">Android APK</a>
-</div></div>
-</section>
-
-<section class="card" data-name="blackout clips reels short video stories live friends social">
-<img src="icons/blackout-clips.png" alt="">
-<div>
-<h2>Blackout Clips</h2>
-<p>Short clips, stories and video-only lives with your mates — free server, unique username + password.</p>
-<div class="btns">
-<a class="btn ios" href="clips/">About / iPhone info</a>
-<a class="btn and" href="https://github.com/Dk-deer-slayer/apps/releases/download/blackout-clips-v1.10/BlackoutClips.apk">Android APK</a>
-</div></div>
-</section>
-
-<section class="card" data-name="blackout browser tools">
-<img src="icons/blackout-browser.png" alt="">
-<div>
-<h2>Blackout Browser</h2>
-<p>Fast black/red browser — tabs, bookmarks, private mode.</p>
-<div class="btns">
-<a class="btn and" href="https://github.com/Dk-deer-slayer/apps/releases/download/blackout-browser-v1.4/BlackoutBrowser.apk">Android APK</a>
-</div></div>
-</section>
-
-<section class="card" data-name="blackout vault tools">
-<img src="icons/blackout-vault.png" alt="">
-<div>
-<h2>Blackout Vault</h2>
-<p>PIN-locked encrypted notes, photos + files.</p>
-<div class="btns">
-<a class="btn and" href="https://github.com/Dk-deer-slayer/apps/releases/download/blackout-vault-v1.0/BlackoutVault.apk">Android APK</a>
-</div></div>
-</section>
-
-<section class="card" data-name="blackout weather tools worldwide">
-<img src="icons/blackout-weather.png" alt="">
-<div>
-<h2>Blackout Weather</h2>
-<p>Weather worldwide — search any city, NZ towns built in, hourly + 7-day.</p>
-<div class="btns">
-<a class="btn and" href="https://github.com/Dk-deer-slayer/apps/releases/download/blackout-weather-v1.2/BlackoutWeather.apk">Android APK</a>
-</div></div>
-</section>
-
-<section class="card" data-name="blackout music tools">
-<img src="icons/blackout-music.png" alt="">
-<div>
-<h2>Blackout Music</h2>
-<p>Your music, black/red — playlists, radio, podcasts, YouTube song links.</p>
-<div class="btns">
-<a class="btn and" href="https://github.com/Dk-deer-slayer/apps/releases/download/blackout-music-v1.5/BlackoutMusic.apk">Android APK</a>
-</div></div>
-</section>
-
-<section class="card" data-name="blackout camera tools">
-<img src="icons/blackout-camera.png" alt="">
-<div>
-<h2>Blackout Camera</h2>
-<p>Photo + video — flip, flash, tap focus, timer, grid.</p>
-<div class="btns">
-<a class="btn and" href="https://github.com/Dk-deer-slayer/apps/releases/download/blackout-camera-v1.2/BlackoutCamera.apk">Android APK</a>
-</div></div>
-</section>
-
-<section class="card" data-name="blackout maps tools">
-<img src="icons/blackout-maps.png" alt="">
-<div>
-<h2>Blackout Maps</h2>
-<p>Worldwide map with 3D tilted navigation behind your ute, buildings, turn-by-turn steps and voice prompts.</p>
-<div class="btns">
-<a class="btn and" href="https://github.com/Dk-deer-slayer/apps/releases/download/blackout-maps-v1.6/BlackoutMaps.apk">Android APK</a>
-</div></div>
-</section>
-
-<section class="card" data-name="blackout mail tools">
-<img src="icons/blackout-mail.png" alt="">
-<div>
-<h2>Blackout Mail</h2>
-<p>Local inbox + compose; send via your mail app. No server account.</p>
-<div class="btns">
-<a class="btn and" href="https://github.com/Dk-deer-slayer/apps/releases/download/blackout-mail-v1.0/BlackoutMail.apk">Android APK</a>
-</div></div>
-</section>
-
-<section class="card" data-name="blackout calendar tools">
-<img src="icons/blackout-calendar.png" alt="">
-<div>
-<h2>Blackout Calendar</h2>
-<p>Month, agenda, reminders, NZ public holidays.</p>
-<div class="btns">
-<a class="btn and" href="https://github.com/Dk-deer-slayer/apps/releases/download/blackout-calendar-v1.0/BlackoutCalendar.apk">Android APK</a>
-</div></div>
-</section>
-
-
-<section class="card" data-name="blackout gallery tools">
-<img src="icons/blackout-gallery.png" alt="">
-<div>
-<h2>Blackout Gallery</h2>
-<p>Photos + videos, albums, favourites, search.</p>
-<div class="btns">
-<a class="btn and" href="https://github.com/Dk-deer-slayer/apps/releases/download/blackout-gallery-v1.1/BlackoutGallery.apk">Android APK</a>
-</div></div>
-</section>
-
-<section class="card" data-name="blackout clock tools">
-<img src="icons/blackout-clock.png" alt="">
-<div>
-<h2>Blackout Clock</h2>
-<p>World clock, alarms, stopwatch, timer.</p>
-<div class="btns">
-<a class="btn and" href="https://github.com/Dk-deer-slayer/apps/releases/download/blackout-clock-v1.1/BlackoutClock.apk">Android APK</a>
-</div></div>
-</section>
-
-<section class="card" data-name="blackout notes tools">
-<img src="icons/blackout-notes.png" alt="">
-<div>
-<h2>Blackout Notes</h2>
-<p>Notes + checklists, pin, colours, reminders.</p>
-<div class="btns">
-<a class="btn and" href="https://github.com/Dk-deer-slayer/apps/releases/download/blackout-notes-v1.3/BlackoutNotes.apk">Android APK</a>
-</div></div>
-</section>
-
-<h2 class="sec" id="store">Android Store</h2>
-<section class="card" data-name="blackout store android">
-<img src="icons/blackout.png" alt="">
-<div>
-<h2>Blackout Store</h2>
-<p>Android only: install everything above from one store and get updates automatically.</p>
-<div class="btns">
-<a class="btn and" href="https://github.com/Dk-deer-slayer/apps/releases/download/blackout-store-v1.9.19/BlackoutStore.apk">Android APK</a>
-</div></div>
-</section>
-
-<p class="note">All apps are free, with no accounts and no ads.</p>
-</main>
+:root{--bg:#0a0a0c;--card:#151519;--ink:#fff;--muted:#a7a7b2;--red:#e81820;--border:#2b2b33}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif}
+a{color:inherit} .wrap{max-width:1120px;margin:auto;padding:0 18px 56px}
+.hero{text-align:center;padding:54px 18px 34px;background:radial-gradient(ellipse at 50% -10%,#4a0d13 0,#1a0508 42%,var(--bg) 72%)}
+.hero img{width:132px;height:132px;border-radius:30px;box-shadow:0 0 44px rgba(232,24,32,.45)}
+.eyebrow{color:#ff5961;font-weight:800;letter-spacing:.18em;font-size:12px;margin:22px 0 8px}
+h1{font-size:clamp(42px,8vw,76px);line-height:.95;margin:0;letter-spacing:-.03em}h1 em{color:var(--red);font-style:normal}
+.lede{color:#d7d7df;font-size:clamp(17px,2.6vw,22px);line-height:1.45;max-width:760px;margin:18px auto}
+.cta{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin:26px 0 14px}
+.big{background:var(--red);color:#fff;text-decoration:none;font-weight:900;font-size:18px;padding:16px 28px;border-radius:999px;box-shadow:0 10px 34px rgba(232,24,32,.35)}
+.big.ghost{background:#1c1c22;border:1px solid var(--border);box-shadow:none}
+.stats{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:24px}.stat{background:rgba(255,255,255,.05);border:1px solid var(--border);border-radius:16px;padding:12px 18px;min-width:118px}.stat b{display:block;font-size:24px}.stat span{color:var(--muted);font-size:13px}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px;margin:28px 0}.step,.note{background:var(--card);border:1px solid var(--border);border-radius:18px;padding:18px;line-height:1.5;color:#dedee5}.step b{color:#fff}.num{display:inline-grid;place-items:center;width:30px;height:30px;border-radius:50%;background:var(--red);font-weight:900;margin-bottom:10px}
+h2.sec{font-size:28px;margin:38px 0 14px}h2.sec span{color:var(--muted);font-size:16px}
+.search{width:100%;padding:16px 20px;border-radius:999px;border:1.5px solid var(--red);background:var(--card);color:#fff;font-size:17px;outline:none}
+.chips{display:flex;gap:8px;overflow-x:auto;padding:14px 0 4px}.chip{flex:none;border:1px solid var(--border);background:#1a1a20;color:#ddd;border-radius:999px;padding:10px 18px;font-weight:800;cursor:pointer}.chip.on{background:var(--red);border-color:var(--red);color:#fff}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:12px}
+.card{background:var(--card);border:1px solid var(--border);border-radius:20px;padding:16px;display:flex;gap:14px}.card.feat{border-color:#5a1117;background:linear-gradient(145deg,#1d1115,#151519)}
+.card img{width:72px;height:72px;border-radius:17px;flex:none}.grow{min-width:0;flex:1}.row{display:flex;gap:8px;align-items:start;justify-content:space-between}
+h3{margin:1px 0 5px;font-size:19px;line-height:1.15}.card p{margin:0;color:var(--muted);line-height:1.4;font-size:14.5px}.meta{color:#777784;font-size:12.5px;margin:9px 0}
+.badge{flex:none;font-size:11px;font-weight:900;border-radius:999px;padding:4px 8px}.free{background:#12351f;color:#62e58c}.coin{background:#3a2c08;color:#ffd34d}.lock{background:#321318;color:#ff7b82}
+.btns{display:flex;gap:8px;flex-wrap:wrap}.btn{text-decoration:none;font-weight:800;font-size:14px;padding:9px 14px;border-radius:999px}.primary{background:var(--red);color:#fff}.ghost{background:#22222a;border:1px solid var(--border)}
+.note{margin-top:34px}.note h2{margin-top:0}footer{text-align:center;color:var(--muted);padding:34px 18px;line-height:1.6}
+.hide{display:none!important}@media(max-width:480px){.grid{grid-template-columns:1fr}.card img{width:62px;height:62px}.hero{padding-top:36px}}
+</style></head><body>
+<header class="hero"><img src="icons/blackout.png" alt="Blackout Store logo"><div class="eyebrow">YOUR PHONE. YOUR APPS.</div>
+<h1>BLACKOUT<br><em>STORE</em></h1><p class="lede">32 apps &amp; games in one free store — encrypted Messenger, Clips, worldwide Maps &amp; Weather, Music, Browser, real 3D games, ham radio and the phone essentials.</p>
+<div class="cta"><a class="big" href="https://github.com/Dk-deer-slayer/apps/releases/download/blackout-store-v1.9.19/BlackoutStore.apk">⬇ Download Blackout Store</a><a class="big ghost" href="#apps">Browse all 32</a></div>
+<div>Android · v1.9.19 · Free to start</div>
+<div class="stats"><div class="stat"><b>32</b><span>apps &amp; games</span></div><div class="stat"><b>13</b><span>games</span></div><div class="stat"><b>16</b><span>tools</span></div><div class="stat"><b>$0</b><span>to start</span></div></div></header>
+<main class="wrap">
+<section class="steps"><div class="step"><span class="num">1</span><br><b>Download the Store</b><br>Tap the red button above on your Android phone.</div>
+<div class="step"><span class="num">2</span><br><b>Install it</b><br>Open the downloaded file and allow installs from your browser if Android asks. Play Protect may warn because the Store installs other apps — tap More details → Install anyway.</div>
+<div class="step"><span class="num">3</span><br><b>Pick your apps</b><br>Install, update and earn coins for premium games, all inside Blackout Store.</div>
+<div class="step"><span class="num">i</span><br><b>On iPhone?</b><br>Open a Web / iPhone version below, then Share → Add to Home Screen.</div></section>
+<h2 class="sec">Featured</h2><div class="grid"><article class="card feat" data-cat="Social" data-name="blackout messenger social encrypted messaging + real voice/video calls — friend requests + qr codes">
+<img loading="lazy" src="icons/blackout-messenger.png" alt="Blackout Messenger icon"><div class="grow"><div class="row"><h3>Blackout Messenger</h3><span class="badge free">Free</span></div>
+<p>Encrypted messaging + real voice/video calls — friend requests + QR codes</p><div class="meta">Social · v1.26</div><div class="btns"><a class="btn primary" href="https://github.com/Dk-deer-slayer/apps/releases/download/blackout-messenger-v1.26/BlackoutMessenger.apk">Android APK</a><a class="btn ghost" href="messenger/">Web / iPhone</a></div></div></article><article class="card feat" data-cat="Social" data-name="blackout clips social short clips, stories + video-only lives with your mates — free server, friend codes">
+<img loading="lazy" src="icons/blackout-clips.png" alt="Blackout Clips icon"><div class="grow"><div class="row"><h3>Blackout Clips</h3><span class="badge free">Free</span></div>
+<p>Short clips, stories + video-only lives with your mates — free server, friend codes</p><div class="meta">Social · v1.10</div><div class="btns"><a class="btn primary" href="https://github.com/Dk-deer-slayer/apps/releases/download/blackout-clips-v1.10/BlackoutClips.apk">Android APK</a><a class="btn ghost" href="clips/">Web / iPhone</a></div></div></article><article class="card feat" data-cat="Tools" data-name="blackout maps tools worldwide maps — 3d nav behind your ute, buildings, voice turns">
+<img loading="lazy" src="icons/blackout-maps.png" alt="Blackout Maps icon"><div class="grow"><div class="row"><h3>Blackout Maps</h3><span class="badge free">Free</span></div>
+<p>Worldwide maps — 3D nav behind your ute, buildings, voice turns</p><div class="meta">Tools · v1.6</div><div class="btns"><a class="btn primary" href="https://github.com/Dk-deer-slayer/apps/releases/download/blackout-maps-v1.6/BlackoutMaps.apk">Android APK</a></div></div></article><article class="card feat" data-cat="Tools" data-name="blackout music tools spotify-style player — playlists, radio, podcasts, youtube links">
+<img loading="lazy" src="icons/blackout-music.png" alt="Blackout Music icon"><div class="grow"><div class="row"><h3>Blackout Music</h3><span class="badge free">Free</span></div>
+<p>Spotify-style player — playlists, radio, podcasts, YouTube links</p><div class="meta">Tools · v1.5</div><div class="btns"><a class="btn primary" href="https://github.com/Dk-deer-slayer/apps/releases/download/blackout-music-v1.5/BlackoutMusic.apk">Android APK</a></div></div></article><article class="card feat" data-cat="Games" data-name="bush brawl: fight night games real 3d arena fighter — joystick, orbit camera, unlockable fighters">
+<img loading="lazy" src="icons/bush-brawl.png" alt="Bush Brawl: Fight Night icon"><div class="grow"><div class="row"><h3>Bush Brawl: Fight Night</h3><span class="badge coin">800 coins</span></div>
+<p>REAL 3D arena fighter — joystick, orbit camera, unlockable fighters</p><div class="meta">Games · v1.2</div><div class="btns"><a class="btn primary" href="https://github.com/Dk-deer-slayer/apps/releases/download/bush-brawl-v1.2/BushBrawl.apk">Android APK</a><a class="btn ghost" href="brawl/">Web / iPhone</a></div></div></article><article class="card feat" data-cat="Games" data-name="bush survival games real 3d bush survival revamp - garden, bees, watchtower, difficulty">
+<img loading="lazy" src="icons/bush-survival.png" alt="Bush Survival icon"><div class="grow"><div class="row"><h3>Bush Survival</h3><span class="badge coin">600 coins</span></div>
+<p>REAL 3D bush survival revamp - garden, bees, watchtower, difficulty</p><div class="meta">Games · v1.3</div><div class="btns"><a class="btn primary" href="https://github.com/Dk-deer-slayer/apps/releases/download/bush-survival-v1.3/BushSurvival.apk">Android APK</a><a class="btn ghost" href="survival/">Web / iPhone</a></div></div></article><article class="card feat" data-cat="Games" data-name="flappy kiwi games flap the kiwi through the pipes — how far can you get?">
+<img loading="lazy" src="icons/flappy.png" alt="Flappy Kiwi icon"><div class="grow"><div class="row"><h3>Flappy Kiwi</h3><span class="badge free">Free</span></div>
+<p>Flap the kiwi through the pipes — how far can you get?</p><div class="meta">Games · v1.2</div><div class="btns"><a class="btn primary" href="https://github.com/Dk-deer-slayer/apps/releases/download/flappy-kiwi-v1.2/FlappyKiwi.apk">Android APK</a><a class="btn ghost" href="flappy/">Web / iPhone</a></div></div></article><article class="card feat" data-cat="Radio" data-name="ham listener dmr radio listen to dmr talkgroups — worldwide search">
+<img loading="lazy" src="icons/ham-listener-dmr.png" alt="Ham Listener DMR icon"><div class="grow"><div class="row"><h3>Ham Listener DMR</h3><span class="badge free">Free</span></div>
+<p>Listen to DMR talkgroups — worldwide search</p><div class="meta">Radio · v1.1</div><div class="btns"><a class="btn primary" href="https://github.com/Dk-deer-slayer/apps/releases/download/ham-listener-dmr-v1.1/HamListenerDMR.apk">Android APK</a><a class="btn ghost" href="ham/">Web / iPhone</a></div></div></article></div>
+<h2 class="sec" id="apps">All apps &amp; games</h2>
+<input class="search" id="q" type="search" placeholder="Search 32 apps &amp; games…" aria-label="Search apps">
+<div class="chips"><button class="chip on" data-filter="All">All</button><button class="chip" data-filter="Social">Social</button><button class="chip" data-filter="Tools">Tools</button><button class="chip" data-filter="Games">Games</button><button class="chip" data-filter="Radio">Radio</button></div>
+<h2 class="sec" data-sec="Social">Social <span>2</span></h2><div class="grid"><article class="card" data-cat="Social" data-name="blackout messenger social encrypted messaging + real voice/video calls — friend requests + qr codes">
+<img loading="lazy" src="icons/blackout-messenger.png" alt="Blackout Messenger icon"><div class="grow"><div class="row"><h3>Blackout Messenger</h3><span class="badge free">Free</span></div>
+<p>Encrypted messaging + real voice/video calls — friend requests + QR codes</p><div class="meta">Social · v1.26</div><div class="btns"><a class="btn primary" href="https://github.com/Dk-deer-slayer/apps/releases/download/blackout-messenger-v1.26/BlackoutMessenger.apk">Android APK</a><a class="btn ghost" href="messenger/">Web / iPhone</a></div></div></article><article class="card" data-cat="Social" data-name="blackout clips social short clips, stories + video-only lives with your mates — free server, friend codes">
+<img loading="lazy" src="icons/blackout-clips.png" alt="Blackout Clips icon"><div class="grow"><div class="row"><h3>Blackout Clips</h3><span class="badge free">Free</span></div>
+<p>Short clips, stories + video-only lives with your mates — free server, friend codes</p><div class="meta">Social · v1.10</div><div class="btns"><a class="btn primary" href="https://github.com/Dk-deer-slayer/apps/releases/download/blackout-clips-v1.10/BlackoutClips.apk">Android APK</a><a class="btn ghost" href="clips/">Web / iPhone</a></div></div></article></div><h2 class="sec" data-sec="Tools">Tools <span>15</span></h2><div class="grid"><article class="card" data-cat="Tools" data-name="deer slayer hunting tools nz deer guide, roar calendar, sun/moon, hunt log">
+<img loading="lazy" src="icons/deer-hunting.png" alt="Deer Slayer Hunting icon"><div class="grow"><div class="row"><h3>Deer Slayer Hunting</h3><span class="badge free">Free</span></div>
+<p>NZ deer guide, roar calendar, sun/moon, hunt log</p><div class="meta">Tools · v1.1</div><div class="btns"><a class="btn primary" href="https://github.com/Dk-deer-slayer/apps/releases/download/deer-hunting-v1.1/DeerSlayerHunting.apk">Android APK</a><a class="btn ghost" href="hunting/">Web / iPhone</a></div></div></article><article class="card" data-cat="Tools" data-name="nz fishing tools tide estimates, species and knot guides, catch log">
+<img loading="lazy" src="icons/nz-fishing.png" alt="NZ Fishing icon"><div class="grow"><div class="row"><h3>NZ Fishing</h3><span class="badge free">Free</span></div>
+<p>Tide estimates, species and knot guides, catch log</p><div class="meta">Tools · v1.1</div><div class="btns"><a class="btn primary" href="https://github.com/Dk-deer-slayer/apps/releases/download/nz-fishing-v1.1/NZFishing.apk">Android APK</a><a class="btn ghost" href="fishing/">Web / iPhone</a></div></div></article><article class="card" data-cat="Tools" data-name="toolbox nz tools torch, morse + mp3, converter, compass, level, timer">
+<img loading="lazy" src="icons/toolbox-nz.png" alt="Toolbox NZ icon"><div class="grow"><div class="row"><h3>Toolbox NZ</h3><span class="badge free">Free</span></div>
+<p>Torch, Morse + MP3, converter, compass, level, timer</p><div class="meta">Tools · v1.2</div><div class="btns"><a class="btn primary" href="https://github.com/Dk-deer-slayer/apps/releases/download/toolbox-nz-v1.2/ToolboxNZ.apk">Android APK</a><a class="btn ghost" href="toolbox/">Web / iPhone</a></div></div></article><article class="card" data-cat="Tools" data-name="blackout ai tools your own ai — access code required, store-style accounts, owner-locked developer tools">
+<img loading="lazy" src="icons/blackout-ai.png" alt="Blackout AI icon"><div class="grow"><div class="row"><h3>Blackout AI</h3><span class="badge lock">Access code</span></div>
+<p>Your own AI — access code required, store-style accounts, owner-locked developer tools</p><div class="meta">Tools · v1.7.9</div><div class="btns"><a class="btn primary" href="https://github.com/Dk-deer-slayer/apps/releases/download/blackout-ai-v1.7.9/BlackoutAI.apk">Android APK</a><a class="btn ghost" href="ai/">Web / iPhone</a></div></div></article><article class="card" data-cat="Tools" data-name="blackout browser tools fast black/red browser — tabs, bookmarks, private mode">
+<img loading="lazy" src="icons/blackout-browser.png" alt="Blackout Browser icon"><div class="grow"><div class="row"><h3>Blackout Browser</h3><span class="badge free">Free</span></div>
+<p>Fast black/red browser — tabs, bookmarks, private mode</p><div class="meta">Tools · v1.4</div><div class="btns"><a class="btn primary" href="https://github.com/Dk-deer-slayer/apps/releases/download/blackout-browser-v1.4/BlackoutBrowser.apk">Android APK</a></div></div></article><article class="card" data-cat="Tools" data-name="blackout vault tools pin-locked encrypted notes, photos + files">
+<img loading="lazy" src="icons/blackout-vault.png" alt="Blackout Vault icon"><div class="grow"><div class="row"><h3>Blackout Vault</h3><span class="badge free">Free</span></div>
+<p>PIN-locked encrypted notes, photos + files</p><div class="meta">Tools · v1.0</div><div class="btns"><a class="btn primary" href="https://github.com/Dk-deer-slayer/apps/releases/download/blackout-vault-v1.0/BlackoutVault.apk">Android APK</a></div></div></article><article class="card" data-cat="Tools" data-name="blackout weather tools weather worldwide — search any city, nz towns built in">
+<img loading="lazy" src="icons/blackout-weather.png" alt="Blackout Weather icon"><div class="grow"><div class="row"><h3>Blackout Weather</h3><span class="badge free">Free</span></div>
+<p>Weather worldwide — search any city, NZ towns built in</p><div class="meta">Tools · v1.2</div><div class="btns"><a class="btn primary" href="https://github.com/Dk-deer-slayer/apps/releases/download/blackout-weather-v1.2/BlackoutWeather.apk">Android APK</a></div></div></article><article class="card" data-cat="Tools" data-name="blackout music tools spotify-style player — playlists, radio, podcasts, youtube links">
+<img loading="lazy" src="icons/blackout-music.png" alt="Blackout Music icon"><div class="grow"><div class="row"><h3>Blackout Music</h3><span class="badge free">Free</span></div>
+<p>Spotify-style player — playlists, radio, podcasts, YouTube links</p><div class="meta">Tools · v1.5</div><div class="btns"><a class="btn primary" href="https://github.com/Dk-deer-slayer/apps/releases/download/blackout-music-v1.5/BlackoutMusic.apk">Android APK</a></div></div></article><article class="card" data-cat="Tools" data-name="blackout camera tools photo + video camera — flip, flash, tap focus">
+<img loading="lazy" src="icons/blackout-camera.png" alt="Blackout Camera icon"><div class="grow"><div class="row"><h3>Blackout Camera</h3><span class="badge free">Free</span></div>
+<p>Photo + video camera — flip, flash, tap focus</p><div class="meta">Tools · v1.2</div><div class="btns"><a class="btn primary" href="https://github.com/Dk-deer-slayer/apps/releases/download/blackout-camera-v1.2/BlackoutCamera.apk">Android APK</a></div></div></article><article class="card" data-cat="Tools" data-name="blackout maps tools worldwide maps — 3d nav behind your ute, buildings, voice turns">
+<img loading="lazy" src="icons/blackout-maps.png" alt="Blackout Maps icon"><div class="grow"><div class="row"><h3>Blackout Maps</h3><span class="badge free">Free</span></div>
+<p>Worldwide maps — 3D nav behind your ute, buildings, voice turns</p><div class="meta">Tools · v1.6</div><div class="btns"><a class="btn primary" href="https://github.com/Dk-deer-slayer/apps/releases/download/blackout-maps-v1.6/BlackoutMaps.apk">Android APK</a></div></div></article><article class="card" data-cat="Tools" data-name="blackout mail tools local inbox + compose — send via your mail app">
+<img loading="lazy" src="icons/blackout-mail.png" alt="Blackout Mail icon"><div class="grow"><div class="row"><h3>Blackout Mail</h3><span class="badge free">Free</span></div>
+<p>Local inbox + compose — send via your mail app</p><div class="meta">Tools · v1.0</div><div class="btns"><a class="btn primary" href="https://github.com/Dk-deer-slayer/apps/releases/download/blackout-mail-v1.0/BlackoutMail.apk">Android APK</a></div></div></article><article class="card" data-cat="Tools" data-name="blackout calendar tools month, agenda, reminders, nz holidays">
+<img loading="lazy" src="icons/blackout-calendar.png" alt="Blackout Calendar icon"><div class="grow"><div class="row"><h3>Blackout Calendar</h3><span class="badge free">Free</span></div>
+<p>Month, agenda, reminders, NZ holidays</p><div class="meta">Tools · v1.0</div><div class="btns"><a class="btn primary" href="https://github.com/Dk-deer-slayer/apps/releases/download/blackout-calendar-v1.0/BlackoutCalendar.apk">Android APK</a></div></div></article><article class="card" data-cat="Tools" data-name="blackout gallery tools photos + videos — albums, favourites, search">
+<img loading="lazy" src="icons/blackout-gallery.png" alt="Blackout Gallery icon"><div class="grow"><div class="row"><h3>Blackout Gallery</h3><span class="badge free">Free</span></div>
+<p>Photos + videos — albums, favourites, search</p><div class="meta">Tools · v1.1</div><div class="btns"><a class="btn primary" href="https://github.com/Dk-deer-slayer/apps/releases/download/blackout-gallery-v1.1/BlackoutGallery.apk">Android APK</a></div></div></article><article class="card" data-cat="Tools" data-name="blackout clock tools world clock, alarms, stopwatch, timer">
+<img loading="lazy" src="icons/blackout-clock.png" alt="Blackout Clock icon"><div class="grow"><div class="row"><h3>Blackout Clock</h3><span class="badge free">Free</span></div>
+<p>World clock, alarms, stopwatch, timer</p><div class="meta">Tools · v1.1</div><div class="btns"><a class="btn primary" href="https://github.com/Dk-deer-slayer/apps/releases/download/blackout-clock-v1.1/BlackoutClock.apk">Android APK</a></div></div></article><article class="card" data-cat="Tools" data-name="blackout notes tools notes + checklists — pin, colours, reminders">
+<img loading="lazy" src="icons/blackout-notes.png" alt="Blackout Notes icon"><div class="grow"><div class="row"><h3>Blackout Notes</h3><span class="badge free">Free</span></div>
+<p>Notes + checklists — pin, colours, reminders</p><div class="meta">Tools · v1.3</div><div class="btns"><a class="btn primary" href="https://github.com/Dk-deer-slayer/apps/releases/download/blackout-notes-v1.3/BlackoutNotes.apk">Android APK</a></div></div></article></div><h2 class="sec" data-sec="Games">Games <span>13</span></h2><div class="grid"><article class="card" data-cat="Games" data-name="flappy kiwi games flap the kiwi through the pipes — how far can you get?">
+<img loading="lazy" src="icons/flappy.png" alt="Flappy Kiwi icon"><div class="grow"><div class="row"><h3>Flappy Kiwi</h3><span class="badge free">Free</span></div>
+<p>Flap the kiwi through the pipes — how far can you get?</p><div class="meta">Games · v1.2</div><div class="btns"><a class="btn primary" href="https://github.com/Dk-deer-slayer/apps/releases/download/flappy-kiwi-v1.2/FlappyKiwi.apk">Android APK</a><a class="btn ghost" href="flappy/">Web / iPhone</a></div></div></article><article class="card" data-cat="Games" data-name="possum whack games whack the possums, spare the kiwi — 60 seconds!">
+<img loading="lazy" src="icons/possum-whack.png" alt="Possum Whack icon"><div class="grow"><div class="row"><h3>Possum Whack</h3><span class="badge free">Free</span></div>
+<p>Whack the possums, spare the kiwi — 60 seconds!</p><div class="meta">Games · v1.1</div><div class="btns"><a class="btn primary" href="https://github.com/Dk-deer-slayer/apps/releases/download/possum-whack-v1.1/PossumWhack.apk">Android APK</a><a class="btn ghost" href="possum/">Web / iPhone</a></div></div></article><article class="card" data-cat="Games" data-name="kiwi runner games run the kiwi through the bush — jump, duck, collect worms">
+<img loading="lazy" src="icons/kiwi-runner.png" alt="Kiwi Runner icon"><div class="grow"><div class="row"><h3>Kiwi Runner</h3><span class="badge free">Free</span></div>
+<p>Run the kiwi through the bush — jump, duck, collect worms</p><div class="meta">Games · v1.1</div><div class="btns"><a class="btn primary" href="https://github.com/Dk-deer-slayer/apps/releases/download/kiwi-runner-v1.1/KiwiRunner.apk">Android APK</a><a class="btn ghost" href="runner/">Web / iPhone</a></div></div></article><article class="card" data-cat="Games" data-name="kiwi snake games snake in the nz bush — eat worms, chase berries">
+<img loading="lazy" src="icons/kiwi-snake.png" alt="Kiwi Snake icon"><div class="grow"><div class="row"><h3>Kiwi Snake</h3><span class="badge free">Free</span></div>
+<p>Snake in the NZ bush — eat worms, chase berries</p><div class="meta">Games · v1.1</div><div class="btns"><a class="btn primary" href="https://github.com/Dk-deer-slayer/apps/releases/download/kiwi-snake-v1.1/KiwiSnake.apk">Android APK</a><a class="btn ghost" href="snake/">Web / iPhone</a></div></div></article><article class="card" data-cat="Games" data-name="bush memory match games match pairs of nz animals — kiwi, tui, kea and more">
+<img loading="lazy" src="icons/bush-memory.png" alt="Bush Memory Match icon"><div class="grow"><div class="row"><h3>Bush Memory Match</h3><span class="badge free">Free</span></div>
+<p>Match pairs of NZ animals — kiwi, tui, kea and more</p><div class="meta">Games · v1.1</div><div class="btns"><a class="btn primary" href="https://github.com/Dk-deer-slayer/apps/releases/download/bush-memory-v1.1/BushMemory.apk">Android APK</a><a class="btn ghost" href="memory/">Web / iPhone</a></div></div></article><article class="card" data-cat="Games" data-name="deer dash games 3-lane deer runner — dodge trees, collect apples">
+<img loading="lazy" src="icons/deer-dash.png" alt="Deer Dash icon"><div class="grow"><div class="row"><h3>Deer Dash</h3><span class="badge free">Free</span></div>
+<p>3-lane deer runner — dodge trees, collect apples</p><div class="meta">Games · v1.0</div><div class="btns"><a class="btn primary" href="https://github.com/Dk-deer-slayer/apps/releases/download/deer-dash-v1.0/DeerDash.apk">Android APK</a><a class="btn ghost" href="dash/">Web / iPhone</a></div></div></article><article class="card" data-cat="Games" data-name="bush defence games tower defence — stop pests reaching the kiwi nest">
+<img loading="lazy" src="icons/bush-defence.png" alt="Bush Defence icon"><div class="grow"><div class="row"><h3>Bush Defence</h3><span class="badge coin">500 coins</span></div>
+<p>Tower defence — stop pests reaching the kiwi nest</p><div class="meta">Games · v1.0</div><div class="btns"><a class="btn primary" href="https://github.com/Dk-deer-slayer/apps/releases/download/bush-defence-v1.0/BushDefence.apk">Android APK</a><a class="btn ghost" href="defence/">Web / iPhone</a></div></div></article><article class="card" data-cat="Games" data-name="trout fishing games cast, strike and reel in nz trout">
+<img loading="lazy" src="icons/trout-fishing.png" alt="Trout Fishing icon"><div class="grow"><div class="row"><h3>Trout Fishing</h3><span class="badge coin">300 coins</span></div>
+<p>Cast, strike and reel in NZ trout</p><div class="meta">Games · v1.1</div><div class="btns"><a class="btn primary" href="https://github.com/Dk-deer-slayer/apps/releases/download/trout-fishing-v1.1/TroutFishing.apk">Android APK</a><a class="btn ghost" href="trout/">Web / iPhone</a></div></div></article><article class="card" data-cat="Games" data-name="deer target range games archery range — steel deer targets, wind and sway">
+<img loading="lazy" src="icons/deer-range.png" alt="Deer Target Range icon"><div class="grow"><div class="row"><h3>Deer Target Range</h3><span class="badge coin">300 coins</span></div>
+<p>Archery range — steel deer targets, wind and sway</p><div class="meta">Games · v1.0</div><div class="btns"><a class="btn primary" href="https://github.com/Dk-deer-slayer/apps/releases/download/deer-range-v1.0/DeerTargetRange.apk">Android APK</a><a class="btn ghost" href="range/">Web / iPhone</a></div></div></article><article class="card" data-cat="Games" data-name="kiwi brick breaker games brick breaker with nz layouts and power-ups">
+<img loading="lazy" src="icons/kiwi-bricks.png" alt="Kiwi Brick Breaker icon"><div class="grow"><div class="row"><h3>Kiwi Brick Breaker</h3><span class="badge free">Free</span></div>
+<p>Brick breaker with NZ layouts and power-ups</p><div class="meta">Games · v1.0</div><div class="btns"><a class="btn primary" href="https://github.com/Dk-deer-slayer/apps/releases/download/kiwi-bricks-v1.0/KiwiBrickBreaker.apk">Android APK</a><a class="btn ghost" href="bricks/">Web / iPhone</a></div></div></article><article class="card" data-cat="Games" data-name="bush brawl: fight night games real 3d arena fighter — joystick, orbit camera, unlockable fighters">
+<img loading="lazy" src="icons/bush-brawl.png" alt="Bush Brawl: Fight Night icon"><div class="grow"><div class="row"><h3>Bush Brawl: Fight Night</h3><span class="badge coin">800 coins</span></div>
+<p>REAL 3D arena fighter — joystick, orbit camera, unlockable fighters</p><div class="meta">Games · v1.2</div><div class="btns"><a class="btn primary" href="https://github.com/Dk-deer-slayer/apps/releases/download/bush-brawl-v1.2/BushBrawl.apk">Android APK</a><a class="btn ghost" href="brawl/">Web / iPhone</a></div></div></article><article class="card" data-cat="Games" data-name="possum patrol games spotlight shooter — pests poof, protect the natives">
+<img loading="lazy" src="icons/possum-patrol.png" alt="Possum Patrol icon"><div class="grow"><div class="row"><h3>Possum Patrol</h3><span class="badge coin">500 coins</span></div>
+<p>Spotlight shooter — pests poof, protect the natives</p><div class="meta">Games · v1.0</div><div class="btns"><a class="btn primary" href="https://github.com/Dk-deer-slayer/apps/releases/download/possum-patrol-v1.0/PossumPatrol.apk">Android APK</a><a class="btn ghost" href="patrol/">Web / iPhone</a></div></div></article><article class="card" data-cat="Games" data-name="bush survival games real 3d bush survival revamp - garden, bees, watchtower, difficulty">
+<img loading="lazy" src="icons/bush-survival.png" alt="Bush Survival icon"><div class="grow"><div class="row"><h3>Bush Survival</h3><span class="badge coin">600 coins</span></div>
+<p>REAL 3D bush survival revamp - garden, bees, watchtower, difficulty</p><div class="meta">Games · v1.3</div><div class="btns"><a class="btn primary" href="https://github.com/Dk-deer-slayer/apps/releases/download/bush-survival-v1.3/BushSurvival.apk">Android APK</a><a class="btn ghost" href="survival/">Web / iPhone</a></div></div></article></div><h2 class="sec" data-sec="Radio">Radio <span>1</span></h2><div class="grid"><article class="card" data-cat="Radio" data-name="ham listener dmr radio listen to dmr talkgroups — worldwide search">
+<img loading="lazy" src="icons/ham-listener-dmr.png" alt="Ham Listener DMR icon"><div class="grow"><div class="row"><h3>Ham Listener DMR</h3><span class="badge free">Free</span></div>
+<p>Listen to DMR talkgroups — worldwide search</p><div class="meta">Radio · v1.1</div><div class="btns"><a class="btn primary" href="https://github.com/Dk-deer-slayer/apps/releases/download/ham-listener-dmr-v1.1/HamListenerDMR.apk">Android APK</a><a class="btn ghost" href="ham/">Web / iPhone</a></div></div></article></div>
+<section class="note"><h2>Coins &amp; premium games</h2><p>Most apps are free. Premium games cost coins — earn them free from daily rewards, the daily spin, installs, ratings and favourites inside the Store. Blackout AI needs an access code and can't be bought with coins.</p>
+<p><a class="btn primary" href="https://github.com/Dk-deer-slayer/apps/releases/download/blackout-store-v1.9.19/BlackoutStore.apk">⬇ Get Blackout Store v1.9.19</a></p></section>
+</main><footer>BLACKOUT STORE<br>32 apps &amp; games · Android + Web / iPhone<br><a href="https://github.com/Dk-deer-slayer/apps/releases/download/blackout-store-v1.9.19/BlackoutStore.apk">Download the Store</a></footer>
 <script>
-document.getElementById('q').addEventListener('input',function(){
-  var q=this.value.trim().toLowerCase();
-  document.querySelectorAll('.card').forEach(function(c){
-    c.style.display=(!q||c.dataset.name.indexOf(q)>-1)?'':'none';
-  });
-});
-</script>
-</body>
-</html>
+let f='All';const q=document.getElementById('q');
+function apply(){const s=q.value.trim().toLowerCase();document.querySelectorAll('#apps ~ .grid .card, .sec[data-sec] + .grid .card').forEach(c=>{c.classList.toggle('hide',!((f==='All'||c.dataset.cat===f)&&(!s||c.dataset.name.includes(s))))});
+document.querySelectorAll('.sec[data-sec]').forEach(h=>{let g=h.nextElementSibling;h.classList.toggle('hide',![...g.children].some(c=>!c.classList.contains('hide')))})}
+q.addEventListener('input',apply);
+document.querySelectorAll('.chip').forEach(b=>b.onclick=()=>{document.querySelectorAll('.chip').forEach(x=>x.classList.remove('on'));b.classList.add('on');f=b.dataset.filter;apply()});
+</script></body></html>
